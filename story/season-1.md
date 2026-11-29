@@ -10,7 +10,7 @@
 - **Eps 1 and 30 are both split in half.** Artemis has **1A** and **30A**. The B halves belong to the other storyline and are separate from Artemis's events.
 - **In between, Artemis's storyline takes the even-numbered episodes**, 2 through 28. Some of them are told from another character's point of view; Ep 6 is Azra's.
   - **30A is one of the 15 episode slots** (author), not a 16th.
-  - *Check:* 1A + the fourteen even episodes 2–28 + 30A comes to 16, so one of these doesn't count as a full slot. Does 1A (or the 1A/30A pair) count differently, or does one even episode go to the other storyline?
+  - **1A counts differently** (author), so it isn't one of the 15. The 15 slots are the fourteen even episodes 2–28 plus 30A.
 - **The odd-numbered episodes follow the other storyline** and are not covered here.
 - **The two storylines don't cross before Eps 30A/30B** (author).
 
@@ -233,8 +233,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** The author's detailed notes for this plot point come when it gets planned.
-3. **The episode count.** See the *Check* under Structure.
-4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+3. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
@@ -242,7 +241,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - Aila's introduction in Ep 4.
 - Afina's and Artemis's origins stay unknown.
 - The storylines don't cross before 30A/30B.
-- 30A is one of the 15 slots.
+- 30A is one of the 15 slots, and 1A counts differently (so the 15 are Eps 2–28 plus 30A).
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
