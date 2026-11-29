@@ -207,7 +207,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **Midori and Artemis's mother** (old note). Artemis asks: "When my mom left me at the orphanage, what did she look like?" Midori: "I'm not sure, she was wearing a cloak." Seeing him lose a certain spark, she tells him more: "But I will never forget the way her hands and her voice quivered when she asked me if I would look after you. She said you would be killed if she kept you, then gave you the most passionate embrace I've ever seen a mother give. I had a feeling I was her last and only option." Artemis tears up, "never knowing the woman who loves him more than anyone else ever had." They hug and she caresses his hair as she used to. Midori: "I tried my hardest, I really did... Did I do a good job?" He reassures her she did a fantastic job as a mother.
     - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
   - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
-- **Augmen returns.** Neru'Augma completes the resurrection, and he **absorbs them** to grow his power (old notes; see *Augmen's campaign*).
+- **Augmen returns.** Neru'Augma completes the resurrection and trains him back to strength. He steals a jotuun papyr from S'Afar, and when S'Afar holds Yanna hostage, he **burns the whole camp to ashes** (author's scenes; see *Augmen's campaign*).
 - **Karlaine falls** (about Ep 20). Augmen levels it, possibly during the Royal Conclave.
 
 ### Act IV: War of two continents (22, 24, 26) *(proposed)*
@@ -238,6 +238,17 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Neru'Augma dies by its own success.** S'Afar's dream of leading beside Augmen ends with Augmen absorbing them. Azra's hunt for Neru'Augma loses its target, and the thing she was hunting is now far worse.
   - **Azlan's death** fits Phase II–III: a knight in the war in Icos, killed by Augmen.
   - Augmen weakening Alfor sets up Act V: the High King who survives Augmen is already in tatters when the revelations land.
+- **The resurrection and Neru'Augma's end** (author's scenes, verbatim in `sources/scene-augmen-resurrection.md`):
+  - Augmen, reanimated, weak and disoriented, exits "the mouth of the jotuun tomb" to S'Afar ("Safar") and the whole clan. "We are your allies, Augmen. Our desires align with yours." He pushes Safar aside, his legs buckle, and he snaps at an acolyte: "Do not touch me!" Safar: "You've been entombed for over two-hundred years. You're weak, Augmen… And that is when the work you left unfinished can resume."
+  - **Yanna** tends his scars after Safar's grueling training ("He just needs to channel his fury again"). She's the only one in Neru'Augma who gains a sliver of his reluctant respect. "You can unwind you know."
+  - Augmen steals an **ancient jotuun papyr** from Safar's quarters. Safar holds Yanna hostage before the camp and taunts him: "exploit the trust of an unsuspecting girl, seize and study the papyr, then ascend to power… It's in your nature, written throughout history." Without a word, Augmen waves a wave of scorching fire across the camp, "rendering them to mere ashes," "a warrior rekindled."
+  - *(Proposed)* This is Safar's own words coming true: he wanted Augmen to "channel his fury again," and that fury ends Neru'Augma. Safar's taunt (using people, then cutting them loose) is also what Augmen accuses the Zuuls of in the High Sonham scene.
+  - **Flags:**
+    - **Absorb or burn?** The strategy notes say he "takes out Neru'Augma and absorbs their life energy"; the scene burns the camp to ashes. Both can work (he burns them and draws their energy, as with quintecrakin in the war), if the author wants both.
+    - **Does Yanna survive?** "Rendering them to mere ashes" reads like the whole camp, Yanna included.
+    - **"Over two-hundred years"** conflicts with the wiki timeline: the Ten-Year War ended about 152 ABU, and the story is in 211 ABU, so about 60 years. Mirak (about 89) was there. Mirak's "around two hundred years ago" in old Ep 12 and Augmen's "only two hundred years" at High Sonham carry the same number. Pick one: the drafts, or the wiki dates.
+    - **Where is the tomb?** The strategy notes have him wake in Athura, but he died at the Temple of Isi in Icos. Was his body moved to a jotuun tomb in Athura?
+    - Spelling: the scenes use "Safar" and "Neru Augma"; the wiki uses S'Afar and Neru'Augma.
 - **Author's answers (29 Nov):**
   - **The final battle with Artemis happens in Athura.** After he deals damage in Icos, he might travel to **High Sonham**, then back to Athura to **raise a new order**. He's unaware of High Sonham's location, as he never visited in life, so aside from destroying, he's seeking out its location as well.
   - **Karlaine** is the capital he destroys, and **he cripples Stade entirely**.
@@ -253,7 +264,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
   - "The union must go" makes Augmen and Mirak want the same thing (the jotuun back) by opposite means. Artemis, trained by Mirak to protect the balance, is the jotuun who stops the one who'd restore them by destroying it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
   - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
-- **Flags:** where is this scene set? It reads like High Sonham ("large windows"; Alfor thought he couldn't reach him). Does Augmen find High Sonham here, or meet Alfor somewhere else?
+- **The meeting is at High Sonham** (author), so this is where Augmen's search for it pays off.
 - **Final battle location** (author: not sure yet). Options in Athura *(proposed)*: **(a) the eastern cliffs near Medjet**, where Ayala died protecting Mirak from Zuul's Hand. Augmen would face the "grandchild" where he lost his daughter. **(b) Qis**, where Ayala hid the last seven jotuun, the natural place to raise a new order. **(c) Mandor Canyon**, where Artemis first used kinmatter and Mirak lives. Recommended: (a).
 
 ## World lore from the author's answers
@@ -339,7 +350,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **The final battle with Augmen:** where in Athura (see the options under *Augmen's campaign*).
-8. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+8. **Augmen's tomb and timeline:** "over two-hundred years" versus the wiki's ~60; where the tomb is; does Yanna survive?
+9. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
