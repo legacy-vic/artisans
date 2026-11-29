@@ -43,8 +43,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 | 6 | Among Thieves | Beats written |
 | 8 | Consequences of Conviction | Beats written |
 | 10 | Joint Efforts | Beats written, plus an old draft |
-| 12 | Ab Ovo *(title may change)* | WIP |
-| 14 | Strangers & Foes | WIP, plus an old draft |
+| 12 | Strangers & Foes *(moved from 14)* | WIP, plus an old draft |
+| 14 | Ab Ovo *(title may change; moved from 12)* | WIP |
 | 16–28 | — | Not yet in Notion |
 | 30A | — | Not yet in Notion |
 
@@ -135,21 +135,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Amari:** his third failure. He is done with Artemis's games and **decides on his own to kill him**, though he was never hired to.
 - **End:** the two halves are still apart but heading for the same place, and their separate aims merge into one effort.
 
-**Ep 12. "Ab Ovo"** *(title may change; WIP in Notion)*
-- It was first meant as a flashback to Artemis's youth, which 1A now covers, so it is **refocused on Alfor and those around him** (author).
-- **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
-- *(Proposed)* contents:
-  - **High Sonham:** the recluse High King at 78, infertile and heirless.
-  - **Zuul's Hand:** the seven, including Kiyana. Kiro reports back on the gang in Suran.
-  - Alfor's secret projects: **the Vessel**; his interest in Vaenera, learned from Dendrilla's letter; Amabi, the inventor who knows too much.
-  - Alfor sends **Kiro after the gang**, which leads to Ep 14. Planting Theara's execution here as dramatic irony would set up Kiro's turn in Act V.
-- **Unplaced old-draft clues, which may land in Ep 12 or 14:**
-  - Artemis is thrown from a wagon and "carried away" by two figures.
-  - Suran's ritual murders and the symbols around corpses (Neru'Augma?).
-  - Mirak saves Artemis and starts teaching him kinmatter.
-
 **The Suran storyline: Artemis is lost** (author's draft notes; full text verbatim in `sources/draft-notes-suran-lost.md`; the old Ep 12 draft is summarized in `sources/episode-summaries.md`)
-- **Placement *(proposed)*:** after Ep 10, before Orsena (Ep 14). The author's notes center on story beats, not episode numbers, so this has no number yet. The old Ep 12 draft covered it, but Ep 12 is now Alfor's, so this may share Ep 12 with the Alfor/Kiro plotline or sit in Ep 14.
+- **Placement *(proposed)*:** after Ep 10, before Orsena (now Ep 12). The author's notes center on story beats, not episode numbers, so this has no number yet. It covers the old-draft clues of Artemis being "carried away," Neru'Augma's ritual murders, and Mirak saving him and teaching him kinmatter. With Strangers & Foes moved up to Ep 12, it likely lands at the end of Ep 10 or the start of Ep 12.
 - **The Suran storyline doesn't happen exactly the same way in the revision** (author). Treat the beats below as the latest notes, not a fixed sequence.
 - **Setup:** the entire gang is split up after their arrival in Suran. Artemis is lost, and Azra and Azlan are searching for him.
 - **OLD beats** (the author's labels; **replaced by the NEW beats** under his rule of thumb, unless both can work together. *(Proposed: the old woman's confrontation could still work alongside the weeper.)*):
@@ -188,7 +175,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   | Artemis's origin | Origins stay unknown; no grand revelation | Old Ep 12: Mirak's white-haired master, "She would've wanted me to," "there could be a slight chance" of a connection | **Resolved:** soften it in the revision. Teases are fine, nothing overt enough to confirm |
   | Afina's weeper | Origins stay unknown | Wears her face, and "That is not her" | Consistent: a demon, not a revelation |
 
-**Ep 14. "Strangers & Foes"** (WIP in Notion, old draft)
+**Ep 12. "Strangers & Foes"** (WIP in Notion, old draft; **moved from Ep 14**, see the note under Ep 14)
 - Old-draft beats:
   - The group regroups. Kinmatter is named as "the art of the jotuun," and Artemis lifts the boulder.
   - Aila's Dueval name comes out and she fights Amersi.
@@ -198,9 +185,19 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - Proposed: the "esteemed guest" is Kiro, or the Hand's cover for being in Orsena.
 - **Pending the author's beats.**
 
+**Ep 14. "Ab Ovo"** *(title may change; WIP in Notion; **moved from Ep 12**)*
+- **Why the swap** (author): Ab Ovo and Strangers & Foes may swap places narratively. Kiro attacking the gang has to come before his episode at High Sonham, so we're introduced to both Kiro and Alfor when viewer intrigue for them both is high: the gang is actively talking about the High King in the Orsena episode and is attacked by his assassins not long after.
+- It was first meant as a flashback to Artemis's youth, which 1A now covers, so it is **refocused on Alfor and those around him** (author).
+- **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
+- *(Proposed)* contents:
+  - **High Sonham:** the recluse High King at 78, infertile and heirless.
+  - **Zuul's Hand:** the seven, including Kiyana. Kiro reports back on the gang after the Orsena attack.
+  - Alfor's secret projects: **the Vessel**; his interest in Vaenera, learned from Dendrilla's letter; Amabi, the inventor who knows too much.
+  - Alfor weighs what Kiro learned in Orsena and sends him back out. Planting Theara's execution here as dramatic irony would set up Kiro's turn in Act V.
+
 ### Act III: The rising storm (16, 18, 20) *(proposed)*
 - **Amari's showdown and Tibs' end** (author). Amari has gone rogue to kill Artemis. Tibs, freed off-screen by his crew, returns, and **his return is what ends him**: he attempts to stop Amari from trying to kill Artemis, but Amari stabs him so that he can continue trying to kill Artemis. *(Proposed: Ep 16 or 18.)*
-- **The Bank of Pearls:** what the heist in Ep 6 was after, and its fallout. Orsena is jointly ruled by the Bank and the Savvad crown, so it is already the setting of Ep 14.
+- **The Bank of Pearls:** what the heist in Ep 6 was after, and its fallout. Orsena is jointly ruled by the Bank and the Savvad crown, so it is already the setting of Ep 12.
 - **Azra acts on her choice**, as Ep 6 sets up. She brings back the trinket and the Cerulean Dream.
 - **Midori in Phylomina** (confirmed plot point). Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out."
   - Old notes are in `sources/old-notes-phylomina.md` (verbatim); more are coming.
@@ -213,7 +210,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ### Act IV: War of two continents (22, 24, 26) *(proposed)*
 - The Blood Empress strikes, with Khusan's Gurtai and Scylla.
 - **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
-- The gang allies with Alfor, and **Kiro**, their attacker in Ep 14, now fights alongside them.
+- The gang allies with Alfor, and **Kiro**, their attacker in Ep 12, now fights alongside them.
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
 
 ### Act V: A new era (28, 30A) *(proposed)*
@@ -288,7 +285,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Rule: teases, never confirmation** (author). There will be several teases toward his parentage, but nothing should be too overt to elicit confirmation. Mirak's white-haired master hint (old Ep 12) gets softened in the revision.
 - **Flaw:** recklessness and grabbing for proof ("I need this"; choosing the cargo over Tanzu). Ep 8 makes him face what it costs.
 - **Turn:** in Ep 8 he refuses Tibs' strings, and Tibs is proud of him for it. The rest of the season moves him from refusing to be used to choosing people over prizes.
-- **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (Ep 12 or 14), then mastery (Act IV).
+- **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (the Suran storyline, before Orsena), then mastery (Act IV).
 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
@@ -328,7 +325,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Kiro**
 - The High King's ward and the youngest of his Inquisitors, with elektrokin and the Vessel's stun baton.
-- He meets the gang in Suran (Ep 10) and attacks them in Orsena (Ep 14), then becomes an ally in the war (Act IV).
+- He meets the gang in Suran (Ep 10) and attacks them in Orsena (Ep 12), returns to Alfor at High Sonham (Ep 14), then becomes an ally in the war (Act IV).
 - He turns on Alfor when he learns of Theara's execution (Act V).
 - Proposed: he is the "reflection of yourself" from Abasse's prophecy, an orphan who was molded the way Tibs tried to mold Artemis.
 
@@ -375,7 +372,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Arc answers (29 Nov): Artemis knew about the homestead and Azlan finds out; Tibs in Morowai may be intentional; Amesh is dead and Akir missing; both of Abasse's sayings mean Augmen; Koto and Amersi stay with the gang; Azra isn't a Zuul, Vaenera is.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
-- Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
+- Ab Ovo is refocused on Alfor, with a recurring plotline for him and Kiro. It now swaps with Strangers & Foes: Ab Ovo is Ep 14, Strangers & Foes is Ep 12.
 - The Trion gaol scene: the Ep 8 (Notion) version stands over the old Trion Prison note.
 
 ## Continuity flags (between the episodes and the wiki)
