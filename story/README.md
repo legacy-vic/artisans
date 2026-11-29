@@ -4,6 +4,7 @@
 - `sources/episode-summaries.md` has condensed summaries of the Drive scripts: Eps 1A, 2 and 4, plus the old drafts of 10, 12 and 14.
 - `sources/old-notes-phylomina.md` has the author's old Phylomina notes, verbatim.
 - `sources/draft-notes-suran-lost.md` has the author's draft notes for the Suran episode where Artemis is lost, verbatim.
+- `sources/old-notes-augmen-strategy.md` has the author's old notes on Augmen's post-resurrection strategy, verbatim.
 - `arcs-analysis.md` is an analysis of each gang member's arc (established vs inferred), with questions.
 - `sources/notion-beats.md` is a snapshot of the CCG – Episode List Notion database. Notion itself is the source of truth.
 

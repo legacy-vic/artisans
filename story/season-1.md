@@ -207,7 +207,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **Midori and Artemis's mother** (old note). Artemis asks: "When my mom left me at the orphanage, what did she look like?" Midori: "I'm not sure, she was wearing a cloak." Seeing him lose a certain spark, she tells him more: "But I will never forget the way her hands and her voice quivered when she asked me if I would look after you. She said you would be killed if she kept you, then gave you the most passionate embrace I've ever seen a mother give. I had a feeling I was her last and only option." Artemis tears up, "never knowing the woman who loves him more than anyone else ever had." They hug and she caresses his hair as she used to. Midori: "I tried my hardest, I really did... Did I do a good job?" He reassures her she did a fantastic job as a mother.
     - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
   - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
-- **Augmen returns.** Neru'Augma completes the resurrection.
+- **Augmen returns.** Neru'Augma completes the resurrection, and he **absorbs them** to grow his power (old notes; see *Augmen's campaign*).
 - **Karlaine falls** (about Ep 20). Augmen levels it, possibly during the Royal Conclave.
 
 ### Act IV: War of two continents (22, 24, 26) *(proposed)*
@@ -221,6 +221,27 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
+
+## Augmen's campaign (old notes, `sources/old-notes-augmen-strategy.md`)
+The author's old strategy notes, summarized. Placement against the acts is *(proposed)*.
+
+| Phase | What Augmen does (author's notes) | Where it lands *(proposed)* |
+|---|---|---|
+| **I. Quiet Emergence** (West Icos) | Wakes in Athura, **takes out Neru'Augma and absorbs their life energy**. Stows away to Icos on a trade vessel. Starts at the **Temple of Isi**, where he died at Ayala's hands, scouring it for sealed jotuun knowledge, then moves between old monasteries. Survivors and cultists whisper of his return, but he doesn't yet seek to be known. | Act III, right after the resurrection |
+| **II. Kicking Hives** (Ashela v. Oprax) | Destabilizes Ashela so Icos burns while Alfor hesitates. Targets: **Karlaine** (the symbolic capital), **Stade** (Ashela's soldiers; famine, toppled bridges, collapsed walls), **Endlemoir** (Queen Endelyn's legacy). He works "like a storm," forcing Oprax to see opportunity. | Act III into IV |
+| **III. Controlled Escalation** | As Oprax moves in, minor kings, Alfor and maybe foreign powers try to stabilize. The moment negotiations bear fruit, he **destroys an Ashelan capital outright (Karlaine or Endlemoir)**. Every time peace is within reach, he lights another fire. | About Ep 20. The plan's decided "levels Karlaine" picks Karlaine, and the proposed Royal Conclave is the negotiation he breaks. |
+| **IV. Pariah and Shadow** | No savior, prophet or king act; no cult ("that's Neru'Augma's delusion, not his reality"). Surgical devastation, never enough to look like a conqueror. By the time he's ready to confront Alfor, Alfor is already weakened. | Act IV, until Artemis stops him (about Ep 26) |
+
+- **Theme** (author): "Just as Anteo manipulated Augmen to destroy the jotuun, Augmen now manipulates kingdoms to destroy each other."
+- **How it connects** *(proposed)*:
+  - **Oprax is the Blood Empress's empire** (wiki), so Phase II is what draws her into the war, with the Gurtai and Scylla.
+  - **Neru'Augma dies by its own success.** S'Afar's dream of leading beside Augmen ends with Augmen absorbing them. Azra's hunt for Neru'Augma loses its target, and the thing she was hunting is now far worse.
+  - **Azlan's death** fits Phase II–III: a knight in the war in Icos, killed by Augmen.
+  - Augmen weakening Alfor sets up Act V: the High King who survives Augmen is already in tatters when the revelations land.
+- **Flags:**
+  - The plan had Augmen "wreak havoc across both continents." These notes keep him almost entirely in **Icos** after he wakes. Is Athura spared, apart from his awakening?
+  - Endgame step 1 says he "levels Karlaine"; the notes leave it as "Karlaine or Endlemoir." The plan keeps **Karlaine** unless the author says otherwise.
+  - In the notes Augmen is "ready to confront Alfor," but Artemis is the one who stops him. Does Augmen ever reach Alfor?
 
 ## World lore from the author's answers
 - **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
