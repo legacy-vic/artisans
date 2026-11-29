@@ -42,8 +42,9 @@
 - Artemis knows, and Azlan finds out. "When is the real question." Options for timing are in `season-1.md` under Azlan; recommended *(proposed)*: Act III, around Tibs' return and death.
 
 **Gaps**
-- Did his mother and the baby survive? A living sibling would give him the "roots" his grandfather talked about.
-- ~~Does he learn that Artemis knew?~~ Yes; timing open.
+- **Answered:** his mother and the baby didn't survive. When he finds out Artemis knew, he reveals he went back in the years that followed, found their charred remains, and finally let them go.
+- **After the revelation, open:** Option A, he looks past it (forgiveness unknown, "that isn't the point") but doesn't speak to Artemis much; or Option B, it consumes him and he ends the friendship.
+- **Answered:** either way they split. Azlan becomes a knight fighting the war in Icos and is killed by Augmen, leaving Artemis without closure. *(Proposed: this is Abasse's "sacrifices," and it means the reveal has to land before Act IV.)*
 
 ---
 
@@ -66,6 +67,7 @@
 - Tibs being in Morowai "may have just been intentional, as we learn more about his intentions each time we see him."
 
 **Inferred from the answers**
+- **Answered:** nearing his final moments, Alfor reveals Vaenera's Zuul blood, knowing his time is limited. All his time with her then reads as heir training rather than mentorship.
 - Vaenera's hidden Zuul blood explains Alfor's interest in her (an heirless High King) and makes her the legitimate choice for the High Throne in Act V. Azra standing next to a sister with that blood, and not sharing it, deepens her "guest rather than part of the family" feeling.
 - *(Proposed)* Tibs knew the raid was coming through Kade Asher's old crew and went for Azra as a child worth something. Each appearance reveals a bit more, and the last piece lands before he dies in Act III.
 

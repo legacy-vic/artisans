@@ -214,10 +214,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - The Blood Empress strikes, with Khusan's Gurtai and Scylla.
 - **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
 - The gang allies with Alfor, and **Kiro**, their attacker in Ep 14, now fights alongside them.
-- **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices."
+- **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
 
 ### Act V: A new era (28, 30A) *(proposed)*
-- **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera. Alfor becomes the final threat.
+- **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
@@ -240,7 +240,13 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
 - **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
-  - *(Proposed timing, pick one:)* **(a)** Act III, when Tibs returns and dies, so Azlan's anger at Artemis lands on top of Artemis's grief for Tibs. **(b)** Act V, alongside Alfor's revelations, so the "truth comes out" beat hits the gang and the throne at once. **(c)** Held for S2, as the break that follows Artemis and Azra's rift. Recommended: (a), because Tibs is the one who can confirm it, and Abasse's "sacrifices" pays off in Act IV with Azlan staying anyway.
+  - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their charred remains** (his mother and the baby didn't survive). He finally let them go after that.
+  - **After it, two options (author; open until he picks):**
+    - **Option A:** it's unknown whether or not he forgives Artemis, but that isn't the point. Azlan chooses to look past it, but doesn't speak to Artemis much after that.
+    - **Option B:** he absolutely lets it consume him, swears Artemis off, and ends their friendship.
+  - **Either way they split up** (author): Artemis is meant to deal with Augmen, and **Azlan becomes a knight, fighting the war in Icos**. Inevitably, **Azlan is killed by Augmen**, which leaves Artemis without closure.
+  - *(Proposed timing of the reveal, pick one:)* **(a)** Act III, when Tibs returns and dies. **(b)** Act V, alongside Alfor's revelations. **(c)** S2. Since Azlan dies to Augmen and Artemis stops Augmen in S1 (about Ep 26), the reveal has to come before Act IV, so (a) fits best.
+  - *(Proposed: Azlan's death to Augmen is Abasse's "his sacrifices would not go unnoticed," and the loss feeds Artemis's fight with Augmen.)*
 
 **Azra**
 - She goes from Tibs' favourite to someone who chooses for herself.
@@ -295,7 +301,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** First old notes are in; more are coming.
 3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu (see the table under it).
-4. **When Azlan finds out** that Artemis knew about the homestead (see Azlan's arc for options).
+4. **Azlan after the revelation:** Option A (looks past it, barely speaks to Artemis) or Option B (it consumes him and he ends the friendship)? And when does the reveal happen (before Act IV)?
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
@@ -310,6 +316,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Artemis's parentage: several teases are fine, none overt enough to confirm; Mirak's master hint gets softened.
+- Azlan's family didn't survive; he found their charred remains. He becomes a knight in the war in Icos and is killed by Augmen. Alfor reveals Vaenera's Zuul blood near his final moments.
 - Arc answers (29 Nov): Artemis knew about the homestead and Azlan finds out; Tibs in Morowai may be intentional; Amesh is dead and Akir missing; both of Abasse's sayings mean Augmen; Koto and Amersi stay with the gang; Azra isn't a Zuul, Vaenera is.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
