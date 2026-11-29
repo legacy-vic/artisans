@@ -185,7 +185,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   | Tanzu | Ep 10: badly hurt and out of action (old Ep 12: leg brace from Amabi) | Gone all day with Aila, then captured | Open: as above |
   | Artemis's absence | Old drafts: thrown from a wagon, carried off, saved by Mirak | "captured" for several days | **Resolved:** Neru'Augma's low-tier members |
   | What a weeper is | Old Ep 12 (Mirak): "Remnants of ones ka that can't move on due to a tragic passing" | Author now: a spirit that shows itself to those with unresolved trauma | Latest answer wins; open whether both are true |
-  | Artemis's origin | Origins stay unknown; no grand revelation | Old Ep 12: Mirak's white-haired master, "She would've wanted me to," "there could be a slight chance" of a connection | **Conflict:** that hint leans toward a revelation. Keep, soften, or cut? |
+  | Artemis's origin | Origins stay unknown; no grand revelation | Old Ep 12: Mirak's white-haired master, "She would've wanted me to," "there could be a slight chance" of a connection | **Resolved:** soften it in the revision. Teases are fine, nothing overt enough to confirm |
   | Afina's weeper | Origins stay unknown | Wears her face, and "That is not her" | Consistent: a demon, not a revelation |
 
 **Ep 14. "Strangers & Foes"** (WIP in Notion, old draft)
@@ -231,6 +231,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 **Artemis** goes from cursed nobody to the one who stopped Augmen.
 - **Origin:** unknown, and meant to stay that way. No grand revelation and no newfound belonging: he ends up a lone sojourner whose only people are the ones he chose, and who chose him.
+- **Rule: teases, never confirmation** (author). There will be several teases toward his parentage, but nothing should be too overt to elicit confirmation. Mirak's white-haired master hint (old Ep 12) gets softened in the revision.
 - **Flaw:** recklessness and grabbing for proof ("I need this"; choosing the cargo over Tanzu). Ep 8 makes him face what it costs.
 - **Turn:** in Ep 8 he refuses Tibs' strings, and Tibs is proud of him for it. The rest of the season moves him from refusing to be used to choosing people over prizes.
 - **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (Ep 12 or 14), then mastery (Act IV).
@@ -286,7 +287,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** First old notes are in; more are coming.
-3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu; and Mirak's white-haired master hint versus "origins stay unknown" (see the table under it).
+3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu (see the table under it).
 4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
@@ -298,6 +299,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - 30A is one of the 15 slots, and 1A counts differently (so the 15 are Eps 2–28 plus 30A).
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
+- Artemis's parentage: several teases are fine, none overt enough to confirm; Mirak's master hint gets softened.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
