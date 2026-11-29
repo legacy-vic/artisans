@@ -15,3 +15,4 @@ Where they conflict, follow this order: the author's latest answers, then Notion
 **How the author's notes work**
 - Many of the author's notes are organized by story beat, not by episode, so their placements stay *(proposed)* until he numbers them.
 - Rule of thumb: new notes replace old ones, unless both can work together.
+- Years mentioned in older drafts and notes are approximate (written on vibes, to make the jotuun era feel ancient). Use the wiki's dates.

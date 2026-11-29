@@ -244,10 +244,10 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - Augmen steals an **ancient jotuun papyr** from Safar's quarters. Safar holds Yanna hostage before the camp and taunts him: "exploit the trust of an unsuspecting girl, seize and study the papyr, then ascend to power… It's in your nature, written throughout history." Without a word, Augmen waves a wave of scorching fire across the camp, "rendering them to mere ashes," "a warrior rekindled."
   - *(Proposed)* This is Safar's own words coming true: he wanted Augmen to "channel his fury again," and that fury ends Neru'Augma. Safar's taunt (using people, then cutting them loose) is also what Augmen accuses the Zuuls of in the High Sonham scene.
   - **Flags:**
-    - **Absorb or burn?** The strategy notes say he "takes out Neru'Augma and absorbs their life energy"; the scene burns the camp to ashes. Both can work (he burns them and draws their energy, as with quintecrakin in the war), if the author wants both.
-    - **Does Yanna survive?** "Rendering them to mere ashes" reads like the whole camp, Yanna included.
-    - **"Over two-hundred years"** conflicts with the wiki timeline: the Ten-Year War ended about 152 ABU, and the story is in 211 ABU, so about 60 years. Mirak (about 89) was there. Mirak's "around two hundred years ago" in old Ep 12 and Augmen's "only two hundred years" at High Sonham carry the same number. Pick one: the drafts, or the wiki dates.
-    - **Where is the tomb?** The strategy notes have him wake in Athura, but he died at the Temple of Isi in Icos. Was his body moved to a jotuun tomb in Athura?
+    - **Absorb and burn** (author): Quintecrakin requires the user to **physically touch** whomever they're draining, so the fire doesn't let Augmen absorb their energy. Perhaps some survive and he siphons them. *(Proposed: the survivors he drains by hand are how the strategy notes' "absorbs their life energy" still happens.)*
+    - **Yanna does not survive** (author).
+    - **Years** (author): the timeline changed since the older entries were written, so take any years mentioned in them with a grain of salt. They were written on vibes, to make the peak of the jotuun era feel ancient. The wiki dates (war's end ~152 ABU) stand.
+    - **The tomb** (author): Ayala moved his body, and he was buried in his **homeland** (Abu, in Athura; he's Abuun). That's why he wakes in Athura. *(Proposed: this strengthens the Medjet option for the final battle. Medjet is in Abu, and Ayala died near it.)*
     - Spelling: the scenes use "Safar" and "Neru Augma"; the wiki uses S'Afar and Neru'Augma.
 - **Author's answers (29 Nov):**
   - **The final battle with Artemis happens in Athura.** After he deals damage in Icos, he might travel to **High Sonham**, then back to Athura to **raise a new order**. He's unaware of High Sonham's location, as he never visited in life, so aside from destroying, he's seeking out its location as well.
@@ -268,6 +268,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Final battle location** (author: not sure yet). Options in Athura *(proposed)*: **(a) the eastern cliffs near Medjet**, where Ayala died protecting Mirak from Zuul's Hand. Augmen would face the "grandchild" where he lost his daughter. **(b) Qis**, where Ayala hid the last seven jotuun, the natural place to raise a new order. **(c) Mandor Canyon**, where Artemis first used kinmatter and Mirak lives. Recommended: (a).
 
 ## World lore from the author's answers
+- **Quintecrakin needs touch** (author): the user must physically touch whomever they're draining.
 - **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
 - **Weepers** (author): an apparition, a spirit that shows itself to those with unresolved trauma. They're myth in the world; very few people know of them, and many write them off as hallucinations or dreams. Explored in the old Ep 12 draft, where Mirak calls them remnants of a ka that can't move on and warns: "Upset them and you'll be dragged into the sunken realm."
 - **Abasse's sight** (author): she can see things, sometimes spiritual energy, but cannot always make sense of them. Both "the god beyond a cracked wall" and "The demon likes you. Do not let it in" **pertain to Augmen**.
@@ -350,8 +351,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **The final battle with Augmen:** where in Athura (see the options under *Augmen's campaign*).
-8. **Augmen's tomb and timeline:** "over two-hundred years" versus the wiki's ~60; where the tomb is; does Yanna survive?
-9. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+8. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
@@ -364,6 +364,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Artemis's parentage: several teases are fine, none overt enough to confirm; Mirak's master hint gets softened.
 - Azlan's family didn't survive; he found their charred remains. He becomes a knight in the war in Icos and is killed by Augmen. Alfor reveals Vaenera's Zuul blood near his final moments.
+- Augmen: buried by Ayala in his homeland (Abu); Yanna dies in the fire; Quintecrakin needs touch, so he drains survivors by hand; years in old drafts are vibes, wiki dates stand.
 - Arc answers (29 Nov): Artemis knew about the homestead and Azlan finds out; Tibs in Morowai may be intentional; Amesh is dead and Akir missing; both of Abasse's sayings mean Augmen; Koto and Amersi stay with the gang; Azra isn't a Zuul, Vaenera is.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
