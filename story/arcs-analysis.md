@@ -16,6 +16,7 @@
 
 **Inferred: where it's headed**
 - The core arc is **power for proof → power for balance.** His goal ("power by any means") is exactly what "the demon" can exploit. Mirak's definition of a jotuun is the answer the season builds toward.
+- **Confirmed (author):** Augmen believes Artemis is Ayala's child, because the white-hair resemblance is uncanny. It's the sole reason he doesn't immediately kill Artemis. He never outright confirms it, which keeps the parentage rule intact.
 - **Confirmed:** both "the god beyond a cracked wall" and "the demon likes you" pertain to **Augmen**. Abasse can see things, sometimes spiritual energy, but can't always make sense of them. Then stopping Augmen is Artemis refusing the same offer the demon makes.
 - Afina's question ("not for who you could become, but for who you were") reframes his whole flaw: he never needed to become anything. That lands hardest if he hears it again near the end, after he's become someone.
 - Losses keep piling up: Tibs dies for him, the rift with Azra opens, and Midori is found but likely stays in Phylomina. Together they explain why "lone sojourner" is where he ends, without it reading as defeat.

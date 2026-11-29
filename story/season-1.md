@@ -241,9 +241,20 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Author's answers (29 Nov):**
   - **The final battle with Artemis happens in Athura.** After he deals damage in Icos, he might travel to **High Sonham**, then back to Athura to **raise a new order**. He's unaware of High Sonham's location, as he never visited in life, so aside from destroying, he's seeking out its location as well.
   - **Karlaine** is the capital he destroys, and **he cripples Stade entirely**.
-  - **He comes face to face with Alfor.** The author will share that scene.
+  - **He comes face to face with Alfor** (scene verbatim in `sources/scene-augmen-meets-alfor.md`):
+    - Azra and Vaenera urge Alfor to hide; he trusts his country-wide manhunt. Augmen steps out of the shadows: "Not a terribly efficient way of making an ally, Zuul." Azra puts her dagger in his face; he: "If death were my aim, child, we would not be speaking now."
+    - To Alfor: "You seem to have a spine of your own. Unlike your grandfather. Let us hope you do not make the same mistakes as he once did."
+    - He tells Vaenera of "wars and criminal uprisings orchestrated by the very men you all proudly serve under." She: "Alfor could never do anything like that… the round table would know." He throws Azra across the room with a gust of air and grabs Vaenera: "My child, and my life being taken away from me was a lie!? How dare you tell me everything I've lost was meaningless!"
+    - His aim: bring back the jotuun, who were "protectors of the worlds balance. And within that balance, included civilization." Alfor offers some sort of allowance; Augmen: "The union must go."
+  - **The "new order"** is the jotuun brought back, without the Zuul Union.
 - *(Proposed)* Searching for High Sonham gives Phase II–III a second purpose: every keep he breaks is also a question about where the High King hides. Alfor, the recluse, is safe only as long as High Sonham stays hidden, so the face-to-face scene is also the moment that secret fails.
-- *Open:* what is the "new order" he means to raise in Athura (his own version of the jotuun?), and where in Athura is the final battle?
+- **Why Augmen doesn't kill Artemis** (author): the Ayala white-hair tease is absolutely intentional. It's the sole reason he doesn't immediately kill Artemis. The resemblance is so uncanny that Augmen believes his daughter had a child, though he never outright confirms this. (Wiki: Ayala, his daughter, was born with white hair, and Mirak, her apprentice, says Artemis looks just like his master.)
+- **Reading the scene** *(proposed)*:
+  - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
+  - "The union must go" makes Augmen and Mirak want the same thing (the jotuun back) by opposite means. Artemis, trained by Mirak to protect the balance, is the jotuun who stops the one who'd restore them by destroying it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
+  - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
+- **Flags:** where is this scene set? It reads like High Sonham ("large windows"; Alfor thought he couldn't reach him). Does Augmen find High Sonham here, or meet Alfor somewhere else?
+- **Final battle location** (author: not sure yet). Options in Athura *(proposed)*: **(a) the eastern cliffs near Medjet**, where Ayala died protecting Mirak from Zuul's Hand. Augmen would face the "grandchild" where he lost his daughter. **(b) Qis**, where Ayala hid the last seven jotuun, the natural place to raise a new order. **(c) Mandor Canyon**, where Artemis first used kinmatter and Mirak lives. Recommended: (a).
 
 ## World lore from the author's answers
 - **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
@@ -327,7 +338,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 4. **Azlan after the revelation:** Option A (looks past it, barely speaks to Artemis) or Option B (it consumes him and he ends the friendship)? And when does the reveal happen (before Act IV)?
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
-7. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+7. **The final battle with Augmen:** where in Athura (see the options under *Augmen's campaign*).
+8. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
