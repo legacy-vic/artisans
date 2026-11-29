@@ -129,6 +129,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - With Niles and Cho, Koto frees **Queen Ai and Prince Amersi**. Suran explodes into chaos. The queen is badly hurt, and the civilians refuse to help, which forces Amersi to face what his family's rule has done.
 - **Artemis, Azlan and Azra:**
   - Artemis's recklessness nearly gets them thrown out of the hunters' lodge. **Azra** steps in with gear and offers a hunt.
+  - **Azra hasn't formally joined them** (author). Originally she was merely accompanying them for a short while. In the revision she's **actively looking for Artemis to make amends because of her dream** (the Cerulean Dream). He's hesitant and very resistant at first but warms up to the idea over the day he spends with her. They're still not on particularly good terms because of what she's done in the past.
   - They track a flying predator. Artemis provokes it, and they end up trapped in an ancient underground complex full of dead sacred yris and old victims. Azlan is sure they are walking to their deaths.
 - **Kiro first crosses paths with the gang in Suran.** *(Proposed: Amabi fled the High King, so an Inquisitor sent to Suran after him could explain Kiro being there.)*
 - **Amari:** his third failure. He is done with Artemis's games and **decides on his own to kill him**, though he was never hired to.
@@ -147,13 +148,15 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Suran's ritual murders and the symbols around corpses (Neru'Augma?).
   - Mirak saves Artemis and starts teaching him kinmatter.
 
-**The Suran episode: Artemis is lost** (author's draft notes; full text verbatim in `sources/draft-notes-suran-lost.md`)
-- **Placement *(proposed)*: Ep 12**, running alongside the Alfor/Kiro plotline. It follows Ep 10 in Suran, ends with the gang heading for Yeni/Orsena (Ep 14's setting), and covers the old-draft clues of Artemis being "carried away" and Mirak. *Check with the author:* is this Ep 12, or part of Ep 10 or 14?
+**The Suran storyline: Artemis is lost** (author's draft notes; full text verbatim in `sources/draft-notes-suran-lost.md`; the old Ep 12 draft is summarized in `sources/episode-summaries.md`)
+- **Placement *(proposed)*:** after Ep 10, before Orsena (Ep 14). The author's notes center on story beats, not episode numbers, so this has no number yet. The old Ep 12 draft covered it, but Ep 12 is now Alfor's, so this may share Ep 12 with the Alfor/Kiro plotline or sit in Ep 14.
+- **The Suran storyline doesn't happen exactly the same way in the revision** (author). Treat the beats below as the latest notes, not a fixed sequence.
 - **Setup:** the entire gang is split up after their arrival in Suran. Artemis is lost, and Azra and Azlan are searching for him.
-- **OLD beats** (the author's labels; *open:* are these replaced by the NEW beats, or kept?):
-  - An old woman confronts Artemis on sins from his past. Mirak tries to defuse it, but Artemis concedes and leaves to find his friends.
+- **OLD beats** (the author's labels; **replaced by the NEW beats** under his rule of thumb, unless both can work together. *(Proposed: the old woman's confrontation could still work alongside the weeper.)*):
+  - An old woman confronts Artemis on sins from his past. Mirak tries to defuse it, but Artemis concedes and leaves to find his friends. (In the old Ep 12 draft she's the shopkeeper Minoa, mother of Aprea and of **Ano**: "They say Oies walks among men.")
   - At the meeting place he finds everyone except Koto and Prince Amersi. Azlan says he was just out looking for him; Artemis finds it hard to believe. Aila fills him in.
   - Chased by Keiran warriors, Aila and Azlan get split from Artemis and Tanzu. Artemis uses kinmatter to evade them.
+- **His captors** (author) are low-tier members of **Neru'Augma** who capture people and hold them in discreet locations for **S'Afar** to drain their energy. They don't know of Mirak or Artemis. See *World lore* below.
 - **NEW: the weeper.**
   - The weeper takes an unfamiliar form, as all weepers do by nature. When Artemis questions it, its visage takes shape and he recognizes **Afina**.
   - He tries to reconcile with his past but is truly uncertain he ever came to terms with it. The weeper opens its eyes and he feels it peering into his soul.
@@ -172,16 +175,18 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - They continue up to **Yeni** (now Orsena), with Azra closely following.
 - **Conflicts and gaps (flagged, not merged):**
 
-  | Point | Plan / Notion | This draft |
-  |---|---|---|
-  | Yeni | Renamed **Orsena** | "continue their journey up to Yeni" (read as Orsena) |
-  | Keiran | Keiran Clan | "Kieran Warriors" (spelling slip) |
-  | Azra joining | Ep 10 (Notion): Azra already hunts with Artemis and Azlan, and they leave the ruins together | Artemis invites her to travel with them at the lodge. Did she part ways after Ep 10? |
-  | Why Azra hunts | Ep 10: the flying predator | Here: she's hunting Neru'Augma |
-  | Koto's group | Ep 10 ends with them fleeing burning Suran with Queen Ai and Amersi | They're at a hideout in Suran; Tanzu is captured at a slave auction. Where are Ai and Amersi? (OLD beats: Koto and Amersi away) |
-  | Tanzu | Ep 10: badly hurt and out of action | Gone all day with Aila, then captured |
-  | Artemis's absence | Old drafts: thrown from a wagon, "carried away" by two figures, saved by Mirak | "captured" for several days; the weeper and dream. How do the captors, the weeper and Mirak connect? |
-  | Afina | Origins stay unknown; no grand revelation | Weeper wears her face, and "that is not her." Consistent: a demon, not a revelation |
+  | Point | Plan / Notion | This draft | Status |
+  |---|---|---|---|
+  | Yeni | Renamed **Orsena** | "continue their journey up to Yeni" | Read as Orsena |
+  | Keiran | Keiran Clan | "Kieran Warriors" | Spelling slip |
+  | Azra joining | Ep 10: she accompanies them, not formally joined | Artemis invites her at the lodge | **Resolved:** this is where she formally joins |
+  | Why Azra hunts | Ep 10: the flying predator; making amends | Here: she's hunting Neru'Augma | Consistent: a new goal after Ep 10 |
+  | Koto's group | Ep 10 ends with them fleeing burning Suran with Queen Ai and Amersi | Back at a hideout in Suran; Tanzu captured at a slave auction | Open: the revision differs, to reconcile when planned |
+  | Tanzu | Ep 10: badly hurt and out of action (old Ep 12: leg brace from Amabi) | Gone all day with Aila, then captured | Open: as above |
+  | Artemis's absence | Old drafts: thrown from a wagon, carried off, saved by Mirak | "captured" for several days | **Resolved:** Neru'Augma's low-tier members |
+  | What a weeper is | Old Ep 12 (Mirak): "Remnants of ones ka that can't move on due to a tragic passing" | Author now: a spirit that shows itself to those with unresolved trauma | Latest answer wins; open whether both are true |
+  | Artemis's origin | Origins stay unknown; no grand revelation | Old Ep 12: Mirak's white-haired master, "She would've wanted me to," "there could be a slight chance" of a connection | **Conflict:** that hint leans toward a revelation. Keep, soften, or cut? |
+  | Afina's weeper | Origins stay unknown | Wears her face, and "That is not her" | Consistent: a demon, not a revelation |
 
 **Ep 14. "Strangers & Foes"** (WIP in Notion, old draft)
 - Old-draft beats:
@@ -216,6 +221,11 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
+
+## World lore from the author's answers
+- **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
+- **Weepers** (author): an apparition, a spirit that shows itself to those with unresolved trauma. They're myth in the world; very few people know of them, and many write them off as hallucinations or dreams. Explored in the old Ep 12 draft, where Mirak calls them remnants of a ka that can't move on and warns: "Upset them and you'll be dragged into the sunken realm."
+- *Wiki gap:* the wiki has no page for weepers or for Quintecrakin yet.
 
 ## Character arcs
 
@@ -276,7 +286,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** First old notes are in; more are coming.
-3. **The Suran episode** (Artemis lost). Confirm it's Ep 12; OLD vs NEW beats; the conflicts table under it.
+3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu; and Mirak's white-haired master hint versus "origins stay unknown" (see the table under it).
 4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
@@ -288,6 +298,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - 30A is one of the 15 slots, and 1A counts differently (so the 15 are Eps 2–28 plus 30A).
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
+- The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
 - The Trion gaol scene: the Ep 8 (Notion) version stands over the old Trion Prison note.
