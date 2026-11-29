@@ -1,6 +1,6 @@
 # Old notes: Phylomina (from the author, 29 Nov 2026)
 
-Copied verbatim as sent. These are **old notes**: where they disagree with the Notion beats or later answers, see the conflicts table in `../season-1.md` (Ep 8). More notes are coming.
+Copied verbatim as sent. These are **old notes**: where they disagree with the Notion beats or later answers, the plan wins. **The Trion Prison scene below is superseded by the Ep 8 version in `../season-1.md`** (author: keep Ep 8). More notes are coming.
 
 ---
 

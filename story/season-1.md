@@ -116,18 +116,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **The group refuses to free Tibs.** He laughs and is *proud* that Artemis finally refused to be manipulated. His last help is a secret passage to the abandoned Trion shipyard.
   - Artemis frees Aila, and they **escape by sea**, leaving Tibs behind.
   - As he leaves, Artemis repeats: **"Remember, Tibs. Let me find out."**
-- **Conflicts with the author's old Trion Prison note** (`sources/old-notes-phylomina.md`). Not merged; the Notion beats above stand until the author picks:
-
-  | Point | Notion beats (above) | Old note |
-  |---|---|---|
-  | How long Tibs has been inside | Planning a way out "about a week"; arrested at the end of Ep 6 | "trying to get out of the prison for several years now" |
-  | What gets Artemis talking | Tibs pitches "one last score" | Artemis ignores him until Tibs asks if he wants to know "why he's been sending all those 'headhunters' after him" |
-  | The breakout pitch | "Common folk, prisoners, gaolers, I've got eyes and ears everywhere." | "Peasants, prisoners, you name it. They'll all storm the capital." |
-  | Running out of time | "Truth is, I've been running out of options… and running short on time." | "Truth is, I'm running out of options...and running low on time." |
-  | Tibs' last plea | "Well, do I have to beg, kid? Did you wanna get out of here or not?" | "Please, Artemis. Will you help me?" (Artemis turns back "conjuring up a scheme of his own") |
-  | The Midori question | "…you said she was arrested… Was I a fool to trust you?" / "Then where is she?" | "…you said she was arrested by Talvarian Knights... Was that a lie?" / "Then she should still be here, right?" |
-  | Threat on leaving | "Remember, Tibs. Let me find out." (after "Let me find out she died and I'll–") | He'll find out whether Tibs lied, "and if she isn't there, then he'll kill Tibs himself." |
-  | Setting | Trion's gaol, with Azlan and Aila | "Trion Prison"; Azlan and Aila not mentioned |
+- **Old version superseded** (author, 29 Nov 2026: keep Ep 8). The old Trion Prison note in `sources/old-notes-phylomina.md` is kept only as a source.
 - **Amari** learns that his client has been arrested and **keeps hunting Artemis anyway**. This is his second failure.
 - **After the escape:** Tibs' crew eventually **frees him off-screen** (author). See Act III for his return.
 
@@ -250,7 +239,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
-2. **Phylomina.** First old notes are in; more are coming. Pick a version of the Trion gaol scene (see the conflicts table under Ep 8). Who is the guy Azra met while solo?
+2. **Phylomina.** First old notes are in; more are coming. Who is the guy Azra met while solo?
 3. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
@@ -263,6 +252,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
+- The Trion gaol scene: the Ep 8 (Notion) version stands over the old Trion Prison note.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
