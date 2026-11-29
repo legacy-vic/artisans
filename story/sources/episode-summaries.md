@@ -185,3 +185,17 @@ A screenplay-style script covering Artemis from about age 8 to about 14. Time ju
   - They promise help, but only after an "esteemed guest" arrives.
   - Amersi confesses his love. Koto and Amersi have been betrothed since childhood.
 - **Cliffhanger:** a swordsman in a blue kimono recognises Koto. *[The draft ends]*
+
+## Old Ep 12: "Ab Ovo" (outdated draft, last edited June 2023; Drive doc "Episode 12")
+The plan now refocuses Ep 12 on Alfor, and the author says the Suran storyline "doesn't happen exactly the same way in the revision." Kept here for its beats and lore.
+- **Captured:** Artemis wakes being carried at night by two voices. "Safar wants him alive. Beaten, but alive." / "He'll end up draining me for being nosy." One punches him out.
+- **Buried in sand** up to his neck beside about thirteen sun-baked heads, attacked by peccas. He prays (to Phera, to Abec), remembers Mirak's "organic flow… like the blood rushing through my veins," and frees himself with **kinmatter** for the first time.
+- **The weepers:** near Mandor Canyon he sees four bright blue humanoid figures, then a small translucent blue figure "weeping in their palms." He touches its hand, everything vanishes, and it has **Afina's** face; she snaps her head up "staring through him" and he passes out.
+- **Mirak** finds him (his tjarka fetched Mirak), doubts he used kinmatter ("You *think* you did it"), traps his legs in sandstone, then decides to train him: "Your training's only just begun."
+- **Training at an oasis:** stone stacking over eight attempts. Mirak: "The true purpose of a jotuun is to protect the balance of all matter that makes life possible." The jotuun were nearly eradicated about 200 years ago for refusing the Zuul Union; Mirak is "the last jotuun."
+- **Mirak's reasons:** "She would've wanted me to." Artemis reminds him of his **master**: "Your complexion, your eyes, your blemishes, your hair-". Artemis asks if there could be a connection; Mirak: "…there could be a slight chance. She had a very adventurous spirit."
+- **The murk** (second of the year): they shelter from grolls, then save a woman (**Aprea**) and two children from three grolls and take her to Suran.
+- **The antiques shop:** her mother, the **shopkeeper Minoa**, says "They say Oies walks among men" and accuses Artemis. Aprea: "His name was Ano." Artemis admits it. (This is the "old woman" OLD beat.)
+- **Weepers explained** (Mirak): "Remnants of ones ka that can't move on due to a tragic passing." "Upset them and you'll be dragged into the sunken realm."
+- **The safehouse:** Aila (unusually affectionate and owning her fault), Tanzu with Amabi's leg brace (wydjet attack), Amabi. Azlan left "with some blonde lady" (Azra); Koto is at the pier with the Prince.
+- **Mirak warns** that Amabi is on "the Czarr's kill order," hunted by "the Imperial Pleiad… Zuul's hand." It ends with Trion guards spread across the city looking for them.
