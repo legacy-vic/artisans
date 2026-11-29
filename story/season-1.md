@@ -1,7 +1,7 @@
 # Artisans: Season 1 plan (Artemis storyline)
 
 > **Status:** working draft for discussion.
-> - **Canon:** Episodes 1A, 2 and 4 (Google Drive scripts); the beats for Eps 6, 8 and 10 in the **CCG – Episode List** Notion database; the author's answers in planning sessions; the wiki at 211 ABU.
+> - **Canon:** Episodes 1A, 2 and 4 (Google Drive scripts); the beats for Eps 6, 8 and 10 in the **CCG – Episode List** Notion database; the author's answers in planning sessions (latest round: 29 Nov 2026); the wiki at 211 ABU.
 > - **Loose guides:** the old drafts of Eps 10 and 14.
 > - **Proposed:** anything else, marked *(proposed)*.
 
@@ -9,8 +9,10 @@
 - **Season 1 has 30 episodes and two storylines.**
 - **Eps 1 and 30 are both split in half.** Artemis has **1A** and **30A**. The B halves belong to the other storyline and are separate from Artemis's events.
 - **In between, Artemis's storyline takes the even-numbered episodes**, 2 through 28. Some of them are told from another character's point of view; Ep 6 is Azra's.
-  - Including 30A, that's 16 episode slots. *Check:* is 30A the 15th episode (in place of one of 2–28), or does it make 16?
+  - **30A is one of the 15 episode slots** (author), not a 16th.
+  - *Check:* 1A + the fourteen even episodes 2–28 + 30A comes to 16, so one of these doesn't count as a full slot. Does 1A (or the 1A/30A pair) count differently, or does one even episode go to the other storyline?
 - **The odd-numbered episodes follow the other storyline** and are not covered here.
+- **The two storylines don't cross before Eps 30A/30B** (author).
 
 ## Logline
 White-haired orphans with nothing to their names start out in the slums of Kama and end up changing the known world. A thief who believes he is cursed is pulled into a royal feud, a war across two continents and a fight against a resurrected tyrant's enforcer. When the dust settles, a new High Queen sits on the High Throne and an era ends.
@@ -18,6 +20,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ## Theme: *Sic Parvis Magna* ("greatness from small beginnings")
 - **Artemis**, "the seed of Oiyas", believes "nothing about my life means anything." The season argues the opposite.
 - **Belonging.** Midori tells him: "I want you to do something that makes you feel like you belong." Azlan's grandfather says: "A family is like a tree… the roots keep them all together." The found family of the season becomes the answer to the family Artemis lost at the Trials.
+  - Belonging is **chosen, not inherited.** Artemis's and Afina's origins stay unknown. The author: "I don't want a revelation, if there is one, to be grand or give Artemis a sense of newfound belonging. His character ends up a lone sojourner because in his eyes, he has no people but the ones he chose, and who chose him."
 - **Power and trust.** Abasse warns: "You will place your trust in the untrustworthy." Tibs' love comes "with strings attached." In the end the threat is the very throne everyone defends.
 
 ## The endgame (decided)
@@ -69,7 +72,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - In Sulala's alleys, **Amari, "the Tirvaan,"** the headhunter Tibs hired, scares off the slavers and stares at Artemis.
 - **Still to write:**
   - Who is with Koto.
-  - **Aila Dueval is introduced.** She was first introduced in the old Ep 6. *How* they meet is still open and may change completely with the revisions.
+  - **Aila Dueval is introduced** (author): Aila comes back to Pa'iq looking to collect what's owed to her, and she finds a "white haired man" who's rumored to be why Pa'iq fell. She captures him and Tanzu, who attempted to help him, and it plays out similarly to the old introduction (from the old Ep 6).
   - The way home to Trion.
   - **Artemis and Azlan are arrested**, and Koto feels she is to blame. Ep 8 needs this.
 
@@ -77,6 +80,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 **Ep 6. "Among Thieves"** (Notion beats). Told from **Azra's** point of view.
 - **Chronology:** Ep 6 likely happens **before Ep 4**. Tibs is arrested after the failed heist and has a while in Trion's gaol to think things over before Artemis arrives in Ep 8.
+- **The raid at the end of Ep 6 is Tibs' arrest near Trion** (author). The gang's hideout is near Trion; the heist itself can happen elsewhere.
 - **I:** Azra wakes from the **Cerulean Dream**: she and Artemis lie silent in a field of blue reeds, a peace like death. She takes it as an omen. She keeps a hyper-disciplined routine and clutches **a trinket Artemis gave her** years ago. She stands apart from the gang, and the spark she had in 1A is gone.
 - **II:** Tibs pitches a **heist** that will settle everyone's debts, and he will lead point himself. The target is most likely the **Bank of Pearls**. He looks strained. In private he admits he is filling in for Artemis because she failed to bring him in: "It would've been perfect. You ever taste perfect, Azra?"
 - **III:** Her crew is a rival who resents Tibs' favour, a Tibs fanatic, and an orphan boy who idolises her and whom she keeps at arm's length. The alarm is raised and someone Tibs promised would be fine dies. Azra saves the boy. Tibs snaps: "If you had done what you were told and brought my boy back!"
@@ -88,7 +92,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 **Ep 8. "Consequences of Conviction"** (Notion beats)
 - **I:**
   - Artemis and Azlan are in **Trion's gaol**, where their relationship breaks down. Azlan is fed up with Artemis's recklessness, and Artemis won't take responsibility. They still have to work together.
-  - **Tibs is a prisoner there too**, the result of Ep 6's raid. He plays the concerned father figure, and Artemis plays along while planning to leave him behind.
+  - **Tibs is a prisoner there too**, the result of Ep 6's raid near Trion. He plays the concerned father figure, and Artemis plays along while planning to leave him behind.
   - **The scene between Tibs and Artemis** (the author's beats):
     - Tibs has spent his time inside thinking it over and **learned the wrong lessons**. He pitches Artemis on **one last score**, and Artemis sees right through it.
     - Tibs says he has been planning a way out for about a week, with "his boys" on the outside ready to stage a prison break. "Common folk, prisoners, gaolers, I've got eyes and ears everywhere."
@@ -100,6 +104,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
     - Artemis turns back: "All those years ago when I asked what happened to Midori, you said she was arrested… Was I a fool to trust you?" Tibs, stunned, hesitates: "No." Artemis: "Then where is she?"
     - Tibs squints, searching for words. That small hesitation sets Artemis off, and he steps in close: "Let me find out she died and I'll–"
     - Tibs cuts him off: **Midori is alive and has been living in Phylomina for the last few years.**
+    - *(Author: the earlier "she was arrested" was a lie.)*
     - Artemis still has no real reason to trust him and steps back to think.
   - **Aila** is in the gaol as well. She looks out only for herself, and Artemis tries to win her trust.
 - **II:**
@@ -112,6 +117,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Artemis frees Aila, and they **escape by sea**, leaving Tibs behind.
   - As he leaves, Artemis repeats: **"Remember, Tibs. Let me find out."**
 - **Amari** learns that his client has been arrested and **keeps hunting Artemis anyway**. This is his second failure.
+- **After the escape:** Tibs' crew eventually **frees him off-screen** (author). See Act III for his return.
 
 **Ep 10. "Joint Efforts"** (Notion beats, plus the old draft)
 - Suran's gates are closed to them, so they set up in the shanty district outside the walls and split up for money.
@@ -128,7 +134,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **End:** the two halves are still apart but heading for the same place, and their separate aims merge into one effort.
 
 **Ep 12. "Ab Ovo"** *(title may change; WIP in Notion)*
-- It was first meant as a flashback to Artemis's youth, which 1A now covers, so the author is considering **refocusing it on Alfor and those around him**.
+- It was first meant as a flashback to Artemis's youth, which 1A now covers, so it is **refocused on Alfor and those around him** (author).
+- **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
 - *(Proposed)* contents:
   - **High Sonham:** the recluse High King at 78, infertile and heirless.
   - **Zuul's Hand:** the seven, including Kiyana. Kiro reports back on the gang in Suran.
@@ -150,29 +157,30 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Pending the author's beats.**
 
 ### Act III: The rising storm (16, 18, 20) *(proposed)*
-- **Amari's showdown.** He has gone rogue to kill Artemis, and Tibs, in gaol, doesn't know. Ep 16 or 18. Proposed: if Tibs ever learns of it, he turns against Amari.
+- **Amari's showdown and Tibs' end** (author). Amari has gone rogue to kill Artemis. Tibs, freed off-screen by his crew, returns, and **his return is what ends him**: he attempts to stop Amari from trying to kill Artemis, but Amari stabs him so that he can continue trying to kill Artemis. *(Proposed: Ep 16 or 18.)*
 - **The Bank of Pearls:** what the heist in Ep 6 was after, and its fallout. Orsena is jointly ruled by the Bank and the Savvad crown, so it is already the setting of Ep 14.
 - **Azra acts on her choice**, as Ep 6 sets up. She brings back the trinket and the Cerulean Dream.
-- **Midori in Phylomina.** Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. *(Proposed: Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out.")*
-- **The truth about Afina.**
+- **Midori in Phylomina** (confirmed plot point). Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out."
+  - The author has detailed notes for this and will bring them when this part is planned.
 - **Augmen returns.** Neru'Augma completes the resurrection.
 - **Karlaine falls** (about Ep 20). Augmen levels it, possibly during the Royal Conclave.
 
 ### Act IV: War of two continents (22, 24, 26) *(proposed)*
 - The Blood Empress strikes, with Khusan's Gurtai and Scylla.
-- **Azra meets Vaenera**, her half-sister, and Luscena.
+- **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
 - The gang allies with Alfor, and **Kiro**, their attacker in Ep 14, now fights alongside them.
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" and for Azlan's "sacrifices."
 
 ### Act V: A new era (28, 30A) *(proposed)*
 - **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera. Alfor becomes the final threat.
-- **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. Proposed: the A and B halves bring both storylines to a close together.
+- **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
 
 ## Character arcs
 
 **Artemis** goes from cursed nobody to the one who stopped Augmen.
+- **Origin:** unknown, and meant to stay that way. No grand revelation and no newfound belonging: he ends up a lone sojourner whose only people are the ones he chose, and who chose him.
 - **Flaw:** recklessness and grabbing for proof ("I need this"; choosing the cargo over Tanzu). Ep 8 makes him face what it costs.
 - **Turn:** in Ep 8 he refuses Tibs' strings, and Tibs is proud of him for it. The rest of the season moves him from refusing to be used to choosing people over prizes.
 - **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (Ep 12 or 14), then mastery (Act IV).
@@ -192,13 +200,13 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **He cares about Artemis**, and only about Artemis. "No loose ends" is his dark side talking; he doesn't truly want Artemis dead.
 - **Ep 6:** his heist collapses and he grows paranoid.
 - **Ep 8:** jailed after thinking it over, he **learns the wrong lessons** and tries "one last score" on Artemis. When his confidence cracks, the person underneath shows through: he says he never wanted to chase Artemis, has been trying to change, and is running out of friends and time.
-- He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis.
-- He doesn't know that Amari has gone rogue.
+- He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a lie.
+- His crew frees him off-screen. **His return ends him:** he tries to stop Amari from killing Artemis, and Amari stabs him. Proof, at the end, that Artemis was the one person he truly cared about.
 
 **Amari, "the Tirvaan"**
 - A headhunter known across Bali and Abu, hired by Tibs to bring Artemis in.
 - He fails three times (Eps 6–10). His professional pride turns personal, and he **decides on his own to kill Artemis**.
-- He keeps hunting after Tibs' arrest.
+- He keeps hunting after Tibs' arrest, and **stabs Tibs** when Tibs tries to stop him (Act III).
 - His title echoes the tirvaan that took Afina's group in Ep 1A.
 
 **Kiro**
@@ -216,26 +224,28 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - Her conscience works on Koto.
 
 **Aila Dueval**
-- She is introduced in the revised Ep 4, with the circumstances still open.
+- She is introduced in the revised Ep 4: back in Pa'iq to collect what's owed to her, she captures the "white haired man" rumored to be why Pa'iq fell, and Tanzu with him.
 - Cellmate in Ep 8, then a reluctant ally who only looks out for herself.
 - A strong candidate for "trust in the untrustworthy."
 
 ---
 
 ## Open questions for the author
-1. **The heist leg-work.** How does a Bank of Pearls heist, in Orsena in the Anklan Isles, end with Tibs in **Trion's** gaol? *(proposed options)*
-   - **(a)** The target is a Bank of Pearls shipment or branch on Talvarian ground, near Trion.
-   - **(b)** Tibs is caught in the Anklan Isles and **handed over to Trion**, because Onfroi wants him for the Kama gang or for Azlan's homestead.
-   - **(c)** The gang's hideout is near Trion (Tibs "has a place in Trion"), and the raid at the end of Ep 6 is the arrest. The heist itself can happen anywhere.
-   - With Ep 6 now before Ep 4, option (c) fits best: the raid at the end of Ep 6 ends with Tibs in Trion's gaol.
-2. **How Aila is introduced** in the revised Ep 4.
-3. **Midori.**
-   - Why is she in Phylomina, and did she leave by choice?
-   - In Ep 1A, Tibs tells the elders she "had things to do before she left her kids in my care." Later he told Artemis she had been **arrested**. Was that a lie on top of a lie, or did the arrest really happen and later lead to Phylomina?
-   - What does Tibs still know that he isn't saying?
-4. **Afina and Artemis's origin.** These are still open.
-5. **Do the two storylines cross** before 30A/B?
-6. **Tibs after Ep 8.** His crew is still outside with a breakout ready. Do they spring him later, off-screen or in an odd episode? *(Proposed: Tibs comes back free in Act III, which makes "Let me find out" a live threat.)*
+1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
+2. **Phylomina.** The author's detailed notes for this plot point come when it gets planned.
+3. **The episode count.** See the *Check* under Structure.
+4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+
+### Resolved (29 Nov 2026)
+- Tibs is freed off-screen by his crew, and his return ends him (Act III).
+- "She was arrested" was a lie.
+- Aila's introduction in Ep 4.
+- Afina's and Artemis's origins stay unknown.
+- The storylines don't cross before 30A/30B.
+- 30A is one of the 15 slots.
+- The raid at the end of Ep 6 is the arrest near Trion.
+- The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
+- Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
@@ -247,3 +257,5 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 | Keiran Clan | "Kieran" (old Ep 10) | Keiran Clan | A spelling slip. |
 | Koto's mother | "Queen Avia" (old Ep 14) | Queen Kota Talvo | The old draft uses an outdated name. |
 | Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Fix the stray "he" in the scripts. |
+| Midori's fate | "arrested" (Tibs, before Ep 8) | — | **Resolved:** a lie. She is alive in Phylomina. |
+| Aila's introduction | old Ep 6 | — | **Resolved:** moved to the revised Ep 4, at Pa'iq. |
