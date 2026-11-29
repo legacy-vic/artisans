@@ -116,6 +116,18 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **The group refuses to free Tibs.** He laughs and is *proud* that Artemis finally refused to be manipulated. His last help is a secret passage to the abandoned Trion shipyard.
   - Artemis frees Aila, and they **escape by sea**, leaving Tibs behind.
   - As he leaves, Artemis repeats: **"Remember, Tibs. Let me find out."**
+- **Conflicts with the author's old Trion Prison note** (`sources/old-notes-phylomina.md`). Not merged; the Notion beats above stand until the author picks:
+
+  | Point | Notion beats (above) | Old note |
+  |---|---|---|
+  | How long Tibs has been inside | Planning a way out "about a week"; arrested at the end of Ep 6 | "trying to get out of the prison for several years now" |
+  | What gets Artemis talking | Tibs pitches "one last score" | Artemis ignores him until Tibs asks if he wants to know "why he's been sending all those 'headhunters' after him" |
+  | The breakout pitch | "Common folk, prisoners, gaolers, I've got eyes and ears everywhere." | "Peasants, prisoners, you name it. They'll all storm the capital." |
+  | Running out of time | "Truth is, I've been running out of options… and running short on time." | "Truth is, I'm running out of options...and running low on time." |
+  | Tibs' last plea | "Well, do I have to beg, kid? Did you wanna get out of here or not?" | "Please, Artemis. Will you help me?" (Artemis turns back "conjuring up a scheme of his own") |
+  | The Midori question | "…you said she was arrested… Was I a fool to trust you?" / "Then where is she?" | "…you said she was arrested by Talvarian Knights... Was that a lie?" / "Then she should still be here, right?" |
+  | Threat on leaving | "Remember, Tibs. Let me find out." (after "Let me find out she died and I'll–") | He'll find out whether Tibs lied, "and if she isn't there, then he'll kill Tibs himself." |
+  | Setting | Trion's gaol, with Azlan and Aila | "Trion Prison"; Azlan and Aila not mentioned |
 - **Amari** learns that his client has been arrested and **keeps hunting Artemis anyway**. This is his second failure.
 - **After the escape:** Tibs' crew eventually **frees him off-screen** (author). See Act III for his return.
 
@@ -161,7 +173,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **The Bank of Pearls:** what the heist in Ep 6 was after, and its fallout. Orsena is jointly ruled by the Bank and the Savvad crown, so it is already the setting of Ep 14.
 - **Azra acts on her choice**, as Ep 6 sets up. She brings back the trinket and the Cerulean Dream.
 - **Midori in Phylomina** (confirmed plot point). Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out."
-  - The author has detailed notes for this and will bring them when this part is planned.
+  - Old notes are in `sources/old-notes-phylomina.md` (verbatim); more are coming.
+  - **Midori and Artemis's mother** (old note). Artemis asks: "When my mom left me at the orphanage, what did she look like?" Midori: "I'm not sure, she was wearing a cloak." Seeing him lose a certain spark, she tells him more: "But I will never forget the way her hands and her voice quivered when she asked me if I would look after you. She said you would be killed if she kept you, then gave you the most passionate embrace I've ever seen a mother give. I had a feeling I was her last and only option." Artemis tears up, "never knowing the woman who loves him more than anyone else ever had." They hug and she caresses his hair as she used to. Midori: "I tried my hardest, I really did... Did I do a good job?" He reassures her she did a fantastic job as a mother.
+    - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
+  - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
 - **Augmen returns.** Neru'Augma completes the resurrection.
 - **Karlaine falls** (about Ep 20). Augmen levels it, possibly during the Royal Conclave.
 
@@ -193,7 +208,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - She goes from Tibs' favourite to someone who chooses for herself.
 - **Ep 6 is the turning point:** her loyalty dies.
 - The trinket and the Cerulean Dream: the dream of her and Artemis lying still in blue reeds reads as a foreshadowed death or afterlife.
-- Then the hunt with Artemis (Ep 10), and later meeting Vaenera.
+- Then the hunt with Artemis (Ep 10), and later meeting Vaenera in Phylomina.
+- **The rift with Artemis** (old Phylomina note, author). After he overhears her with Vaenera, Artemis never brings it up, but when Azra asks him deep questions he tells her to ask another guy. She says she wants his input; he leaves anyway. The animosity snowballs until they stop talking altogether for a while, **until the end of S1**.
+  - **Into S2:** they're back to talking, but only on a surface level about their shared trauma of S1. Artemis points out they've been down this road before: they trauma bonded after the Kashif Trials, and in the years since Azra continually used that to hurt him, who trusted her. He makes a stand: he's done talking about how he feels with her, and sees her only as a distant acquaintance, nothing more.
+  - *Open:* who is the guy Azra met while solo, and when did she go solo (between Ep 6 and Ep 10)?
 
 **Tibs**
 - A father figure whose love comes with strings.
@@ -232,7 +250,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
-2. **Phylomina.** The author's detailed notes for this plot point come when it gets planned.
+2. **Phylomina.** First old notes are in; more are coming. Pick a version of the Trion gaol scene (see the conflicts table under Ep 8). Who is the guy Azra met while solo?
 3. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
