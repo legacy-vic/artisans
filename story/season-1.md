@@ -181,7 +181,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   | Keiran | Keiran Clan | "Kieran Warriors" | Spelling slip |
   | Azra joining | Ep 10: she accompanies them, not formally joined | Artemis invites her at the lodge | **Resolved:** this is where she formally joins |
   | Why Azra hunts | Ep 10: the flying predator; making amends | Here: she's hunting Neru'Augma | Consistent: a new goal after Ep 10 |
-  | Koto's group | Ep 10 ends with them fleeing burning Suran with Queen Ai and Amersi | Back at a hideout in Suran; Tanzu captured at a slave auction | Open: the revision differs, to reconcile when planned |
+  | Koto's group | Ep 10 ends with them fleeing burning Suran with Queen Ai and Amersi | Back at a hideout in Suran; Tanzu captured at a slave auction | Partly resolved (author): Koto and Amersi stay with everyone; the gang splits in Suran and regroups there days later |
   | Tanzu | Ep 10: badly hurt and out of action (old Ep 12: leg brace from Amabi) | Gone all day with Aila, then captured | Open: as above |
   | Artemis's absence | Old drafts: thrown from a wagon, carried off, saved by Mirak | "captured" for several days | **Resolved:** Neru'Augma's low-tier members |
   | What a weeper is | Old Ep 12 (Mirak): "Remnants of ones ka that can't move on due to a tragic passing" | Author now: a spirit that shows itself to those with unresolved trauma | Latest answer wins; open whether both are true |
@@ -214,7 +214,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - The Blood Empress strikes, with Khusan's Gurtai and Scylla.
 - **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
 - The gang allies with Alfor, and **Kiro**, their attacker in Ep 14, now fights alongside them.
-- **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" and for Azlan's "sacrifices."
+- **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices."
 
 ### Act V: A new era (28, 30A) *(proposed)*
 - **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera. Alfor becomes the final threat.
@@ -225,6 +225,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 ## World lore from the author's answers
 - **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
 - **Weepers** (author): an apparition, a spirit that shows itself to those with unresolved trauma. They're myth in the world; very few people know of them, and many write them off as hallucinations or dreams. Explored in the old Ep 12 draft, where Mirak calls them remnants of a ka that can't move on and warns: "Upset them and you'll be dragged into the sunken realm."
+- **Abasse's sight** (author): she can see things, sometimes spiritual energy, but cannot always make sense of them. Both "the god beyond a cracked wall" and "The demon likes you. Do not let it in" **pertain to Augmen**.
 - *Wiki gap:* the wiki has no page for weepers or for Quintecrakin yet.
 
 ## Character arcs
@@ -238,7 +239,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
-- His father's death in Ep 1A is still open. Does he learn that Tibs' gang caused it?
+- **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
+  - *(Proposed timing, pick one:)* **(a)** Act III, when Tibs returns and dies, so Azlan's anger at Artemis lands on top of Artemis's grief for Tibs. **(b)** Act V, alongside Alfor's revelations, so the "truth comes out" beat hits the gang and the throne at once. **(c)** Held for S2, as the break that follows Artemis and Azra's rift. Recommended: (a), because Tibs is the one who can confirm it, and Abasse's "sacrifices" pays off in Act IV with Azlan staying anyway.
 
 **Azra**
 - She goes from Tibs' favourite to someone who chooses for herself.
@@ -247,6 +249,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - Then the hunt with Artemis (Ep 10), and later meeting Vaenera in Phylomina.
 - **The rift with Artemis** (old Phylomina note, author). After he overhears her with Vaenera, Artemis never brings it up, but when Azra asks him deep questions he tells her to ask another guy. She says she wants his input; he leaves anyway. The animosity snowballs until they stop talking altogether for a while, **until the end of S1**.
   - **Into S2:** they're back to talking, but only on a surface level about their shared trauma of S1. Artemis points out they've been down this road before: they trauma bonded after the Kashif Trials, and in the years since Azra continually used that to hurt him, who trusted her. He makes a stand: he's done talking about how he feels with her, and sees her only as a distant acquaintance, nothing more.
+  - **Not a Zuul** (author): Azra herself isn't related to any Zuul, but her half-sister is. Vaenera's father Alexium was the son of Prince Archon Zuul and Dendrilla Ariadne (wiki). *(Proposed: fix the wiki's Zuul family callout on Azra's page, or reword it to make clear the link is through Vaenera.)*
+  - **Tibs in Morowai** (author): him being there "may have just been intentional," and we learn more about his intentions each time we see him. *(Proposed: Tibs knew the raid was coming through Kade Asher's old crew, and was there for Azra as a child worth something, before he grew to care about the orphans. Each appearance adds a piece, and the last piece lands before his death in Act III.)*
   - The guy Azra met while solo isn't important; he'll get a name when the episode is written (author). *Open:* when did she go solo (between Ep 6 and Ep 10)?
 
 **Tibs**
@@ -272,15 +276,18 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 **Koto**
 - She goes from obedient princess to someone who acts on conscience.
 - Her guilt in Ep 8, her rescue of Suran's royals in Ep 10, and the pull between Amersi and Artemis.
+- **After Suran** (author): Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups in Suran days later.
 
 **Tanzu**
 - She acts first and asks later: the jailbreak in Ep 8, saving Koto in Ep 10.
 - Her conscience works on Koto.
+- **Pa'iq** (author): her father **Amesh is dead** from the groll attack. **Akir survived but is missing.** *(Proposed: Akir is searching for Tanzu, and turns up in Act III or IV, possibly through the Suran slave trade or a Neru'Augma holding site. His return makes Tanzu choose between the man sworn to protect her and the family she picked.)*
 
 **Aila Dueval**
-- She is introduced in the revised Ep 4: back in Pa'iq to collect what's owed to her, she captures the "white haired man" rumored to be why Pa'iq fell, and Tanzu with him.
+- She is introduced in the revised Ep 4: back in Pa'iq to collect what's owed to her (author: **Amesh's debt to the Crimson Shroud**; Amesh died in the groll attack), she captures the "white haired man" rumored to be why Pa'iq fell, and Tanzu with him.
 - Cellmate in Ep 8, then a reluctant ally who only looks out for herself.
 - A strong candidate for "trust in the untrustworthy."
+- *(Proposed: with Amesh dead, Tanzu is the only thing left of the debt. Aila's arc goes from collector to protector of the one person she came to collect.)*
 
 ---
 
@@ -288,7 +295,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** First old notes are in; more are coming.
 3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu (see the table under it).
-4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+4. **When Azlan finds out** that Artemis knew about the homestead (see Azlan's arc for options).
+5. **Tibs' intentions in Morowai**, and how they come out.
+6. **Akir:** missing since Pa'iq. Where does he turn up?
+7. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
@@ -300,6 +310,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Artemis's parentage: several teases are fine, none overt enough to confirm; Mirak's master hint gets softened.
+- Arc answers (29 Nov): Artemis knew about the homestead and Azlan finds out; Tibs in Morowai may be intentional; Amesh is dead and Akir missing; both of Abasse's sayings mean Augmen; Koto and Amersi stay with the gang; Azra isn't a Zuul, Vaenera is.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.

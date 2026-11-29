@@ -16,7 +16,7 @@
 
 **Inferred: where it's headed**
 - The core arc is **power for proof → power for balance.** His goal ("power by any means") is exactly what "the demon" can exploit. Mirak's definition of a jotuun is the answer the season builds toward.
-- The "demon" may be the same force as "the god beyond a cracked wall," and that force may be Augmen or what drives him. Then stopping Augmen is Artemis refusing the same offer the demon makes.
+- **Confirmed:** both "the god beyond a cracked wall" and "the demon likes you" pertain to **Augmen**. Abasse can see things, sometimes spiritual energy, but can't always make sense of them. Then stopping Augmen is Artemis refusing the same offer the demon makes.
 - Afina's question ("not for who you could become, but for who you were") reframes his whole flaw: he never needed to become anything. That lands hardest if he hears it again near the end, after he's become someone.
 - Losses keep piling up: Tibs dies for him, the rift with Azra opens, and Midori is found but likely stays in Phylomina. Together they explain why "lone sojourner" is where he ends, without it reading as defeat.
 
@@ -38,9 +38,12 @@
 - **The homestead is a time bomb.** Artemis knew the gang was coming that night, which means Artemis was close enough to Tibs to know. If Azlan learns that, it's the one thing that could break their friendship. Tibs dying in Act III takes away the person Azlan would confront, so Artemis has to answer for it instead.
 - "Sacrifices" reads as Azlan giving something up for Artemis. It could be a wound, a dream (the farmstead), or his life. It's one of the plan's Act IV payoffs.
 
+**Author's answers (29 Nov)**
+- Artemis knows, and Azlan finds out. "When is the real question." Options for timing are in `season-1.md` under Azlan; recommended *(proposed)*: Act III, around Tibs' return and death.
+
 **Gaps**
 - Did his mother and the baby survive? A living sibling would give him the "roots" his grandfather talked about.
-- Does he learn who burned the homestead, and does he learn that Artemis knew?
+- ~~Does he learn that Artemis knew?~~ Yes; timing open.
 
 ---
 
@@ -58,9 +61,16 @@
 - Vaenera "resents any and all pirates and scoundrels," and Azra is Kade Asher's daughter who grew up a thief. Their reunion has built-in friction, which fits Vaenera's rise to High Queen.
 - The Cerulean Dream (her and Artemis lying still in blue reeds) reads as a death or afterlife image. If it's an omen for S1, it's unpaid so far.
 
-**Gaps and contradictions**
-- Her wiki page has a family callout pulling from the **Zuul Royal Family**. That looks like a slip (Ariadne/Phylomina?), unless there's a Zuul link I'm missing.
-- Tibs turned up in Morowai at exactly the right moment, and the pirates were "looking for someone." Is that a coincidence, or something Tibs is hiding?
+**Author's answers (29 Nov)**
+- Azra isn't related to any Zuul, but her half-sister is. (Wiki: Vaenera's father Alexium was Archon Zuul's son, and Vaenera doesn't know she's of Zuul blood. Alfor, her mentor, was behind her father's death.)
+- Tibs being in Morowai "may have just been intentional, as we learn more about his intentions each time we see him."
+
+**Inferred from the answers**
+- Vaenera's hidden Zuul blood explains Alfor's interest in her (an heirless High King) and makes her the legitimate choice for the High Throne in Act V. Azra standing next to a sister with that blood, and not sharing it, deepens her "guest rather than part of the family" feeling.
+- *(Proposed)* Tibs knew the raid was coming through Kade Asher's old crew and went for Azra as a child worth something. Each appearance reveals a bit more, and the last piece lands before he dies in Act III.
+
+**Gaps**
+- The Zuul callout on her wiki page should be reworded so it reads as Vaenera's line, not Azra's.
 
 ---
 
@@ -77,7 +87,7 @@
 
 **Gaps**
 - What happens to Talvar when Vaenera takes the High Throne? Does Onfroi have a part in the Act V revelations?
-- In the revised Suran she's at a hideout, not fleeing with Ai and Amersi. Is Amersi still with the gang after Ep 10?
+- **Answered:** Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups there days later.
 
 ---
 
@@ -95,7 +105,7 @@
 
 **Gaps**
 - What happened to **Akir** in Pa'iq? He swore to protect her above all, and she said those back home were dead.
-- Is Amesh dead? That decides whether the Shroud debt is still live.
+- **Answered:** Amesh died in the groll attack. Akir survived but is missing. *(Proposed: Akir is searching for her and turns up in Act III or IV, making her choose between the man sworn to protect her and the family she picked.)*
 
 ---
 
@@ -107,7 +117,7 @@
 - Old Ep 12: "It was my fault. I should've helped her and Koto first but I was only looking after myself. It won't happen again." Old Ep 14: reveals her Dueval name and fights Amersi.
 
 **Inferred: where it's headed**
-- **The debt she came to collect is probably Amesh's**, Tanzu's father's debt to the Shroud. If so, Aila and Tanzu are bound from their first meeting: Tanzu is literally what's owed. Aila going from collector to protector is her arc in one line.
+- **The debt she came to collect is Amesh's** (confirmed by the author), Tanzu's father's debt to the Shroud. If so, Aila and Tanzu are bound from their first meeting: Tanzu is literally what's owed. Aila going from collector to protector is her arc in one line.
 - **Suran is personal.** The Keiran warriors running Suran are the clan that destroyed her family. Ep 10 and the Suran storyline put her in her family's grave.
 - **She's the best fit for "trust in the untrustworthy."** Her goal of ruling the underground doesn't go away. In a world where Vaenera, who hates scoundrels, becomes High Queen, Aila's ambition sets her up as a future antagonist or a necessary ally.
 
