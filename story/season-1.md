@@ -24,10 +24,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Power and trust.** Abasse warns: "You will place your trust in the untrustworthy." Tibs' love comes "with strings attached." In the end the threat is the very throne everyone defends.
 
 ## The endgame (decided)
-1. **Augmen** returns and wreaks havoc across both continents. He **levels Karlaine**.
+1. **Augmen** returns and wreaks havoc across both continents. He **levels Karlaine** and **cripples Stade**, seeks out High Sonham and comes face to face with Alfor, then returns to Athura.
 2. The **Blood Empress** uses the chaos to invade, with her **Gurtai** alliance and a blood-magic bond to the dra'iq **Scylla**.
 3. The gang fights on **High King Alfor's** side, joined by **Queen Vaenera** and her dra'iq **Luscena**.
-4. **Artemis stops Augmen.**
+4. **Artemis stops Augmen**, in **Athura**.
 5. Revelations make **Alfor** the final threat, and he is **deposed**.
 6. **Vaenera is chosen** to take the High Throne.
 
@@ -230,7 +230,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 | **I. Quiet Emergence** (West Icos) | Wakes in Athura, **takes out Neru'Augma and absorbs their life energy**. Stows away to Icos on a trade vessel. Starts at the **Temple of Isi**, where he died at Ayala's hands, scouring it for sealed jotuun knowledge, then moves between old monasteries. Survivors and cultists whisper of his return, but he doesn't yet seek to be known. | Act III, right after the resurrection |
 | **II. Kicking Hives** (Ashela v. Oprax) | Destabilizes Ashela so Icos burns while Alfor hesitates. Targets: **Karlaine** (the symbolic capital), **Stade** (Ashela's soldiers; famine, toppled bridges, collapsed walls), **Endlemoir** (Queen Endelyn's legacy). He works "like a storm," forcing Oprax to see opportunity. | Act III into IV |
 | **III. Controlled Escalation** | As Oprax moves in, minor kings, Alfor and maybe foreign powers try to stabilize. The moment negotiations bear fruit, he **destroys an Ashelan capital outright (Karlaine or Endlemoir)**. Every time peace is within reach, he lights another fire. | About Ep 20. The plan's decided "levels Karlaine" picks Karlaine, and the proposed Royal Conclave is the negotiation he breaks. |
-| **IV. Pariah and Shadow** | No savior, prophet or king act; no cult ("that's Neru'Augma's delusion, not his reality"). Surgical devastation, never enough to look like a conqueror. By the time he's ready to confront Alfor, Alfor is already weakened. | Act IV, until Artemis stops him (about Ep 26) |
+| **IV. Pariah and Shadow** | No savior, prophet or king act; no cult ("that's Neru'Augma's delusion, not his reality"). Surgical devastation, never enough to look like a conqueror. By the time he's ready to confront Alfor, Alfor is already weakened. | Act IV: High Sonham and the face-to-face with Alfor, then back to Athura to raise a new order, where Artemis stops him (about Ep 26) |
 
 - **Theme** (author): "Just as Anteo manipulated Augmen to destroy the jotuun, Augmen now manipulates kingdoms to destroy each other."
 - **How it connects** *(proposed)*:
@@ -238,10 +238,12 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Neru'Augma dies by its own success.** S'Afar's dream of leading beside Augmen ends with Augmen absorbing them. Azra's hunt for Neru'Augma loses its target, and the thing she was hunting is now far worse.
   - **Azlan's death** fits Phase II–III: a knight in the war in Icos, killed by Augmen.
   - Augmen weakening Alfor sets up Act V: the High King who survives Augmen is already in tatters when the revelations land.
-- **Flags:**
-  - The plan had Augmen "wreak havoc across both continents." These notes keep him almost entirely in **Icos** after he wakes. Is Athura spared, apart from his awakening?
-  - Endgame step 1 says he "levels Karlaine"; the notes leave it as "Karlaine or Endlemoir." The plan keeps **Karlaine** unless the author says otherwise.
-  - In the notes Augmen is "ready to confront Alfor," but Artemis is the one who stops him. Does Augmen ever reach Alfor?
+- **Author's answers (29 Nov):**
+  - **The final battle with Artemis happens in Athura.** After he deals damage in Icos, he might travel to **High Sonham**, then back to Athura to **raise a new order**. He's unaware of High Sonham's location, as he never visited in life, so aside from destroying, he's seeking out its location as well.
+  - **Karlaine** is the capital he destroys, and **he cripples Stade entirely**.
+  - **He comes face to face with Alfor.** The author will share that scene.
+- *(Proposed)* Searching for High Sonham gives Phase II–III a second purpose: every keep he breaks is also a question about where the High King hides. Alfor, the recluse, is safe only as long as High Sonham stays hidden, so the face-to-face scene is also the moment that secret fails.
+- *Open:* what is the "new order" he means to raise in Athura (his own version of the jotuun?), and where in Athura is the final battle?
 
 ## World lore from the author's answers
 - **Neru'Augma** (author, 29 Nov 2026): low-tier members capture people and put them in discreet locations for **S'Afar** to drain their energy with **Quintecrakin**, a forbidden ancient form of kinmatter. Their mission is to resurrect **Augmen** and usher in a new era with Augmen and S'Afar leading them. Wiki: named after the Neruta; religious zealots who study the old Jotu'un religion; S'Afar is their Master (jeokin, pirokin, hidrokin, quintecrakin), Yanna an acolyte.
