@@ -147,6 +147,42 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Suran's ritual murders and the symbols around corpses (Neru'Augma?).
   - Mirak saves Artemis and starts teaching him kinmatter.
 
+**The Suran episode: Artemis is lost** (author's draft notes; full text verbatim in `sources/draft-notes-suran-lost.md`)
+- **Placement *(proposed)*: Ep 12**, running alongside the Alfor/Kiro plotline. It follows Ep 10 in Suran, ends with the gang heading for Yeni/Orsena (Ep 14's setting), and covers the old-draft clues of Artemis being "carried away" and Mirak. *Check with the author:* is this Ep 12, or part of Ep 10 or 14?
+- **Setup:** the entire gang is split up after their arrival in Suran. Artemis is lost, and Azra and Azlan are searching for him.
+- **OLD beats** (the author's labels; *open:* are these replaced by the NEW beats, or kept?):
+  - An old woman confronts Artemis on sins from his past. Mirak tries to defuse it, but Artemis concedes and leaves to find his friends.
+  - At the meeting place he finds everyone except Koto and Prince Amersi. Azlan says he was just out looking for him; Artemis finds it hard to believe. Aila fills him in.
+  - Chased by Keiran warriors, Aila and Azlan get split from Artemis and Tanzu. Artemis uses kinmatter to evade them.
+- **NEW: the weeper.**
+  - The weeper takes an unfamiliar form, as all weepers do by nature. When Artemis questions it, its visage takes shape and he recognizes **Afina**.
+  - He tries to reconcile with his past but is truly uncertain he ever came to terms with it. The weeper opens its eyes and he feels it peering into his soul.
+  - Unable to move, he falls as the world slows, "the starry night sky reflecting in his eyes," and loses consciousness before he hits the ground.
+- **Dream segment.** He relives his memories:
+  - He wakes in his room at the orphanage. Afina calls him a weirdo and reminds him he promised to take her fishing at the lake. On the way out he runs back to hug Midori, who's surprised at how tightly he holds her.
+  - At the lake he teaches Afina to fish. On his third chuck he sees **Arvi** on a dock, looking as if he was burned alive. Arvi turns to look at him; Afina is gone. Artemis runs into the forest after her whispers, trips, and stumbles into the Kashif Trials scene where Ano and Aurel leave to help Akkennoten. It plays out as written in 1A until he receives his kashif stripes.
+  - Elder Azhotep: "Disgraceful. Look at what has become of you. How could you live with yourself knowing the pain you've caused? You lack the strength, wisdom… the honor. To think we accepted you as one of our own." Akkennoten, beaten and bloody: "I tried my best to protect you and the other. And you couldn't even do me the honor of making it worth a damn. Why continue to bear the mark of a kashif? It wasn't even earned."
+  - Afina steps between them. Artemis: "Afina? …I'm so sorry... You didn't deserve any of it… Please, how can I make it up to you?" Afina: "By understanding yourself." / "Who do you think you need to be?" Artemis: "I... I don't know… I just wanted to be there for you. I saw you drifting away and I was scared, I didn't know what else to do... I failed you… I failed everybody." Afina: "I've always looked up to you, not for who you could become, but for who you were. Why was that not enough?" (spoken darkly). Her visage turns dark like the vacuum of space, her eyes a stark white.
+  - **Abasse the Seer**, untainted and unusually aware for this realm: "That is not her, Artemis." / "Hear me now. The demon likes you. Do not let it in." She touches his forehead and he wakes in the mortal plane.
+  - Artemis: "If only I had seen it sooner… How do I know if I'm on the right path?" Everyone has vanished; the light engulfs the screen and he wakes to the sun in his face. *[Cont… in the author's notes]*
+- **Suran final act.**
+  - Back in Suran after several days missing, Artemis finds the hideout empty except for Koto, disguised and about to ride out. He says he was captured but is free now. Aila and Tanzu have been gone all day, and he insists on helping look.
+  - In the market square, **Tanzu** is bound to a cross at a slave auction, beaten and defeated. Koto spots Aila thanks to **Amabi** flagging her down. On their rooftop stakeout, Aila says she couldn't have done a thing with Amabi, but now she has a frontliner. They rescue Tanzu and ride out of Suran.
+  - At the **hunters' lodge**, Azlan rushes to reunite with Artemis. Azra, off to the side, is glad he found his way back and asks whether his captors revealed their motives. She explains what she knows of **Neru'Augma** and that she's hunting them. Artemis wants revenge, agrees they should be hunted down, and invites her to travel with them.
+  - They continue up to **Yeni** (now Orsena), with Azra closely following.
+- **Conflicts and gaps (flagged, not merged):**
+
+  | Point | Plan / Notion | This draft |
+  |---|---|---|
+  | Yeni | Renamed **Orsena** | "continue their journey up to Yeni" (read as Orsena) |
+  | Keiran | Keiran Clan | "Kieran Warriors" (spelling slip) |
+  | Azra joining | Ep 10 (Notion): Azra already hunts with Artemis and Azlan, and they leave the ruins together | Artemis invites her to travel with them at the lodge. Did she part ways after Ep 10? |
+  | Why Azra hunts | Ep 10: the flying predator | Here: she's hunting Neru'Augma |
+  | Koto's group | Ep 10 ends with them fleeing burning Suran with Queen Ai and Amersi | They're at a hideout in Suran; Tanzu is captured at a slave auction. Where are Ai and Amersi? (OLD beats: Koto and Amersi away) |
+  | Tanzu | Ep 10: badly hurt and out of action | Gone all day with Aila, then captured |
+  | Artemis's absence | Old drafts: thrown from a wagon, "carried away" by two figures, saved by Mirak | "captured" for several days; the weeper and dream. How do the captors, the weeper and Mirak connect? |
+  | Afina | Origins stay unknown; no grand revelation | Weeper wears her face, and "that is not her." Consistent: a demon, not a revelation |
+
 **Ep 14. "Strangers & Foes"** (WIP in Notion, old draft)
 - Old-draft beats:
   - The group regroups. Kinmatter is named as "the art of the jotuun," and Artemis lifts the boulder.
@@ -200,7 +236,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - Then the hunt with Artemis (Ep 10), and later meeting Vaenera in Phylomina.
 - **The rift with Artemis** (old Phylomina note, author). After he overhears her with Vaenera, Artemis never brings it up, but when Azra asks him deep questions he tells her to ask another guy. She says she wants his input; he leaves anyway. The animosity snowballs until they stop talking altogether for a while, **until the end of S1**.
   - **Into S2:** they're back to talking, but only on a surface level about their shared trauma of S1. Artemis points out they've been down this road before: they trauma bonded after the Kashif Trials, and in the years since Azra continually used that to hurt him, who trusted her. He makes a stand: he's done talking about how he feels with her, and sees her only as a distant acquaintance, nothing more.
-  - *Open:* who is the guy Azra met while solo, and when did she go solo (between Ep 6 and Ep 10)?
+  - The guy Azra met while solo isn't important; he'll get a name when the episode is written (author). *Open:* when did she go solo (between Ep 6 and Ep 10)?
 
 **Tibs**
 - A father figure whose love comes with strings.
@@ -239,8 +275,9 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 ## Open questions for the author
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
-2. **Phylomina.** First old notes are in; more are coming. Who is the guy Azra met while solo?
-3. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+2. **Phylomina.** First old notes are in; more are coming.
+3. **The Suran episode** (Artemis lost). Confirm it's Ep 12; OLD vs NEW beats; the conflicts table under it.
+4. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
@@ -251,6 +288,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - 30A is one of the 15 slots, and 1A counts differently (so the 15 are Eps 2–28 plus 30A).
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
+- The guy Azra met while solo isn't important and gets a name when the episode is written.
 - Ep 12 is refocused on Alfor, with a recurring plotline for him and Kiro.
 - The Trion gaol scene: the Ep 8 (Notion) version stands over the old Trion Prison note.
 
