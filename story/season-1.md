@@ -27,7 +27,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 1. **Augmen** returns and wreaks havoc across both continents. He **levels Karlaine** and **cripples Stade**, seeks out High Sonham and comes face to face with Alfor, then returns to Athura.
 2. The **Blood Empress** uses the chaos to invade, with her **Gurtai** alliance and a blood-magic bond to the dra'iq **Scylla**.
 3. The gang fights on **High King Alfor's** side, joined by **Queen Vaenera** and her dra'iq **Luscena**.
-4. **Artemis stops Augmen**, in **Athura**.
+4. **Artemis stops Augmen**, in **Athura**, at the temple where Augmen means to train a new generation of jotuun.
 5. Revelations make **Alfor** the final threat, and he is **deposed**.
 6. **Vaenera is chosen** to take the High Throne.
 
@@ -264,14 +264,15 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - Artemis: "You're delusional. How could killing the High King be a good thing?" Augmen: "Not if we work towards a common goal, you and I. The jotuun need to return if we wish to restore what was lost." Artemis pauses, this time considering: he has never known a world without the union, and from all he's been told, there was almost never total peace.
   - Artemis: "...I can't trust that. Not when my world is on the line." Augmen turns away: "I will not fight you." Artemis: "You're going to have to." Augmen sighs, begins to turn back normally, then erupts into an angry charge that Artemis doesn't expect.
   - *(Proposed)* This is "The demon likes you. Do not let it in" playing out: the offer is the demon, and Artemis's pause is the door opening a crack. "I can't trust that" turns Abasse's "you will place your trust in the untrustworthy" around at the moment it matters most. "I will not fight you" is the Ayala resemblance at work, and the sudden charge is the fury Safar wanted, turned on the one person Augmen meant to spare.
-  - *Open:* is this the opening of the final battle in Athura, or an earlier meeting?
+  - **This is an earlier meeting** (author), not the final battle. *(Proposed: it happens in Icos, after High Sonham.)*
 - **Why Augmen doesn't kill Artemis** (author): the Ayala white-hair tease is absolutely intentional. It's the sole reason he doesn't immediately kill Artemis. The resemblance is so uncanny that Augmen believes his daughter had a child, though he never outright confirms this. (Wiki: Ayala, his daughter, was born with white hair, and Mirak, her apprentice, says Artemis looks just like his master.)
 - **Reading the scene** *(proposed)*:
   - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
   - "The union must go" makes Augmen and Mirak want the same thing (the jotuun back) by opposite means. Artemis, trained by Mirak to protect the balance, is the jotuun who stops the one who'd restore them by destroying it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
   - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
 - **The meeting is at High Sonham** (author), so this is where Augmen's search for it pays off.
-- **Final battle location** (author: not sure yet). Options in Athura *(proposed)*: **(a) the eastern cliffs near Medjet**, where Ayala died protecting Mirak from Zuul's Hand. Augmen would face the "grandchild" where he lost his daughter. **(b) Qis**, where Ayala hid the last seven jotuun, the natural place to raise a new order. **(c) Mandor Canyon**, where Artemis first used kinmatter and Mirak lives. Recommended: (a).
+- **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
+- **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
 
 ## World lore from the author's answers
 - **Quintecrakin needs touch** (author): the user must physically touch whomever they're draining.
@@ -356,7 +357,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 4. **Azlan after the revelation:** Option A (looks past it, barely speaks to Artemis) or Option B (it consumes him and he ends the friendship)? And when does the reveal happen (before Act IV)?
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
-7. **The final battle with Augmen:** where in Athura (see the options under *Augmen's campaign*).
+7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
 8. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
