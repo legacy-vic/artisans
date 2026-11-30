@@ -376,7 +376,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
 8. **Mirak's death:** how and when (see *The jotuun question*).
-9. **The heist itself. The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+9. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).
