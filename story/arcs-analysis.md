@@ -90,6 +90,10 @@
 - **The Amersi/Artemis pull is really a choice between duty and freedom.** Since Artemis ends up alone, she likely chooses duty, but on her own terms (an Amersi she chose, or no betrothal at all).
 - **The missing sisters are a loaded gun.** Four years of silence could pay off in the Kalmere/Kuroshi courts or with the kimono swordsman.
 
+**Author's answers (30 Nov)**
+- Koto has a role beyond S1. After Vaenera is crowned, the order among the realms begins collapsing, and Koto does all she can to maintain things. Those she helps turn to her before Vaenera, threatening Vaenera's authority. It eventually boils over into Vaenera and Koto at war, despite wanting the same thing: the culmination of the Zuul:Talvo feud.
+- *(Proposed)* Her S1 arc (from obedience to acting on conscience, helping people directly) is the seed of that war. The person people turn to is the one who showed up for them.
+
 **Gaps**
 - What happens to Talvar when Vaenera takes the High Throne? Does Onfroi have a part in the Act V revelations?
 - **Answered:** Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups there days later.

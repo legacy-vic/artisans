@@ -9,6 +9,9 @@
 - **Season 1 has 30 episodes and two storylines.**
 - **Eps 1 and 30 are both split in half.** Artemis has **1A** and **30A**. The B halves belong to the other storyline and are separate from Artemis's events.
 - **In between, Artemis's storyline takes the even-numbered episodes**, 2 through 28. Some of them are told from another character's point of view; Ep 6 is Azra's.
+- **Viewpoint characters** (author): only three get episodes of their own in Artemis's S1: **Artemis, Azra and Kiro**, largely because each plays a role in a specific storyline to come. *(Proposed: Ep 14 "Ab Ovo," at High Sonham, is Kiro's episode.)*
+- **Shape of the narrative** (author): it begins narrow in focus and broadens as the season nears the end, then narrows back down for the finale, much like *A Song of Ice and Fire*.
+  - *(Proposed mapping)* Narrow: Acts I–II (Artemis and the gang, one region at a time). Broad: Acts III–IV (Phylomina, Augmen's campaign across Icos, the Blood Empress, High Sonham, Azlan in the war). Narrow again: Act V and 30A (Artemis and Augmen at the temple in Athura, then Alfor and the throne).
   - **30A is one of the 15 episode slots** (author), not a 16th.
   - **1A counts differently** (author), so it isn't one of the 15. The 15 slots are the fourteen even episodes 2–28 plus 30A.
 - **The odd-numbered episodes follow the other storyline** and are not covered here.
@@ -136,7 +139,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **End:** the two halves are still apart but heading for the same place, and their separate aims merge into one effort.
 
 **The Suran storyline: Artemis is lost** (author's draft notes; full text verbatim in `sources/draft-notes-suran-lost.md`; the old Ep 12 draft is summarized in `sources/episode-summaries.md`)
-- **Placement *(proposed)*:** after Ep 10, before Orsena (now Ep 12). The author's notes center on story beats, not episode numbers, so this has no number yet. It covers the old-draft clues of Artemis being "carried away," Neru'Augma's ritual murders, and Mirak saving him and teaching him kinmatter. With Strangers & Foes moved up to Ep 12, it likely lands at the end of Ep 10 or the start of Ep 12.
+- **Placement** (author, 30 Nov): at the **end of Ep 10** "Joint Efforts," as Acts VI–VIII on its Notion page. It covers the old-draft clues of Artemis being "carried away," Neru'Augma's captors, and Mirak saving him and teaching him kinmatter.
 - **The Suran storyline doesn't happen exactly the same way in the revision** (author). Treat the beats below as the latest notes, not a fixed sequence.
 - **Setup:** the entire gang is split up after their arrival in Suran. Artemis is lost, and Azra and Azlan are searching for him.
 - **OLD beats** (the author's labels; **replaced by the NEW beats** under his rule of thumb, unless both can work together. *(Proposed: the old woman's confrontation could still work alongside the weeper.)*):
@@ -352,6 +355,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 **Koto**
 - She goes from obedient princess to someone who acts on conscience.
 - Her guilt in Ep 8, her rescue of Suran's royals in Ep 10, and the pull between Amersi and Artemis.
+- **Beyond S1** (author): after Vaenera is crowned, the order among the realms begins collapsing, and Koto does all she can to help maintain things. Those she actively assists turn to her before they turn to Vaenera, posing a threat to Vaenera's authority. Not immediately, but it eventually boils over into **Vaenera and Koto warring against one another, despite wanting the same thing**. This is the culmination of the **Zuul:Talvo feud**.
+  - *(Proposed: S1 should plant it. Koto earns loyalty by helping people directly (Novon in Ep 2, Suran's royals in Ep 10), while Vaenera is chosen from above. Their first meeting in Act IV or V could show both wanting the same thing in different ways.)*
 - **After Suran** (author): Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups in Suran days later.
 
 **Tanzu**
