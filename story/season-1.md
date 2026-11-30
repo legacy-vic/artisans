@@ -282,7 +282,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Artemis** thinks the jotuun and the Union can coexist, until Augmen explains that's not how it is at all. He asks Mirak and gets another perspective that more or less confirms Augmen's stance. He never knew a world with the jotuun, so he doesn't know why they should be brought back at all.
 - **The end of it** (author): Mirak and Augmen sway him both ways throughout the story, but **both die**, and by the end **he cannot make a choice either way**.
 - *(Proposed)* That unresolved choice is the lone sojourner's real burden: his two teachers, one who'd raise the jotuun by force and one who'd keep them out of politics, leave him the only jotuun-trained person left with no answer. It's a natural thread into S2.
-- *Open:* **how and when does Mirak die?** Before the final battle with Augmen (so Augmen's is the last voice Artemis hears), or after?
+- *Open (author: undecided):* **how and when Mirak dies.** Before the final battle with Augmen (so Augmen's is the last voice Artemis hears), or after?
 
 ## World lore from the author's answers
 - **Quintecrakin needs touch** (author): the user must physically touch whomever they're draining.
@@ -375,7 +375,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
-8. **Mirak's death:** how and when (see *The jotuun question*).
+8. **Mirak's death:** how and when. The author is undecided (see *The jotuun question*).
 9. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
