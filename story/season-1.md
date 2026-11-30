@@ -265,11 +265,24 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Why Augmen doesn't kill Artemis** (author): the Ayala white-hair tease is absolutely intentional. It's the sole reason he doesn't immediately kill Artemis. The resemblance is so uncanny that Augmen believes his daughter had a child, though he never outright confirms this. (Wiki: Ayala, his daughter, was born with white hair, and Mirak, her apprentice, says Artemis looks just like his master.)
 - **Reading the scene** *(proposed)*:
   - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
-  - "The union must go" makes Augmen and Mirak want the same thing (the jotuun back) by opposite means. Artemis, trained by Mirak to protect the balance, is the jotuun who stops the one who'd restore them by destroying it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
+  - "The union must go." See *The jotuun question* below for how Augmen, Mirak and Artemis each see it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
   - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
 - **The meeting is at High Sonham** (author), so this is where Augmen's search for it pays off.
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
 - **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
+
+## The jotuun question: Augmen, Mirak and Artemis
+(Author's notes, 30 Nov 2026; verbatim in `sources/notes-jotuun-question.md`.)
+- **Augmen**, much like Artemis, has a conviction he cannot always control once it gets going. He feels he is the only person whose will is strong enough to do what "needs" to be done. *"Is this what a true jotuun would strive to do?"*
+  - He knows he became a monster, but he's the monster he thinks the world needs.
+  - True balance only comes by **eradicating the Union** and preventing another unified body from reigning supreme, because that is what let a single individual gain absolute, uncontested power.
+  - The jotuun weren't perfect in his eyes: not strong when they needed to be strong, not intervening where they needed to intervene. To come back, they must be **reformed** into guardians of the peace in every aspect, not just the stability of the natural world. (This is the "new dogma" of his temple in Athura.)
+- **Mirak** wants the same thing: the jotuun back, and the balance they kept. He also sees the Zuul Union as the obstacle. But he believes **the jotuun fell the moment they began taking broader interest in the politics of man**, earning the ire of those they sought to protect, and above all of the man who held the most power.
+  - So Augmen wants jotuun who intervene *more*, and Mirak blames their fall on intervening at all.
+- **Artemis** thinks the jotuun and the Union can coexist, until Augmen explains that's not how it is at all. He asks Mirak and gets another perspective that more or less confirms Augmen's stance. He never knew a world with the jotuun, so he doesn't know why they should be brought back at all.
+- **The end of it** (author): Mirak and Augmen sway him both ways throughout the story, but **both die**, and by the end **he cannot make a choice either way**.
+- *(Proposed)* That unresolved choice is the lone sojourner's real burden: his two teachers, one who'd raise the jotuun by force and one who'd keep them out of politics, leave him the only jotuun-trained person left with no answer. It's a natural thread into S2.
+- *Open:* **how and when does Mirak die?** Before the final battle with Augmen (so Augmen's is the last voice Artemis hears), or after?
 
 ## World lore from the author's answers
 - **Quintecrakin needs touch** (author): the user must physically touch whomever they're draining.
@@ -317,6 +330,13 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a lie.
 - His crew frees him off-screen. **His return ends him:** he tries to stop Amari from killing Artemis, and Amari stabs him. Proof, at the end, that Artemis was the one person he truly cared about.
 
+**Mirak**
+- Artemis's teacher in kinmatter (the Suran storyline): "The true purpose of a jotuun is to protect the balance of all matter that makes life possible."
+- Wants the jotuun back, sees the Union as the obstacle, and believes the jotuun fell when they took an interest in the politics of man. **He dies during the story** (author); when and how is open.
+
+**Augmen**
+- The monster he thinks the world needs. Spares Artemis because he believes he's Ayala's child, offers him a place in a reformed jotuun, and dies when Artemis stops him at his new temple in Athura.
+
 **Amari, "the Tirvaan"**
 - A headhunter known across Bali and Abu, hired by Tibs to bring Artemis in.
 - He fails three times (Eps 6–10). His professional pride turns personal, and he **decides on his own to kill Artemis**.
@@ -355,7 +375,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
-8. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
+8. **Mirak's death:** how and when (see *The jotuun question*).
+9. **The heist itself. The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
 - Tibs is freed off-screen by his crew, and his return ends him (Act III).

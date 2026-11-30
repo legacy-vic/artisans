@@ -8,6 +8,7 @@
 - `sources/scene-augmen-meets-alfor.md` has the author's scene of Augmen meeting Alfor, verbatim.
 - `sources/scene-augmen-resurrection.md` has the author's scenes of Augmen's resurrection and the end of Neru'Augma, verbatim.
 - `sources/scene-augmen-artemis-offer.md` has the author's scene of Augmen's offer to Artemis, verbatim.
+- `sources/notes-jotuun-question.md` has the author's notes on Augmen, Mirak and Artemis's views of the jotuun and the Union, verbatim.
 - `arcs-analysis.md` is an analysis of each gang member's arc (established vs inferred), with questions.
 - `sources/notion-beats.md` is a snapshot of the CCG – Episode List Notion database. Notion itself is the source of truth.
 
