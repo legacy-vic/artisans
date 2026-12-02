@@ -199,7 +199,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Alfor weighs what Kiro learned in Orsena and sends him back out. Planting Theara's execution here as dramatic irony would set up Kiro's turn in Act V.
 
 ### Act III: The rising storm (16, 18, 20) *(proposed)*
-- **Amari's showdown and Tibs' end** (author). Amari has gone rogue to kill Artemis. Tibs, freed off-screen by his crew, returns, and **his return is what ends him**: he attempts to stop Amari from trying to kill Artemis, but Amari stabs him so that he can continue trying to kill Artemis. *(Proposed: Ep 16 or 18.)*
+- **Amari's showdown and Tibs' end** (author). Amari has gone rogue to kill Artemis. Tibs, freed off-screen by his crew, returns, and **his return is what ends him**: he attempts to stop Amari from trying to kill Artemis, and Amari stabs him. **Update (2 Dec): Tibs dies killing Amari**, so Amari dies too. It happens in Icos, after the voyage from Phylomina (see Azlan's arc).
 - **The Bank of Pearls:** what the heist in Ep 6 was after, and its fallout. Orsena is jointly ruled by the Bank and the Savvad crown, so it is already the setting of Ep 12.
 - **Azra acts on her choice**, as Ep 6 sets up. She brings back the trinket and the Cerulean Dream.
 - **Midori in Phylomina** (confirmed plot point). Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out."
@@ -329,10 +329,12 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
        - *(Proposed)* So it's **Tibs, on his return in Act III**: his last manipulation ("the wrong lessons" again), cutting Artemis off from Azlan so he'll come back to Tibs. Then Tibs dies stopping Amari, and the plan dies with him. Artemis loses both men in the same stretch, and it's Tibs' one act of real love that comes after his worst.
        - **Timing problem** (author): Tibs knows Artemis is headed to Phylomina after the Trion breakout, and knows where Midori stays (even if she doesn't know he knows), so Phylomina is his natural next step. But if Tibs dies in Phylomina, Azlan learns there, and the silence doesn't have time to simmer. The author's idea: Tibs sneaks onto Vaenera's ship, likely gets caught, and Azra and Artemis *might* begrudgingly let him come along since Vaenera trusts Azra, held in the brig because neither trusts him.
        - *(Proposed)* **Tibs in the brig, on the voyage to Icos:**
-         - **Why he isn't thrown overboard:** Vaenera hates pirates and scoundrels and would want him hanged. Azra speaks for him once, because **he's the man who pulled her out of Morowai**. It costs her, and it's the first time Vaenera hears how her sister survived. He also has leverage: he knows more about Midori than he's said (her disappearance is still open), and he trades a piece of it for passage.
+         - **Why he isn't thrown overboard:** Vaenera hates pirates and scoundrels and would want him hanged. Azra speaks for him once, because **he's the man who pulled her out of Morowai**. After Ep 6 she's no longer loyal to the man who once threatened to kill her, but she would give him **exactly one chance** if they cross paths in Phylomina (author). "The man who saved her in Morowai" also earns him **a quiet respect from Vaenera** (author). *(Proposed: it's the first time Vaenera hears how her sister survived. Tibs then spends Azra's one chance on telling Azlan.)* He also has leverage: he knows more about Midori than he's said (her disappearance is still open), and he trades a piece of it for passage.
          - **Why it's Azlan he gets to:** Azlan is the only one decent enough to bring him food. Over the voyage Tibs works on him the way he works on everyone, and he waits. When Azlan finally softens toward Artemis, Tibs tells him, so Artemis will have no one left but him.
          - **The silence simmers** through the rest of Phylomina and the whole voyage, so the reveal lands in Icos (or on arrival), just as reconciliation looks close.
-         - **Tibs' death** follows in Icos: Amari, still hunting Artemis, catches up, and Tibs dies stopping him. His worst act and his one act of real love land within days of each other.
+         - **Tibs' death** follows in Icos: Amari, still hunting Artemis, catches up. **Tibs dies killing Amari** (author). Either he somehow gets free of his binds to do it, or he doesn't, and is killed *because* he's bound. His worst act and his one act of real love land within days of each other.
+         - *(Proposed, the bound version)* Tibs is still in chains when Amari comes for Artemis. He can't fight clean, so he uses what he has: he gets the chain around Amari's throat and holds on while Amari stabs him, again and again, and doesn't let go. The chains are why he dies and how he wins. Artemis arrives to find them both dead, or Tibs with just enough left for one line.
+         - *(Proposed, the freed version)* Azlan, who has just learned the truth from Tibs, holds the key. Whether he unlocks the brig, knowing what Tibs is, becomes Azlan's choice, and the last thing that passes between them.
   - **Either way they split up** (author): Artemis is meant to deal with Augmen, and **Azlan becomes a knight, fighting the war in Icos**. Inevitably, **Azlan is killed by Augmen**, which leaves Artemis without closure.
   - *(Proposed timing of the reveal, pick one:)* **(a)** Act III, when Tibs returns and dies. **(b)** Act V, alongside Alfor's revelations. **(c)** S2. Since Azlan dies to Augmen and Artemis stops Augmen in S1 (about Ep 26), the reveal has to come before Act IV, so (a) fits best.
   - *(Proposed: Azlan's death to Augmen is Abasse's "his sacrifices would not go unnoticed," and the loss feeds Artemis's fight with Augmen.)*
@@ -354,7 +356,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Ep 6:** his heist collapses and he grows paranoid.
 - **Ep 8:** jailed after thinking it over, he **learns the wrong lessons** and tries "one last score" on Artemis. When his confidence cracks, the person underneath shows through: he says he never wanted to chase Artemis, has been trying to change, and is running out of friends and time.
 - He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a lie.
-- His crew frees him off-screen. **His return ends him:** he tries to stop Amari from killing Artemis, and Amari stabs him. Proof, at the end, that Artemis was the one person he truly cared about.
+- His crew frees him off-screen. He follows Artemis to Phylomina, gets one chance from Azra, rides Vaenera's ship to Icos in the brig *(proposed)*, and tells Azlan that Artemis knew. **His return ends him:** he dies killing Amari to save Artemis. Proof, at the end, that Artemis was the one person he truly cared about.
 
 **Mirak**
 - Artemis's teacher in kinmatter (the Suran storyline): "The true purpose of a jotuun is to protect the balance of all matter that makes life possible."
@@ -366,7 +368,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 **Amari, "the Tirvaan"**
 - A headhunter known across Bali and Abu, hired by Tibs to bring Artemis in.
 - He fails three times (Eps 6–10). His professional pride turns personal, and he **decides on his own to kill Artemis**.
-- He keeps hunting after Tibs' arrest, and **stabs Tibs** when Tibs tries to stop him (Act III).
+- He keeps hunting after Tibs' arrest. When Tibs tries to stop him, **Amari stabs him, and Tibs kills him** (author, 2 Dec). Both die, in Icos.
 - His title echoes the tirvaan that took Afina's group in Ep 1A.
 
 **Kiro**
