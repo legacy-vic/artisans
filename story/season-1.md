@@ -308,14 +308,26 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
   - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their charred remains** (his mother and the baby didn't survive). He finally let them go after that.
   - **Decided (author, 2 Dec): Azlan turns away from Artemis fully** after finding out. (This is the old Option B; Option A is dropped.)
-  - **How they break, in three beats** (author's order):
-    1. **The fissure.** Before Azlan finds out anything, a natural fissure opens. The two exchange the most painful lines they can think of in an argument. They've argued before, but this is different: the foundations of their relationship are crumbling.
-       - *(Proposed)* What each one aims at, from the wiki: Azlan has followed Artemis into every grave he's dug, and sees Artemis always choosing the prize over people (the cargo over Tanzu in Ep 4, the recklessness he called out in Ep 8). Artemis goes for Azlan's deepest wound, that he's a "cowardly follower" who'd be nothing without someone to follow, and maybe mocks the farmstead dream. Azlan answers with the one thing Artemis can't hear: people die around him (Afina and the others at the Trials).
-       - *(Proposed placement)* Early Act III, after the Phylomina rift with Azra, when Artemis is pushing everyone away.
-    2. **The silence.** They go a while without speaking. Just as it looks like there's going to be some reconciliation, the third beat lands.
-       - *(Proposed)* The near-reconciliation should echo how they met in 1A: Azlan earnest and apologizing first ("apologizes even for apologizing"), or Artemis finally owning something, the thing Azlan asked of him in Ep 8.
-    3. **The revelation.** Azlan finds out Artemis knew about Tibs' raid on his homestead. He reveals he went back years later and found his family's charred remains, and that he finally let them go after that. He turns away from Artemis fully.
-       - *(Proposed source)* Tibs, on his return in Act III, so that the man who dies saving Artemis also takes Artemis's oldest friendship with him. Or Azra, who was in Tibs' gang in 1A, which would tie this break to the Artemis–Azra rift.
+  - **How they break, in three beats** (author's order; details from the author's answers, 2 Dec):
+    1. **The fissure (in Phylomina).** Something small, petty bickering and slight agitations, turns into a full-blown character deconstruction of them both. The finer details will become clear as the Phylomina arc is planned.
+       - **Azlan** is tired of constantly repeating himself about Artemis's bullheaded nature, throwing himself and everyone around him into danger, and tired of Artemis never listening to his suggestions and plans.
+       - **Artemis** downplays it: everyone's alive, and if it weren't for him they'd still be wandering, wondering where the next meal comes from. He cites himself as the reason Koto invited them in, why King Onfroi sent them on a mission, and why they're in Phylomina aiming to sail to Icos.
+       - That unintentionally rubs salt in Azlan's wound. He already sees himself as a follower, and that's the problem: he wants to steer the group and make decisions but doesn't want to say it. Artemis essentially challenges him to step up, and Azlan goes quiet, not knowing how to respond.
+       - Artemis scoffs and, about to walk away, **quietly mumbles "coward."** He didn't mean for Azlan to hear it. Azlan whips around and goes even harder on Artemis's character.
+       - **The cruelest lines:** Artemis says Azlan is completely useless without him, playing on his cowardice and sheltered upbringing. Azlan calls Artemis what everyone else always has: **a blight, a curse, a bad omen.** Artemis is used to hearing it from others, but from someone he kept close, loved, and thought cared about him, it hurts the most.
+       - Azlan immediately regrets it, but taking it back would be submitting to the cowardice claim, so he stands on it. **Both regret what they said in the moment and double down anyway**, because they're so fed up.
+       - Who's present is undecided, but everyone knows right after, because the two distance themselves from each other.
+    2. **The silence.**
+       - **Azlan** would 100% reach out first, but by now he wants to make a point to Artemis about his behavior, so he stays silent.
+       - **Artemis** is too proud to reach out, and after "bad omen," doesn't want to.
+       - **Tanzu** is always the one who reaches out to either of them. She cares for them both, even if she's sassy, rude, and rarely takes things seriously.
+       - **Koto** comforts Azlan before Artemis; she has her own gripes with Artemis by this point.
+       - **Aila** tries to convince herself and everyone else she doesn't care, but if it goes on too long, Artemis is the one she speaks to, privately.
+       - Just as it looks like there's going to be some reconciliation, the third beat lands.
+    3. **The revelation.** Azlan finds out Artemis knew about Tibs' raid on his homestead. He reveals he went back years later, found his family's charred remains, and finally let them go after that. He turns away from Artemis fully.
+       - **Who tells him** (author): **not Azra.** She suspected early on that Azlan doesn't know Artemis knew, but by now she's trying to make amends with Artemis and won't throw him under the bus. **Tibs absolutely would**, if he feels it would leave Artemis with no option but to turn to him. Artemis would only if it were pried out of him, and Azlan wouldn't pry if he didn't suspect anything.
+       - *(Proposed)* So it's **Tibs, on his return in Act III**: his last manipulation ("the wrong lessons" again), cutting Artemis off from Azlan so he'll come back to Tibs. Then Tibs dies stopping Amari, and the plan dies with him. Artemis loses both men in the same stretch, and it's Tibs' one act of real love that comes after his worst.
+       - *(Proposed)* This means Tibs' return comes after Phylomina, while the gang prepares to sail to Icos.
   - **Either way they split up** (author): Artemis is meant to deal with Augmen, and **Azlan becomes a knight, fighting the war in Icos**. Inevitably, **Azlan is killed by Augmen**, which leaves Artemis without closure.
   - *(Proposed timing of the reveal, pick one:)* **(a)** Act III, when Tibs returns and dies. **(b)** Act V, alongside Alfor's revelations. **(c)** S2. Since Azlan dies to Augmen and Artemis stops Augmen in S1 (about Ep 26), the reveal has to come before Act IV, so (a) fits best.
   - *(Proposed: Azlan's death to Augmen is Abasse's "his sacrifices would not go unnoticed," and the loss feeds Artemis's fight with Augmen.)*
@@ -382,7 +394,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
 2. **Phylomina.** First old notes are in; more are coming.
 3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu (see the table under it).
-4. **Azlan and Artemis's break:** the cruelest lines in the fissure argument, what each is really angry about, how Azlan finds out, and when (before Act IV). He turns away fully (decided).
+4. **Azlan and Artemis's break:** the trigger and who's present (to settle while planning Phylomina). Confirm Tibs tells Azlan on his return, after Phylomina.
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
