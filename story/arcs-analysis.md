@@ -46,7 +46,7 @@
 
 **Gaps**
 - **Answered:** his mother and the baby didn't survive. When he finds out Artemis knew, he reveals he went back in the years that followed, found their charred remains, and finally let them go.
-- **After the revelation, open:** Option A, he looks past it (forgiveness unknown, "that isn't the point") but doesn't speak to Artemis much; or Option B, it consumes him and he ends the friendship.
+- **Decided (2 Dec):** he turns away from Artemis fully. First a natural fissure (an argument where they say the most painful things they can), then a silence, then, just as reconciliation seems near, he finds out. *(Old options for reference:)* Option A, he looks past it (forgiveness unknown, "that isn't the point") but doesn't speak to Artemis much; or Option B, it consumes him and he ends the friendship.
 - **Answered:** either way they split. Azlan becomes a knight fighting the war in Icos and is killed by Augmen, leaving Artemis without closure. *(Proposed: this is Abasse's "sacrifices," and it means the reveal has to land before Act IV.)*
 
 ---
