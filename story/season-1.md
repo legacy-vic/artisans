@@ -449,7 +449,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
 |---|---|---|---|
-| Abasse's village | "Dunio" (Ep 2) | Dunis | Pick one spelling. |
+| Abasse's village | "Dunio" (Ep 2) | Dunis | **Resolved (2 Dec):** Dunis. |
 | Tibs' caravan job | Trion to Suran (Ep 1A) | — | Ep 2's test shipment goes to Sulala. This is fine if they are different jobs. |
 | The High King | "the Czaar" (old Eps 10/14) | High King Alfor Zuul | The old drafts use an outdated title. |
 | Savvad court | "Yeni" (old Ep 14) | Orsena | **Resolved:** Yeni is now Orsena. |
