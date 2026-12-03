@@ -55,7 +55,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 **Ep 1A. "Sic Parvis Magna"** (written)
 - Artemis grows up from 8 to 14 in Kama and Khamu.
-- At the Kashif Trials he shoots a tirvaan cub. Afina, Ano, Aurel, Arya and Akkennoten never come back.
+- At the Kashif Trials he shoots a tirvaan cub. **Nobody canonically knows about it**, and it eats him up inside (author). The only one who knew was Afina, and she died.
+- **Afina, Ano, Aurel, Arya and Akkennoten all die** (author). He carves every one of them.
 - Midori vanishes and Tibs takes in Artemis and Azra.
 - Artemis meets Azlan, then Tibs' gang burns Azlan's homestead and kills his father.
 
@@ -89,7 +90,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **III:** Her crew is a rival who resents Tibs' favour, a Tibs fanatic, and an orphan boy who idolises her and whom she keeps at arm's length. The alarm is raised and someone Tibs promised would be fine dies. Azra saves the boy. Tibs snaps: "If you had done what you were told and brought my boy back!"
 - **IV:** The law knows where the gang is hiding. Tibs: "That stubborn kid damned us all…" Azra: "You don't want him back. You want him obedient." Then: "…let him walk free." Tibs' paranoia becomes a full conspiracy: she let Artemis go.
 - **V:** A friend of Azra's is killed as "disloyal." A bandit: "your friend, Artemis, will be getting his soon. No loose ends." Azra holds Tibs' gaze. Her loyalty is dead, though she hasn't acted on it yet.
-- **About "no loose ends":** it shows Tibs' darker side, but **deep down he doesn't want Artemis dead**. He has no such attachment to anyone else in the gang.
+- **About "no loose ends":** it shows Tibs' darker side, but **deep down he doesn't want Artemis dead**. Artemis and Azra are both his favourites, but he's holding on to an idealized Artemis (see *Tibs* under Character arcs).
 - **Amari:** the first of three episodes in which he hunts Artemis and fails. *(Proposed: off-screen, or a brief cutaway.)*
 
 **Ep 8. "Consequences of Conviction"** (Notion beats)
@@ -194,7 +195,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
 - *(Proposed)* contents:
   - **High Sonham:** the recluse High King at 78, infertile and heirless.
-  - **Zuul's Hand:** the seven, including Kiyana. Kiro reports back on the gang after the Orsena attack.
+  - **Zuul's Hand:** the seven, including Akiyana. Kiro reports back on the gang after the Orsena attack.
   - Alfor's secret projects: **the Vessel**; his interest in Vaenera, learned from Dendrilla's letter; Amabi, the inventor who knows too much.
   - Alfor weighs what Kiro learned in Orsena and sends him back out. Planting Theara's execution here as dramatic irony would set up Kiro's turn in Act V.
 
@@ -217,7 +218,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
 
 ### Act V: A new era (28, 30A) *(proposed)*
-- **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
+- **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. He tells her in a desperate attempt to seat her on the High Throne and secure his succession, believing it must pass to someone of Zuul blood, as his grandfather Anteo wished (author, 2 Dec). All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
@@ -300,13 +301,18 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Origin:** unknown, and meant to stay that way. No grand revelation and no newfound belonging: he ends up a lone sojourner whose only people are the ones he chose, and who chose him.
 - **Rule: teases, never confirmation** (author). There will be several teases toward his parentage, but nothing should be too overt to elicit confirmation. Mirak's white-haired master hint (old Ep 12) gets softened in the revision.
 - **Flaw:** recklessness and grabbing for proof ("I need this"; choosing the cargo over Tanzu). Ep 8 makes him face what it costs.
-- **Turn:** in Ep 8 he refuses Tibs' strings, and Tibs is proud of him for it. The rest of the season moves him from refusing to be used to choosing people over prizes.
+- **Turn:** in Ep 8 he refuses Tibs' strings, and Tibs is proud of him for it.
+- **S1 is his determination and ego winning** (author, 2 Dec). He keeps trying to kill his old self, the one Midori raised and Afina loved, and starts S2 a worse person for it.
+  - **The monster hunter is saved for S2** (author).
+  - **His old self, his true self, prevails** no matter what he tries, but late in his story, likely S3 onward (author).
+- **Hunting** (author): his attempt to establish an internal ideological dominance over his old self. Yet many times, when others are harming animals, he steps in even when he doesn't particularly want to. It's a contradiction he hates, but people are full of contradictions.
 - **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (the Suran storyline, before Orsena), then mastery (Act IV).
 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
 - **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
-  - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their charred remains** (his mother and the baby didn't survive). He finally let them go after that.
+  - **What the reveal is** (author, 2 Dec): *how* Artemis knew of the raid. For a while Artemis tells Azlan he simply saw the raiders, which is how he knew to warn him in Ep 1A. The truth is that **Artemis ran with them**.
+  - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their remains** (his mother and the baby didn't survive: the bandits killed her after looting what they could; the remains aren't charred). He finally let them go after that.
   - **Decided (author, 2 Dec): Azlan turns away from Artemis fully** after finding out. (This is the old Option B; Option A is dropped.)
   - **How they break, in three beats** (author's order; details from the author's answers, 2 Dec):
     1. **The fissure (in Phylomina).** Something small, petty bickering and slight agitations, turns into a full-blown character deconstruction of them both. The finer details will become clear as the Phylomina arc is planned.
@@ -324,8 +330,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
        - **Koto** comforts Azlan before Artemis; she has her own gripes with Artemis by this point.
        - **Aila** tries to convince herself and everyone else she doesn't care, but if it goes on too long, Artemis is the one she speaks to, privately.
        - Just as it looks like there's going to be some reconciliation, the third beat lands.
-    3. **The revelation.** Azlan finds out Artemis knew about Tibs' raid on his homestead. He reveals he went back years later, found his family's charred remains, and finally let them go after that. He turns away from Artemis fully.
-       - **Who tells him** (author): **not Azra.** She suspected early on that Azlan doesn't know Artemis knew, but by now she's trying to make amends with Artemis and won't throw him under the bus. **Tibs absolutely would**, if he feels it would leave Artemis with no option but to turn to him. Artemis would only if it were pried out of him, and Azlan wouldn't pry if he didn't suspect anything.
+    3. **The revelation.** Azlan finds out Artemis ran with the raiders, and that "I saw them" was a cover. He reveals he went back years later, found his family's remains, and finally let them go after that. He turns away from Artemis fully.
+       - **Who tells him** (author): **not Azra.** She suspected early on that Azlan doesn't know Artemis ran with them, but by now she's trying to make amends with Artemis and won't throw him under the bus. **Tibs absolutely would**, if he feels it would leave Artemis with no option but to turn to him. Artemis would only if it were pried out of him, and Azlan wouldn't pry if he didn't suspect anything.
        - *(Proposed)* So it's **Tibs, on his return in Act III**: his last manipulation ("the wrong lessons" again), cutting Artemis off from Azlan so he'll come back to Tibs. Then Tibs dies stopping Amari, and the plan dies with him. Artemis loses both men in the same stretch, and it's Tibs' one act of real love that comes after his worst.
        - **Timing problem** (author): Tibs knows Artemis is headed to Phylomina after the Trion breakout, and knows where Midori stays (even if she doesn't know he knows), so Phylomina is his natural next step. But if Tibs dies in Phylomina, Azlan learns there, and the silence doesn't have time to simmer. The author's idea: Tibs sneaks onto Vaenera's ship, likely gets caught, and Azra and Artemis *might* begrudgingly let him come along since Vaenera trusts Azra, held in the brig because neither trusts him.
        - *(Proposed)* **Tibs in the brig, on the voyage to Icos:**
@@ -346,17 +352,20 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Then the hunt with Artemis (Ep 10), and later meeting Vaenera in Phylomina.
 - **The rift with Artemis** (old Phylomina note, author). After he overhears her with Vaenera, Artemis never brings it up, but when Azra asks him deep questions he tells her to ask another guy. She says she wants his input; he leaves anyway. The animosity snowballs until they stop talking altogether for a while, **until the end of S1**.
   - **Into S2:** they're back to talking, but only on a surface level about their shared trauma of S1. Artemis points out they've been down this road before: they trauma bonded after the Kashif Trials, and in the years since Azra continually used that to hurt him, who trusted her. He makes a stand: he's done talking about how he feels with her, and sees her only as a distant acquaintance, nothing more.
-  - **Not a Zuul** (author): Azra herself isn't related to any Zuul, but her half-sister is. Vaenera's father Alexium was the son of Prince Archon Zuul and Dendrilla Ariadne (wiki). *(Proposed: fix the wiki's Zuul family callout on Azra's page, or reword it to make clear the link is through Vaenera.)*
+  - **Not a Zuul** (author): Azra herself isn't related to any Zuul, but her half-sister is. Vaenera's father Alexium was the son of Prince Archon Zuul and Dendrilla Ariadne (wiki). **The link runs through Vaenera** (author, 2 Dec): **Aiore and Azra are unrelated in blood to the Zuuls.** The wiki's family callout on their pages shows the shared Zuul tree, which also holds in-laws such as Kade Asher, so it stays as is.
   - **Tibs in Morowai** (author): him being there "may have just been intentional," and we learn more about his intentions each time we see him. *(Proposed: Tibs knew the raid was coming through Kade Asher's old crew, and was there for Azra as a child worth something, before he grew to care about the orphans. Each appearance adds a piece, and the last piece lands before his death in Act III.)*
   - The guy Azra met while solo isn't important; he'll get a name when the episode is written (author). *Open:* when did she go solo (between Ep 6 and Ep 10)?
 
 **Tibs**
 - A father figure whose love comes with strings.
-- **He cares about Artemis**, and only about Artemis. "No loose ends" is his dark side talking; he doesn't truly want Artemis dead.
+- **Artemis and Azra are both his favourites** (author, 2 Dec). Artemis left Tibs and the gang early on; Azra stuck with him and won his adoration for it.
+  - Over time Tibs grew more and more obsessed with getting Artemis back, feeling the gang had more success with Artemis around. He's holding on to an **idealized version of Artemis**, which makes Artemis seem his favourite over anyone, even Azra, who has been loyal since the beginning.
+  - Not until Azra leaves does he even remotely try to appeal to her, when he arrives in Phylomina.
+  - "No loose ends" is his dark side talking; he doesn't truly want Artemis dead.
 - **Ep 6:** his heist collapses and he grows paranoid.
 - **Ep 8:** jailed after thinking it over, he **learns the wrong lessons** and tries "one last score" on Artemis. When his confidence cracks, the person underneath shows through: he says he never wanted to chase Artemis, has been trying to change, and is running out of friends and time.
 - He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a lie.
-- His crew frees him off-screen. He follows Artemis to Phylomina, gets one chance from Azra, rides Vaenera's ship to Icos in the brig *(proposed)*, and tells Azlan that Artemis knew. **His return ends him:** he dies killing Amari to save Artemis. Proof, at the end, that Artemis was the one person he truly cared about.
+- His crew frees him off-screen. He follows Artemis to Phylomina, gets one chance from Azra, rides Vaenera's ship to Icos in the brig *(proposed)*, and tells Azlan that Artemis ran with the raiders. **His return ends him:** he dies killing Amari to save Artemis. Proof, at the end, of how much Artemis, or the Artemis he idealized, meant to him.
 
 **Mirak**
 - Artemis's teacher in kinmatter (the Suran storyline): "The true purpose of a jotuun is to protect the balance of all matter that makes life possible."
@@ -418,13 +427,24 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - The raid at the end of Ep 6 is the arrest near Trion.
 - The search for Midori takes the gang to Phylomina, where Azra meets Vaenera.
 - Artemis's parentage: several teases are fine, none overt enough to confirm; Mirak's master hint gets softened.
-- Azlan's family didn't survive; he found their charred remains. He becomes a knight in the war in Icos and is killed by Augmen. Alfor reveals Vaenera's Zuul blood near his final moments.
+- Azlan's family didn't survive; he found their remains (not charred; the bandits killed his mother after looting). He becomes a knight in the war in Icos and is killed by Augmen. Alfor reveals Vaenera's Zuul blood near his final moments.
 - Augmen: buried by Ayala in his homeland (Abu); Yanna dies in the fire; Quintecrakin needs touch, so he drains survivors by hand; years in old drafts are vibes, wiki dates stand.
 - Arc answers (29 Nov): Artemis knew about the homestead and Azlan finds out; Tibs in Morowai may be intentional; Amesh is dead and Akir missing; both of Abasse's sayings mean Augmen; Koto and Amersi stay with the gang; Azra isn't a Zuul, Vaenera is.
 - The Suran notes: NEW beats replace OLD; Azra formally joins at the lodge; the captors are Neru'Augma; what a weeper is.
 - The guy Azra met while solo isn't important and gets a name when the episode is written.
 - Ab Ovo is refocused on Alfor, with a recurring plotline for him and Kiro. It now swaps with Strangers & Foes: Ab Ovo is Ep 14, Strangers & Foes is Ep 12.
 - The Trion gaol scene: the Ep 8 (Notion) version stands over the old Trion Prison note.
+
+### Resolved (2 Dec 2026)
+- Artemis's S1 arc is his determination and ego winning; the monster hunter is saved for S2, and his true self prevails late (likely S3 onward).
+- Hunting is his attempt at ideological dominance over his old self, yet he often steps in when others harm animals.
+- The homestead reveal is how Artemis knew: he claimed he only saw the raiders, but he ran with them.
+- Nobody canonically knows about the cub; Afina, the only one who did, died.
+- Azlan's mother was killed by the bandits after they looted the homestead; the remains he finds aren't charred.
+- Aiore and Azra are unrelated in blood to the Zuuls; the link runs through Vaenera.
+- Artemis and Azra are both Tibs' favourites; Tibs idealizes the Artemis who left, and only appeals to Azra after she leaves, in Phylomina.
+- Afina, Ano, Aurel, Arya and Akkennoten all died at the Trials.
+- Alfor tells Vaenera of her Zuul blood to seat her on the High Throne and secure his succession, since he believes it must pass to Zuul blood, as Anteo wished.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
