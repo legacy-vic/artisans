@@ -417,12 +417,39 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
     - She journeys into the moorlands to meet the **Crannochs at Moirlander's Respite**, and secures an alliance Thea never would have gotten otherwise: Koto is a **Talvo**, and the Crannochs haven't forgotten what the Talvos did for them, even after all these years. (Wiki: Colum Crannoch welcomes friends of the Talvos; his father Tormod let Gideon Talvo through the moors, and the hilltribes brought Gideon their feuds at the Respite.)
     - **But the favour has soured** (author, 4 Dec, replacing the Ermsburry idea). Onfroi visits his mother's kin, the Ermsburrys, every year on the way to the Royal Conclave, but never the Crannochs, and it leaves a bitter taste in their mouths. **Koto has to earn their favour again**, and she does it with humility, much as Gideon would have: she admits her father is flawed and makes no attempt to excuse him, and she asks to hear the histories of House Crannoch. She's welcomed to their seat at Bogwatch whenever she visits after that.
     - *(Proposed: Colum, the boy who carried bowls when Gideon judged at the Respite, is the one who tells her those histories. Koto hears her great-grandfather's judgments from the last man in the east who saw them, which her father has never troubled to hear.)*
+  - **The case of Rost Talvo** (author, 4 Dec; the "moors version" chosen). See *The case of Rost Talvo* below; Koto learns the truth at the Respite.
   - **By the very end** she's an advocate for **Vaenera to take the seat at High Sonham**, with the backing of powerful rulers from Athura and Icos both, which helps settle potential tension.
   - *(Proposed: S2's Vaenera–Koto war gets sharper for this. Koto helped put Vaenera on the throne, and the rulers who backed Vaenera at her word are the same ones who later turn to Koto first.)*
 - Her guilt in Ep 8, her rescue of Suran's royals in Ep 10, and the pull between Amersi and Artemis.
 - **Beyond S1** (author): after Vaenera is crowned, the order among the realms begins collapsing, and Koto does all she can to help maintain things. Those she actively assists turn to her before they turn to Vaenera, posing a threat to Vaenera's authority. Not immediately, but it eventually boils over into **Vaenera and Koto warring against one another, despite wanting the same thing**. This is the culmination of the **Zuul:Talvo feud**.
   - *(Proposed: S1 should plant it. Koto earns loyalty by helping people directly (Novon in Ep 2, Suran's royals in Ep 10), while Vaenera is chosen from above. Their first meeting in Act IV or V could show both wanting the same thing in different ways.)*
 - **After Suran** (author): Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups in Suran days later.
+
+**The case of Rost Talvo** (author, 4 Dec)
+- **What the author has fixed:**
+  - Early on, Onfroi and Kota are sullen and guarded compared to other rulers (they're the first we meet). Onfroi has lost several children: his daughters married off, his sons dead in freak occurrences, and Rost missing, never found. Koto knew and loved Rost as a girl; since he vanished, her upbringing has been far more sheltered than her sisters'.
+  - Koto reveals later that her brother went missing long ago, and not much comes of it for a while.
+  - **Onfroi is secretly investigating** (wiki: he suspects his children's fates were no accident).
+  - **Alfor is behind it.** He has been snuffing out the Talvo line at every chance, driven by the hatred his grandfather Anteo held for the Talvos, and believes he's doing right by Anteo.
+  - **The revelation pushes Onfroi to call Alfor out publicly**, putting a massive target on his back. Koto fears for her father's life.
+  - **Old idea, kept:** after being called out, Alfor sends **Dismas** to clean up the Talvo household in Trion. Koto races him there on **Luscena**, Vaenera's dra'iq, arrives too late, and finds her family butchered with Dismas waiting for her.
+- **The moors version** (chosen by the author, 4 Dec; details proposed by Claude):
+  1. **Why he ran.** Rost grew up on stories of Gideon and the hilltribes, the one place a Talvo was ever truly king. Reckless and longing for battle (wiki), he fled **west**, to them.
+  2. **The moors.** Every crossing west needs a guide. A Crannoch guided a reckless Talvo boy across; days later, strangers came asking which way he'd gone.
+  3. **The Hand** caught him in the west and staged his death as a hilltribe killing: Anteo's old trick of setting Talvos against the tribes.
+  4. **The tribes knew better.** After Gideon they'd never harm a Talvo. They brought his body and his sword to the **Respite**, the way they once brought Gideon their feuds.
+  5. **The Crannochs buried him and kept the sword**, waiting for a Talvo to come and ask. Onfroi crossed Icos every year and never came: his neglect of the Crannochs cost him the answer he's been hunting.
+  6. **Koto's humility opens it.** When she admits her father's flaws and asks for House Crannoch's histories, Colum tells her of the last Talvo who passed through. **She learns before anyone else**, so she has reason to fear Alfor while the gang is allied with him.
+  7. **She sends word to Onfroi.** With what he's gathered on Rand (who vanished escorting a shipment to Crage) and Egon, it's enough to **accuse Alfor in public**, most likely at the Royal Conclave.
+  8. **Dismas at Trion.** Alfor sends Dismas; Vaenera lends Koto Luscena; Koto arrives too late. Dismas, who butchered his own family and burned their manse, makes Koto what he once was: the last of a slaughtered house. Killing his father gave him nothing, and waiting for her may be him trying to learn why.
+- *(Proposed)* **The sand shipment** in Eps 2–4 is Onfroi testing Rand's old route to see who interferes: his investigation on screen from the start.
+- *(Proposed)* **Dismas killed Rost too**, so the man waiting for her in Trion is the same one who killed her brother.
+- *(Proposed)* Koto ends S1 as the last Talvo and Talvar's ruler, yet still backing Vaenera, of Zuul blood, which sharpens the S2 war between them.
+- **Open:**
+  - What proof is strong enough for a public accusation: Rost's sword, a Hand tattoo the tribes saw, or a living witness.
+  - Whether Dismas spares Koto, and why.
+  - Where the massacre lands; about Ep 28, with the revelations, is likeliest.
+  - How Rand and Egon died.
 
 **Tanzu**
 - She acts first and asks later: the jailbreak in Ep 8, saving Koto in Ep 10.
@@ -484,6 +511,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **The Stadian Succession Crisis** (4 Dec) is its own arc in Icos, before Karlaine falls and the Blood Empress arrives: the gang pass Arlene's blockade, dock at Karlaine, find Lanis dead, Thea takes oaths for both sisters, Reine moves against her with a coronation, and Thea learns of it by letter.
 - Koto grows proactive over the season, negotiates for Thea in Icos, wins back the Crannochs at Moirlander's Respite, as a Talvo who shows Gideon's humility where her father never came, and ends S1 advocating for Vaenera at High Sonham.
 - Azra and Vaenera see themselves in Reine and Thea: subtle tension, foreshadowing Azra fighting the High Queen in later seasons.
+- Rost Talvo's fate: the moors version (he fled west, the Hand killed him and staged it as a hilltribe killing, the Crannochs kept his sword; Koto learns it through her humility at the Respite, Onfroi calls Alfor out, Dismas is sent to Trion).
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
