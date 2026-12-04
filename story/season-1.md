@@ -210,7 +210,16 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
     - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
   - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
 - **Augmen returns.** Neru'Augma completes the resurrection and trains him back to strength. He steals a jotuun papyr from S'Afar, and when S'Afar holds Yanna hostage, he **burns the whole camp to ashes** (author's scenes; see *Augmen's campaign*).
-- **Karlaine falls** (about Ep 20). Augmen levels it, possibly during the Royal Conclave.
+- **The Stadian Succession Crisis** (author, 4 Dec). Its own story arc, which the characters live through and get developments of their own within, **before Augmen levels Karlaine and the Blood Empress's armies arrive**.
+  - **Arrival in Icos.** The gang pass an organizing blockade at **Arlene** and dock at **Karlaine**. They question it, and get their answer in the throne room: **King Lanis Kalmere is dead** (wiki: he dies of sickness in 212 ABU), and his daughters are grieving him.
+  - **Two ways of grieving.** **Reine** attends to the processions. **Thea** keeps her focus on martial matters: in the courtyard she receives oaths of fealty from every lord present, binding them to her **and** her sister regardless of male succession tradition, to curb any of them pressing a claim of his own.
+  - **The break.** It's apparent the sisters can't rule in tandem, and **Reine is the only one who fully understands this**. She moves against Thea and plans a coronation for the next day.
+  - Thea has left the capital to take more oaths from Stadian vassals, and learns of the coronation from a letter one of her bannermen hands her. **The Stadian Succession Crisis begins.**
+  - *(Wiki fit: Thea, 16, is the elder, with the Vaskers, the Oristenes and Ibya's prince leaning her way; Reine has Norvania, the queen and the Barrentynes, and the Larrensires at a price, to help her "in the war to come" if she marries one of them. Arlene is the Kalmeres' own port, where the Vaskers sail from.)*
+  - *(Proposed: the voyage to Icos is Vaenera's, sailing for King Lanis's funeral, which gives her ship, the gang and Tibs in the brig a reason to dock at Karlaine.)*
+  - *(Proposed: Tibs' reveal to Azlan, and Amari's and Tibs' deaths, play out inside the crisis, in or near Karlaine.)*
+  - *(Proposed: Azlan's knighthood comes out of it. Thea is gathering swords, and Ep 2's "a knight or a chef" comes true in a war he didn't choose. Azlan sworn to Thea, the side Artemis doesn't take, would make the estrangement physical.)*
+- **Karlaine falls** (author: after the crisis arc). Augmen levels it. *(Proposed: this is Phase III, "the moment negotiations bear fruit": the sisters, or Alfor's Royal Conclave, come close to settling the succession, and Augmen burns the settlement with the city.)*
 
 ### Act IV: War of two continents (22, 24, 26) *(proposed)*
 - The Blood Empress strikes, with Khusan's Gurtai and Scylla.
@@ -461,6 +470,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Theara dies before Kiro is introduced; his turn against Alfor isn't strictly because of her execution.
 - Zorina turns on Alfor late in the season to protect her kin, gives Mirak and Artemis High Sonham's whereabouts, and aims Mirak at killing Alfor.
 - Mirak possibly dies at High Sonham defending Alfor; Augmen is held long enough for Alfor, Azra and Vaenera to escape; Artemis possibly fights beside Mirak and is spared. Whether Azlan dies before or after is open.
+- **The Stadian Succession Crisis** (4 Dec) is its own arc in Icos, before Karlaine falls and the Blood Empress arrives: the gang pass Arlene's blockade, dock at Karlaine, find Lanis dead, Thea takes oaths for both sisters, Reine moves against her with a coronation, and Thea learns of it by letter.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
