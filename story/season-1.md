@@ -447,7 +447,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - *(Proposed)* Koto ends S1 as the last Talvo and Talvar's ruler, yet still backing Vaenera, of Zuul blood, which sharpens the S2 war between them.
 - **Open:**
   - What proof is strong enough for a public accusation: Rost's sword, a Hand tattoo the tribes saw, or a living witness.
-  - Whether Dismas spares Koto, and why.
+  - Whether Dismas spares Koto, and why. *(Proposed 4 Dec: he doesn't; Aila dies saving her, with Amersi as her backup. See Aila Dueval.)*
   - Where the massacre lands; about Ep 28, with the revelations, is likeliest.
   - How Rand and Egon died.
 
@@ -461,6 +461,32 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Cellmate in Ep 8, then a reluctant ally who only looks out for herself.
 - A strong candidate for "trust in the untrustworthy."
 - *(Proposed: with Amesh dead, Tanzu is the only thing left of the debt. Aila's arc goes from collector to protector of the one person she came to collect.)*
+- **Her story is explained, not excused** (author, 4 Dec). Every character's personal story should sum up in one word (Azra's is *redemption*). Aila's can't be the same: her story explains why she does what she does without excusing it. **Aila's word is *debt*** (author, 4 Dec). She lives by the rule that everything is owed and collected: Amesh's debt, the standing she owes her mother's house, the price of her seat. Trion isn't redemption; she pays one debt with her life, and the rest stays on the ledger.
+- **Her buildup** (author, 4 Dec):
+  1. She's introduced feisty and standoffish to everyone. **Artemis wins her trust first**: two scrupulous people, a quiet understanding.
+  2. When the gang needs money she pushes them to be more opportunistic and go after easier targets.
+  3. She's quiet and usually up to something in the background. She tends to help when they need it most, prepared when nobody expected her to be. She's always scouting an exit, even more than Artemis, and picks up on threats the way he does.
+  4. **Amersi exposes her.** He sees her red hair and the tattoo on her shoulder, knows her for the Crimson Shroud, and tells the gang. Aila never talks about herself and doesn't explain; Amersi does the talking for her, and earns her ire.
+  5. After that she gets small one-on-one moments with everyone, and they start to see she may not be the cutthroat Amersi says she is, one who'll sell them out at the first chance.
+  6. **In Phylomina, she betrays them.**
+- **The betrayal** *(proposed, 4 Dec; revised with author input the same day)*. Built on vault canon: the Keirans broke the Shroud in the Battle of Suran, where Aila's mother Aissa died; they killed King Arvaan and hold Suran; Amersi is its uncrowned king; the Shroud always ruled from the shadows through royal families.
+  - **Why:** the Shroud survives as a remnant that wants Suran back, and an uncrowned king the Keirans want dead is the perfect tool. Crown Amersi and the Shroud rules Suran through him, as it always did. Aila lost her standing by surviving Suran when her mother didn't: to the remnant she's the heir who ran, sent to collect petty debts like Amesh's (her maroon hair, not yet fully red, says she hasn't been dunked in a long time). Bringing them Amersi is the feat that buys her place back.
+  - **The remnant is in Phylomina** (author), around the **fighting pits**. That district has its own laws, and scoundrels worm around it easily. Vaenera isn't Matause, and many of her people see her as a foreign child who doesn't know what's good for them; her courtiers steer her away from anything that might tip her off to how the Shroud works. So the Shroud hides in the one city the gang thinks is safe, under a queen who can't see it.
+  - **Aila and Amersi** (author): her hold over him causes friction, but before the betrayal they find common ground in shared trauma (Suran took his father and her mother, in the same battle, from opposite sides) and talk it out.
+  - **The twist** (author): **Amersi goes with her willingly**, once she tells him what he'll get: Suran, a crown, and the Keirans out. It's still a betrayal of the gang: the two of them leave without a word, and to everyone else it looks exactly like what Amersi once warned them she'd do, sell him out.
+  - **What she tells herself** *(proposed)*: it gives Amersi what he wants. He gets the crown; the Shroud gets the strings. Half true, and both of them may know which half is the lie.
+  - **How** *(proposed)*: with the very traits the gang came to rely on. Phylomina is chaos: the Artemis–Azlan rift, Tibs turning up, Azra and Vaenera, the search for Midori, preparations to sail on Vaenera's ship. The remnant has a ship waiting, and Aila leaves by the exit she'd already picked out. The habit that saved them so often is the one that empties the room.
+  - **A token for Artemis** *(proposed)*: she leaves him one small sign that their quiet understanding was real, so he alone doesn't take her for a cutthroat, and her return has weight.
+  - **What she gets:** her legitimacy, her dunking, and a seat at Suran, in the canals and tunnels beneath the city; revenge on the Keirans who killed her mother; the Duevals back in power, with a king of their own.
+  - **Bonus:** it takes Amersi off the board before Icos, where the cast is crowded.
+  - **Queen Ai: the Shroud takes her too** (author, 4 Dec), as quiet insurance on Amersi's obedience. **Aila knows** from the start, and never tells him. *(Proposed consequences: the gang loses both royals at once, so it reads as a kidnapping and nobody learns Amersi went willingly until Trion. When Amersi finds out his mother is a hostage, the common ground he and Aila found is tested, and she has no excuse to give him.)*
+  - *Alternative considered:* she sells Artemis, the "white haired man" she first came for, closing the loop with her introduction. Rejected because Artemis is needed in Icos.
+- **Her end: Trion** *(proposed, 4 Dec)*. Dismas toys with Koto and nearly kills her; **Aila sacrifices herself to save her** (author).
+  - **How she knows:** the Hand buys Dismas's quiet passage to Trion through the Shroud, and Aila, newly seated, finds it in the ledgers. Suran and Trion are both on Athura, so she can get there in time.
+  - **Amersi is her backup** (author). He already hates Alfor: he knows the High King kept Suran weak when his mother sent word to the western courts. He may also suspect Alfor is why Onfroi's sons keep dropping. Trion is his chance to strike at the Hand.
+  - **Why Koto:** the gang believed Aila took Amersi from them, and Koto felt it most, given the pull between them; saving her pays one debt; it doesn't clear the ledger. They once argued over whether Koto had ever earned anything, and by Trion she has (the Crannochs). Aila is the last of a fallen house too, and knows what Koto is about to become.
+  - **The cost:** breaking a Shroud contract forfeits the seat she betrayed everyone for. She loses it and her life in the same act. *(Open: what it costs Amersi, whose crown depends on the Shroud she just crossed, and whose mother the Shroud still holds.)*
+  - Two scenes carry the arc through Icos, where she has no screen time: the betrayal as her exit, and Trion as her return. Koto and Amersi meeting again at Trion also pays off the pull between them.
 
 ---
 
