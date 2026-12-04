@@ -269,13 +269,20 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - Artemis: "You're delusional. How could killing the High King be a good thing?" Augmen: "Not if we work towards a common goal, you and I. The jotuun need to return if we wish to restore what was lost." Artemis pauses, this time considering: he has never known a world without the union, and from all he's been told, there was almost never total peace.
   - Artemis: "...I can't trust that. Not when my world is on the line." Augmen turns away: "I will not fight you." Artemis: "You're going to have to." Augmen sighs, begins to turn back normally, then erupts into an angry charge that Artemis doesn't expect.
   - *(Proposed)* This is "The demon likes you. Do not let it in" playing out: the offer is the demon, and Artemis's pause is the door opening a crack. "I can't trust that" turns Abasse's "you will place your trust in the untrustworthy" around at the moment it matters most. "I will not fight you" is the Ayala resemblance at work, and the sudden charge is the fury Safar wanted, turned on the one person Augmen meant to spare.
-  - **This is an earlier meeting** (author), not the final battle. *(Proposed: it happens in Icos, after High Sonham.)*
+  - **This is an earlier meeting** (author), not the final battle. *(Proposed, revised 4 Dec: it happens in Icos **before** High Sonham. Artemis still talks and still considers, which can't happen after Azlan dies, and Mirak is still alive to give him the other side of the jotuun question.)*
 - **Why Augmen doesn't kill Artemis** (author): the Ayala white-hair tease is absolutely intentional. It's the sole reason he doesn't immediately kill Artemis. The resemblance is so uncanny that Augmen believes his daughter had a child, though he never outright confirms this. (Wiki: Ayala, his daughter, was born with white hair, and Mirak, her apprentice, says Artemis looks just like his master.)
 - **Reading the scene** *(proposed)*:
   - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
   - "The union must go." See *The jotuun question* below for how Augmen, Mirak and Artemis each see it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
   - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
 - **The meeting is at High Sonham** (author), so this is where Augmen's search for it pays off.
+- **Mirak dies at High Sonham, defending Alfor** (author, 4 Dec, "possibly"). Zorina aimed him at killing Alfor, yet when Augmen comes for the High King, Mirak protects him: exactly what the jotuun would have done.
+  - Augmen is distracted with Mirak long enough for **Alfor to escape with Azra and Vaenera**.
+  - **Artemis possibly fights alongside Mirak, and Augmen spares him** again. Another person close to Artemis dies, and it eats him up inside.
+  - *(Proposed)* It isn't only irony: Mirak believes the jotuun fell the moment they meddled in the politics of man, and killing the High King is the deepest meddling there is. At the last moment he lives by his own creed.
+  - *(Proposed)* If Mirak's attempt wounds Alfor before he turns to defend him, that's why Alfor is "nearing his final moments" in Ep 28.
+- **Azlan's death, before or after High Sonham** (author: unsure). Once Azlan is dead, Artemis stops wasting time on words; his motive is to kill Augmen.
+  - *(Proposed: after.)* Order: Augmen's offer (Artemis listens) → Artemis asks Mirak → Zorina arrives → High Sonham, Mirak dies → Augmen cuts through the war on his way back to Athura, and Azlan, a knight, dies trying to stop him → Artemis hunts him in silence. Each loss is heavier than the last, and Azlan is the one that ends the talking.
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
 - **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
 
@@ -290,7 +297,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Artemis** thinks the jotuun and the Union can coexist, until Augmen explains that's not how it is at all. He asks Mirak and gets another perspective that more or less confirms Augmen's stance. He never knew a world with the jotuun, so he doesn't know why they should be brought back at all.
 - **The end of it** (author): Mirak and Augmen sway him both ways throughout the story, but **both die**, and by the end **he cannot make a choice either way**.
 - *(Proposed)* That unresolved choice is the lone sojourner's real burden: his two teachers, one who'd raise the jotuun by force and one who'd keep them out of politics, leave him the only jotuun-trained person left with no answer. It's a natural thread into S2.
-- *Open (author: undecided):* **how and when Mirak dies.** Before the final battle with Augmen (so Augmen's is the last voice Artemis hears), or after?
+- **Mirak dies at High Sonham, defending Alfor from Augmen** (author, 4 Dec, "possibly"). He dies before the final battle, so Augmen's is the last voice Artemis hears on the jotuun question.
 
 ## World lore from the author's answers
 - **Quintecrakin needs touch** (author): the user must physically touch whomever they're draining.
@@ -373,7 +380,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Mirak**
 - Artemis's teacher in kinmatter (the Suran storyline): "The true purpose of a jotuun is to protect the balance of all matter that makes life possible."
-- Wants the jotuun back, sees the Union as the obstacle, and believes the jotuun fell when they took an interest in the politics of man. **He dies during the story** (author); when and how is open.
+- Wants the jotuun back, sees the Union as the obstacle, and believes the jotuun fell when they took an interest in the politics of man. **He possibly dies at High Sonham, defending Alfor from Augmen** (author, 4 Dec), though Zorina had aimed him at killing Alfor.
 
 **Augmen**
 - The monster he thinks the world needs. Spares Artemis because he believes he's Ayala's child, offers him a place in a reformed jotuun, and dies when Artemis stops him at his new temple in Athura.
@@ -453,6 +460,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ### Resolved (4 Dec 2026)
 - Theara dies before Kiro is introduced; his turn against Alfor isn't strictly because of her execution.
 - Zorina turns on Alfor late in the season to protect her kin, gives Mirak and Artemis High Sonham's whereabouts, and aims Mirak at killing Alfor.
+- Mirak possibly dies at High Sonham defending Alfor; Augmen is held long enough for Alfor, Azra and Vaenera to escape; Artemis possibly fights beside Mirak and is spared. Whether Azlan dies before or after is open.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
