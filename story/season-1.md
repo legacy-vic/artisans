@@ -216,6 +216,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **The break.** It's apparent the sisters can't rule in tandem, and **Reine is the only one who fully understands this**. She moves against Thea and plans a coronation for the next day.
   - Thea has left the capital to take more oaths from Stadian vassals, and learns of the coronation from a letter one of her bannermen hands her. **The Stadian Succession Crisis begins.**
   - *(Author, 4 Dec: **Reine is the elder**, jealous of her sixteen-year-old sister despite her Azkassari blood. **Thea is the younger**, more empathetic than she lets show, since she must stay strong for her bannermen. **Reine was born to Loranne before Lanis's marriages** and made legitimate when he wed Loranne after Nephele's death, so the crisis turns on age (Reine) against birth in wedlock (Thea) (author, 4 Dec; wiki updated). Wiki fit: Thea has the Vaskers, the Oristenes and Ibya's prince leaning her way; Reine has Norvania, the queen and the Barrentynes, and the Larrensires at a price, to help her "in the war to come" if she marries one of them. Arlene is the Kalmeres' own port, where the Vaskers sail from.)*
+  - **Azra and Vaenera see themselves in the sisters** (author, 4 Dec). They note how much Reine and Thea's relationship resembles their own, and each begins to see herself in each sister. It creates subtle tension without blowing up into open conflict, and it's quiet foreshadowing: in later seasons **Azra will fight against her sister, the High Queen**, though she'd have taken every preventive measure to make sure it never had to happen.
+    - *(Proposed: the mirror cuts both ways. Vaenera is the elder, like Reine, but trueborn, like Thea; Azra is the younger, like Thea, but born of an affair, closer to Reine's birth before the marriage. Neither of them maps cleanly onto one sister, which is why each sees herself in both.)*
   - *(Proposed: the voyage to Icos is Vaenera's, sailing for King Lanis's funeral, which gives her ship, the gang and Tibs in the brig a reason to dock at Karlaine.)*
   - *(Proposed: Tibs' reveal to Azlan, and Amari's and Tibs' deaths, play out inside the crisis, in or near Karlaine.)*
   - *(Proposed: Azlan's knighthood comes out of it. Thea is gathering swords, and Ep 2's "a knight or a chef" comes true in a war he didn't choose. Azlan sworn to Thea, the side Artemis doesn't take, would make the estrangement physical.)*
@@ -408,6 +410,14 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Koto**
 - She goes from obedient princess to someone who acts on conscience.
+- **She grows more proactive the longer she's with the gang** (author, 4 Dec):
+  - **On introduction** she feels she has little power or say in anything.
+  - **On the road** she slowly grows a spine. Artemis pushes her without meaning to, and she snaps at him on several occasions. She openly objects to Aila's involvement, and takes a proactive role in helping Queen Ai and Prince Amersi (Ep 10).
+  - **In Icos** she's already her own person, and this is where her **political competence** is tested: she negotiates on **Thea's behalf** in the Succession Crisis.
+    - She meets **the side of her family her father never makes time to visit each year**. *(Proposed: the Ermsburrys of Endletonn, Onfroi's mother's kin. Note: Haileen's wiki note says Onfroi has stopped there every year since she asked him to, which would need to change.)*
+    - She journeys into the moorlands to meet the **Crannochs at Moirlander's Respite**, and secures an alliance Thea never would have gotten otherwise: Koto is a **Talvo**, and the Crannochs haven't forgotten what the Talvos did for them, even after all these years. (Wiki: Colum Crannoch welcomes friends of the Talvos; his father Tormod let Gideon Talvo through the moors, and the hilltribes brought Gideon their feuds at the Respite.)
+  - **By the very end** she's an advocate for **Vaenera to take the seat at High Sonham**, with the backing of powerful rulers from Athura and Icos both, which helps settle potential tension.
+  - *(Proposed: S2's Vaenera–Koto war gets sharper for this. Koto helped put Vaenera on the throne, and the rulers who backed Vaenera at her word are the same ones who later turn to Koto first.)*
 - Her guilt in Ep 8, her rescue of Suran's royals in Ep 10, and the pull between Amersi and Artemis.
 - **Beyond S1** (author): after Vaenera is crowned, the order among the realms begins collapsing, and Koto does all she can to help maintain things. Those she actively assists turn to her before they turn to Vaenera, posing a threat to Vaenera's authority. Not immediately, but it eventually boils over into **Vaenera and Koto warring against one another, despite wanting the same thing**. This is the culmination of the **Zuul:Talvo feud**.
   - *(Proposed: S1 should plant it. Koto earns loyalty by helping people directly (Novon in Ep 2, Suran's royals in Ep 10), while Vaenera is chosen from above. Their first meeting in Act IV or V could show both wanting the same thing in different ways.)*
@@ -471,6 +481,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Zorina turns on Alfor late in the season to protect her kin, gives Mirak and Artemis High Sonham's whereabouts, and aims Mirak at killing Alfor.
 - Mirak possibly dies at High Sonham defending Alfor; Augmen is held long enough for Alfor, Azra and Vaenera to escape; Artemis possibly fights beside Mirak and is spared. Whether Azlan dies before or after is open.
 - **The Stadian Succession Crisis** (4 Dec) is its own arc in Icos, before Karlaine falls and the Blood Empress arrives: the gang pass Arlene's blockade, dock at Karlaine, find Lanis dead, Thea takes oaths for both sisters, Reine moves against her with a coronation, and Thea learns of it by letter.
+- Koto grows proactive over the season, negotiates for Thea in Icos, wins the Crannochs at Moirlander's Respite because she's a Talvo, and ends S1 advocating for Vaenera at High Sonham.
+- Azra and Vaenera see themselves in Reine and Thea: subtle tension, foreshadowing Azra fighting the High Queen in later seasons.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
