@@ -197,7 +197,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - **High Sonham:** the recluse High King at 78, infertile and heirless.
   - **Zuul's Hand:** the seven, including Akiyana. Kiro reports back on the gang after the Orsena attack.
   - Alfor's secret projects: **the Vessel**; his interest in Vaenera, learned from Dendrilla's letter; Amabi, the inventor who knows too much.
-  - Alfor weighs what Kiro learned in Orsena and sends him back out. Planting Theara's execution here as dramatic irony would set up Kiro's turn in Act V.
+  - Alfor weighs what Kiro learned in Orsena and sends him back out.
+  - **Theara dies before Kiro is introduced in the story at all** (author, 4 Dec), while he was still young and not yet being trained as an Inquisitor.
 
 ### Act III: The rising storm (16, 18, 20) *(proposed)*
 - **Amari's showdown and Tibs' end** (author). Amari has gone rogue to kill Artemis. Tibs, freed off-screen by his crew, returns, and **his return is what ends him**: he attempts to stop Amari from trying to kill Artemis, and Amari stabs him. **Update (2 Dec): Tibs dies killing Amari**, so Amari dies too. It happens in Icos, after the voyage from Phylomina (see Azlan's arc).
@@ -218,7 +219,10 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
 
 ### Act V: A new era (28, 30A) *(proposed)*
-- **Ep 28:** the revelations. Theara's execution turns Kiro against Alfor. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. He tells her in a desperate attempt to seat her on the High Throne and secure his succession, believing it must pass to someone of Zuul blood, as his grandfather Anteo wished (author, 2 Dec). All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
+- **Ep 28:** the revelations. Kiro turns against Alfor, though **not strictly because of Theara's execution** (author, 4 Dec). The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. He tells her in a desperate attempt to seat her on the High Throne and secure his succession, believing it must pass to someone of Zuul blood, as his grandfather Anteo wished (author, 2 Dec). All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
+- **Zorina turns against Alfor** late in the season (author, 4 Dec). Alfor consistently threatens the safety of a family she doesn't personally know, but her family nonetheless (her kin in Morgar, the grandniece she watches over from afar). She travels to **Mirak and Artemis**, gives them the whereabouts of **High Sonham**, and aims Mirak toward killing Alfor. Whether he actually does is unknown (author). Augmen's goal is also to erase Alfor and every other Zuul from a seat of power.
+  - This plays the card she kept when she let Mirak live at Medjet (wiki: Zorina).
+  - *(Proposed: Zorina's betrayal is how Augmen finds High Sonham. He has been sparing Artemis and keeping track of him, so when Mirak and Artemis go, he follows. Her card plays twice: once for her, once for him.)*
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
@@ -383,7 +387,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 **Kiro**
 - The High King's ward and the youngest of his Inquisitors, with elektrokin and the Vessel's stun baton.
 - He meets the gang in Suran (Ep 10) and attacks them in Orsena (Ep 12), returns to Alfor at High Sonham (Ep 14), then becomes an ally in the war (Act IV).
-- He turns on Alfor when he learns of Theara's execution (Act V).
+- He turns on Alfor in Act V, **not strictly because of Theara's execution** (author, 4 Dec): Theara died before he's introduced, when he was still young and not yet in training as an Inquisitor. *Open:* what does turn him.
 - Proposed: he is the "reflection of yourself" from Abasse's prophecy, an orphan who was molded the way Tibs tried to mold Artemis.
 
 **Koto**
@@ -445,6 +449,10 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Artemis and Azra are both Tibs' favourites; Tibs idealizes the Artemis who left, and only appeals to Azra after she leaves, in Phylomina.
 - Afina, Ano, Aurel, Arya and Akkennoten all died at the Trials.
 - Alfor tells Vaenera of her Zuul blood to seat her on the High Throne and secure his succession, since he believes it must pass to Zuul blood, as Anteo wished.
+
+### Resolved (4 Dec 2026)
+- Theara dies before Kiro is introduced; his turn against Alfor isn't strictly because of her execution.
+- Zorina turns on Alfor late in the season to protect her kin, gives Mirak and Artemis High Sonham's whereabouts, and aims Mirak at killing Alfor.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
