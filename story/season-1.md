@@ -182,7 +182,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 **Ep 12. "Strangers & Foes"** (WIP in Notion, old draft; **moved from Ep 14**, see the note under Ep 14)
 - Old-draft beats:
   - The group regroups. Kinmatter is named as "the art of the jotuun," and Artemis lifts the boulder.
-  - Aila's Dueval name comes out and she fights Amersi.
+  - Aila's Dueval name comes out and she fights Amersi. **Revised** (author, 4 Dec): Amersi sees her red hair and shoulder tattoo, knows her for the Crimson Shroud, and exposes her; she doesn't explain, and he earns her ire. One-on-one moments with the others follow (see *Aila Dueval*).
   - The Savvad court in **Orsena** (Hypatina Palace) delays its help for an "esteemed guest." Amersi confesses his feelings.
   - A swordsman in a blue kimono recognises Koto. Proposed: Kendo Burinkan.
 - **Kiro and Zuul's Hand attack the gang in Orsena.**
