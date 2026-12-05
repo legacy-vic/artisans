@@ -108,7 +108,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
     - Artemis turns back: "All those years ago when I asked what happened to Midori, you said she was arrested… Was I a fool to trust you?" Tibs, stunned, hesitates: "No." Artemis: "Then where is she?"
     - Tibs squints, searching for words. That small hesitation sets Artemis off, and he steps in close: "Let me find out she died and I'll–"
     - Tibs cuts him off: **Midori is alive and has been living in Phylomina for the last few years.**
-    - *(Author: the earlier "she was arrested" was a lie.)*
+    - *(Author, 4 Dec: the earlier "she was arrested" story was a **half truth**. See "What happened to Midori" under Act III.)*
     - Artemis still has no real reason to trust him and steps back to think.
   - **Aila** is in the gaol as well. She looks out only for herself, and Artemis tries to win her trust.
 - **II:**
@@ -206,6 +206,14 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Azra acts on her choice**, as Ep 6 sets up. She brings back the trinket and the Cerulean Dream.
 - **Midori in Phylomina** (confirmed plot point). Tibs says she is alive and living there. Phylomina is **Vaenera's** city, and Azra spent part of her childhood there. Artemis's search for Midori takes the gang to Phylomina, which leads to Azra meeting Vaenera and to Vaenera's entry into the main story. It also tests whether Tibs told the truth: "Let me find out."
   - Old notes are in `sources/old-notes-phylomina.md` (verbatim); more are coming.
+  - **What happened to Midori** (author, 4 Dec):
+    - **The lie Tibs told:** Talvarian knights hauled her away to be imprisoned for evading her taxes when she left Kama for Khamu. Artemis believed it because it made sense: he'd found her letters.
+    - **The half truth:** the authorities did confront Midori, but they were after Tibs. He was a wanted man, though all they knew of was *a ringo* who used local children to pull off crimes. **Tibs framed Midori** so she would take the fall for him.
+    - **Her release:** in the months after, Tibs used Azra, Artemis and several other kids for small-scale crimes, which tipped off the authorities at Trion that they had the wrong ringo. Midori was freed, but barred from ever buying property in Talvar again, since she had defaulted on her payments when she owned the orphanage.
+    - **Why she never came back:** she wandered, looking for Artemis, Afina and Azra. In Khamu she heard that Afina's remains, along with other children's, had been found half eaten. How could she not think the worst? She believes all her children died, and Tibs kept her from being there the night they were found.
+    - **The road to Phylomina:** she left the region and wandered north through the desert, stopping at caravanserai with nowhere else to go, until she settled in Phylomina.
+    - Fits 1A: at the anointing Midori has vanished, and Tibs claims she left the kids in his care.
+    - *(Proposed: Midori believes Artemis is dead, so their reunion in Phylomina is a mother meeting a child she buried, which gives "Did I do a good job?" its weight. Tibs knows where she stays and never told either of them, which is one more thing Artemis can hold against him: "Let me find out.")*
   - **Midori and Artemis's mother** (old note). Artemis asks: "When my mom left me at the orphanage, what did she look like?" Midori: "I'm not sure, she was wearing a cloak." Seeing him lose a certain spark, she tells him more: "But I will never forget the way her hands and her voice quivered when she asked me if I would look after you. She said you would be killed if she kept you, then gave you the most passionate embrace I've ever seen a mother give. I had a feeling I was her last and only option." Artemis tears up, "never knowing the woman who loves him more than anyone else ever had." They hug and she caresses his hair as she used to. Midori: "I tried my hardest, I really did... Did I do a good job?" He reassures her she did a fantastic job as a mother.
     - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
   - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
@@ -386,7 +394,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - "No loose ends" is his dark side talking; he doesn't truly want Artemis dead.
 - **Ep 6:** his heist collapses and he grows paranoid.
 - **Ep 8:** jailed after thinking it over, he **learns the wrong lessons** and tries "one last score" on Artemis. When his confidence cracks, the person underneath shows through: he says he never wanted to chase Artemis, has been trying to change, and is running out of friends and time.
-- He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a lie.
+- He gives up **Midori's whereabouts** under pressure, then is left behind, still proud of Artemis. His old "she was arrested" story was a half truth: he framed her (see "What happened to Midori").
 - His crew frees him off-screen. He follows Artemis to Phylomina, gets one chance from Azra, rides Vaenera's ship to Icos in the brig *(proposed)*, and tells Azlan that Artemis ran with the raiders. **His return ends him:** he dies killing Amari to save Artemis. Proof, at the end, of how much Artemis, or the Artemis he idealized, meant to him.
 
 **Mirak**
@@ -459,6 +467,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 **Aila Dueval**
 - She is introduced in the revised Ep 4: back in Pa'iq to collect what's owed to her (author: **Amesh's debt to the Crimson Shroud**; Amesh died in the groll attack), she captures the "white haired man" rumored to be why Pa'iq fell, and Tanzu with him.
 - Cellmate in Ep 8, then a reluctant ally who only looks out for herself.
+- **How she ends up in the gaol** (author, 4 Dec). **Old drafts:** Aila attacks Koto and Azlan while holding Artemis and Tanzu prisoner; the four best her and her mooks. Artemis takes her captive to turn her in, since she's wanted in several regions, and brings her along to visit Mirak once more before going on to Trion. They catch up with the others, Aila is hauled away, and Artemis and Azlan are thrown in the dungeon too, for "kidnapping" Koto. **The revision will go differently**, to account for the many changes in the episodes before it; how is still open.
+- **Her tattoo is on her left shoulder** (author, 4 Dec): the Crimson Shroud mark Amersi recognises.
 - A strong candidate for "trust in the untrustworthy."
 - *(Proposed: with Amesh dead, Tanzu is the only thing left of the debt. Aila's arc goes from collector to protector of the one person she came to collect.)*
 - **Her story is explained, not excused** (author, 4 Dec). Every character's personal story should sum up in one word (Azra's is *redemption*). Aila's can't be the same: her story explains why she does what she does without excusing it. **Aila's word is *debt*** (author, 4 Dec). She lives by the rule that everything is owed and collected: Amesh's debt, the standing she owes her mother's house, the price of her seat. Trion isn't redemption; she pays one debt with her life, and the rest stays on the ledger.
@@ -491,7 +501,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ---
 
 ## Open questions for the author
-1. **Midori's disappearance.** The full story behind it isn't ironed out yet; the author may have one in a stash of notes and will check. Still open: why she is in Phylomina, whether she left by choice, and what Tibs still knows that he isn't saying.
+1. **Midori's disappearance.** **Resolved (author, 4 Dec):** Tibs framed her; she was freed, heard Afina's remains were found, believed all her children dead and wandered north to Phylomina. See "What happened to Midori" under Act III.
 2. **Phylomina.** First old notes are in; more are coming.
 3. **The Suran storyline** (Artemis lost). Which episode it lands in; how the revised Suran plays out for Koto's group and Tanzu (see the table under it).
 4. **Azlan and Artemis's break:** the trigger and who's present (to settle while planning Phylomina). Confirm Tibs tells Azlan on his return, after Phylomina.
@@ -549,5 +559,5 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 | Keiran Clan | "Kieran" (old Ep 10) | Keiran Clan | A spelling slip. |
 | Koto's mother | "Queen Avia" (old Ep 14) | Queen Kota Talvo | The old draft uses an outdated name. |
 | Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Fix the stray "he" in the scripts. |
-| Midori's fate | "arrested" (Tibs, before Ep 8) | — | **Resolved:** a lie. She is alive in Phylomina. |
+| Midori's fate | "arrested" (Tibs, before Ep 8) | — | **Resolved (4 Dec):** a half truth. Tibs framed her; she is alive in Phylomina. |
 | Aila's introduction | old Ep 6 | — | **Resolved:** moved to the revised Ep 4, at Pa'iq. |
