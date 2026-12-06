@@ -74,11 +74,23 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Grolls massacre Pa'iq, and Artemis chooses the cargo over the kid. Jiro dies.
   - The knight is revealed as Koto. The cargo turns out to be sand.
   - In Sulala's alleys, **Amari, "the Tirvaan,"** the headhunter Tibs hired, scares off the slavers and stares at Artemis.
-- **Still to write:**
-  - Who is with Koto.
-  - **Aila Dueval is introduced** (author): Aila comes back to Pa'iq looking to collect what's owed to her, and she finds a "white haired man" who's rumored to be why Pa'iq fell. She captures him and Tanzu, who attempted to help him, and it plays out similarly to the old introduction (from the old Ep 6).
-  - The way home to Trion.
-  - **Artemis and Azlan are arrested**, and Koto feels she is to blame. Ep 8 needs this.
+- **Still to write** (beats planned 6 Dec 2026 with the author; full beats on the Notion page). **Ep 4 ends with the arrest in Trion** (author, 6 Dec: the old ending, kept as the better cliffhanger).
+  - **Who is with Koto:** a Sulalan court official, Ahaad's steward. Amari stays unnamed.
+  - **The sand:** Koto's bluff becomes her father's insult in her name; Artemis: "Did you know?"; he delivers it anyway.
+  - **Sulala, two days.** Ahaad's court: the Keirans hold Suran and Bali, the Shroud's remnant bleeds small towns like Pa'iq, Argos and Cassius at the feast. Ahaad keeps his white-haired daughter hidden.
+  - **Tanzu and Princess Adja** (author): Tanzu finds Adja in the forbidden grounds. Adja recognizes right away that Tanzu is a girl, unlike everyone else, and never calls it out; a quiet understanding. Adja shows Tanzu her wardrobe, hobbies and the grounds; Tanzu shows her crude words, tall tales of "Tanzu the Great's many travels," and messy fighting. Mostly secret; they grow very close. Adja develops a crush, which only shows when she **kisses Tanzu on the cheek** as the gang leaves.
+  - **Ahaad and Artemis** (author): Ahaad alludes to his daughter while talking about Artemis's white hair. Artemis thinks he's cursed; Ahaad says not to let superstition dictate his life. Artemis: "With all due respect, you don't know what I've lived through." The irony: Ahaad hides his daughter for the same superstition.
+  - **Artemis meets Adja** (author) the morning they leave, when he comes to fetch Tanzu ("One princess is already enough trouble"). He understands who Ahaad meant. After Sulala, **Artemis starts quietly picking up the signs that Tanzu is a girl** (author; he was first to notice in the older drafts).
+  - Tanzu turns down Ahaad's offer and Adja's plea to stay, to go home and bury her family and look for Akir.
+  - **Pa'iq:** a cold open introduces Aila (unmoved: "His debt didn't die with him"). Tanzu's grave. **Aila doesn't know Tanzu is a girl** (author): Amesh never spoke of his child, and Tanzu looks like a little boy. Artemis refuses to give up the cargo, which turns a negotiation into a fight.
+  - Aila rides off with Artemis and Tanzu; Azlan and Koto are left with the sand and the letter.
+  - **Capture → Mirak → arrest** (author's sequence, 6 Dec; beats proposed):
+    - **Aila's camp** (author, 6 Dec): her men argue over Artemis's head and don't listen to her. Artemis sees the disloyalty she's wrestling with; she catches his expressions and asks his input, sarcastic, nearly a threat. He's seen this infighting with Tibs, and it always ends in mutiny. She begrudgingly asks what to do; he won't answer until he's freed. She doesn't free him, tightens her grip instead, and her men mutiny sooner than expected.
+    - **The turnaround** (author, 6 Dec): Koto and Azlan have been scouting the camp since before the mutiny. Azlan forges an elaborate plan that's comically pointless once the mutiny breaks out; Koto rushes in, and Azlan, surprised, follows. Azlan covers Koto as she cuts the bindings with Artemis's dagger. Artemis is glad to see them: "I had things handled." As they slip away, Artemis turns back: Aila's men have her pinned and are beating her. He drives his dagger into the big man's spine; the man bleeds onto Aila's face. Artemis kicks the body off, points the dagger at her, and kicks over the rope that bound him. She's at their mercy, in frustration and shame. Artemis takes her captive to turn her in for the bounty (old drafts). Koto objects from the first minute. Azlan disagrees too (they shouldn't take the law into their own hands) but stays quiet, knowing she deserves her sentence (author).
+    - **The split:** Koto, Azlan and Tanzu go ahead with the wagon; Artemis takes Aila to Mandor Canyon.
+    - **Mirak, once more:** treats Artemis's wounds, gives him the hidrokin scroll ("Art of Hidrokin: Neophyte II") with a warning; a soft white-hair tease. Aila sees kinmatter, and lifts something from the shop. A guarded night by the fire between Artemis and Aila.
+    - **Trion:** they regroup outside the city. Azlan's worry from the road comes true. Onfroi reads Ahaad's letter, the job confirmed, and arrests Artemis and Azlan anyway: for taking his daughter, and for Jiro and the knights lost at Pa'iq. Aila is hauled away too; no bounty. Tanzu is kept at the palace with Koto, who knows she's to blame.
+    - **End:** the gaol. Artemis: "I always end up proving people right." From the next cell: **Tibs** *(proposed cliffhanger; Ep 8 picks up from here)*.
 
 ### Act II: Consequences (6, 8, 10, 12, 14)
 
