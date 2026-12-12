@@ -11,14 +11,14 @@
 - **In between, Artemis's storyline takes the even-numbered episodes**, 2 through 28. Some of them are told from another character's point of view; Ep 6 is Azra's.
 - **Viewpoint characters** (author): only three get episodes of their own in Artemis's S1: **Artemis, Azra and Kiro**, largely because each plays a role in a specific storyline to come. *(Proposed, revised 4 Dec: Kiro's episode is his apprenticeship to Augmen in Act III, ending at the Temple of Isi; Ep 14 "Ab Ovo" stays Alfor's. See* Kiro *under Character arcs.)*
 - **Shape of the narrative** (author): it begins narrow in focus and broadens as the season nears the end, then narrows back down for the finale, much like *A Song of Ice and Fire*.
-  - *(Proposed mapping)* Narrow: Acts I–II (Artemis and the gang, one region at a time). Broad: Acts III–IV (Phylomina, Augmen's campaign across Icos, the Blood Empress, High Sonham, Azlan in the war). Narrow again: Act V and 30A (Artemis and Augmen at the temple in Athura, then Alfor and the throne).
+  - *(Proposed mapping)* Narrow: Acts I–II (Artemis and the gang, one region at a time). Broad: Acts III–IV (Phylomina, the Stadian Succession Crisis, Augmen's campaign across Icos, High Sonham, Azlan in the war). Narrow again: Act V and 30A (Artemis and Augmen at the temple in Athura, then Alfor and the throne).
   - **30A is one of the 15 episode slots** (author), not a 16th.
   - **1A counts differently** (author), so it isn't one of the 15. The 15 slots are the fourteen even episodes 2–28 plus 30A.
 - **The odd-numbered episodes follow the other storyline** and are not covered here.
 - **The two storylines don't cross before Eps 30A/30B** (author).
 
 ## Logline
-White-haired orphans with nothing to their names start out in the slums of Kama and end up changing the known world. A thief who believes he is cursed is pulled into a royal feud, a war across two continents and a fight against a resurrected tyrant's enforcer. When the dust settles, a new High Queen sits on the High Throne and an era ends.
+White-haired orphans with nothing to their names start out in the slums of Kama and end up changing the known world. A thief who believes he is cursed is pulled into a royal feud, a war of succession and a fight against a resurrected tyrant's enforcer. When the dust settles, a new High Queen sits on the High Throne and an era ends.
 
 ## Theme: *Sic Parvis Magna* ("greatness from small beginnings")
 - **Artemis**, "the seed of Oiyas", believes "nothing about my life means anything." The season argues the opposite.
@@ -28,11 +28,16 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 ## The endgame (decided)
 1. **Augmen** returns and wreaks havoc across both continents. He **levels Karlaine** and **cripples Stade**, seeks out High Sonham and comes face to face with Alfor, then returns to Athura.
-2. The **Blood Empress** uses the chaos to invade, with her **Gurtai** alliance and a blood-magic bond to the dra'iq **Scylla**.
+2. ~~The **Blood Empress** uses the chaos to invade, with her **Gurtai** alliance and a blood-magic bond to the dra'iq **Scylla**.~~ **Moved to the future story** (author, 12 Dec): see *Beyond Season 1* below.
 3. The gang fights on **High King Alfor's** side, joined by **Queen Vaenera** and her dra'iq **Luscena**.
 4. **Artemis stops Augmen**, in **Athura**, at the temple where Augmen means to train a new generation of jotuun.
 5. Revelations make **Alfor** the final threat, and he is **deposed**.
 6. **Vaenera is chosen** to take the High Throne.
+
+**Beyond Season 1** (author, 12 Dec)
+- **The Blood Empress and the Gurtai's war on Stade** move to the future story, after **Vaenera has ascended to the seat of High Sovereign**.
+- It gives her reign an outside conflict that **she and Koto work on together**, while their own conflict quietly brews underneath.
+- *(Proposed: S1 plants both halves without paying either off. Augmen's Phase II already weakens Stade and shows Oprax an opportunity, so the invasion is the bill that comes due after the season ends. And the Koto–Vaenera contrast under* Koto *(earning loyalty directly versus being chosen from above) is the seed of the conflict that brews while they fight side by side.)*
 
 ---
 
@@ -231,7 +236,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
     - *Fits the "origins stay unknown" rule:* a hint (he'd be killed if kept) with no identity and no new belonging. Midori is the mother he chose.
   - **The overheard conversation** (old note). Artemis overhears Azra telling Vaenera about her years apart, including a guy she met after she had left Tibs and went solo for a while. Vaenera says it sounds like Azra likes him; Azra doesn't deny it, and changes the subject when asked how close he was. It piques Artemis's interest and slightly pisses him off, and he walks away before hearing more. Afterwards he's dismissive of Azra and shows more interest in Koto and Aila, which confuses her. This hits just as the two, past the fighting phase, were beginning to warm up to one another. See Azra's arc for the rift.
 - **Augmen returns.** Neru'Augma completes the resurrection and trains him back to strength. He steals a jotuun papyr from S'Afar, and when S'Afar holds Yanna hostage, he **burns the whole camp to ashes** (author's scenes; see *Augmen's campaign*).
-- **The Stadian Succession Crisis** (author, 4 Dec). Its own story arc, which the characters live through and get developments of their own within, **before Augmen levels Karlaine and the Blood Empress's armies arrive**.
+- **The Stadian Succession Crisis** (author, 4 Dec). Its own story arc, which the characters live through and get developments of their own within, **before Augmen levels Karlaine**.
   - **Arrival in Icos.** The gang pass an organizing blockade at **Arlene** and dock at **Karlaine**. They question it, and get their answer in the throne room: **King Lanis Kalmere is dead** (wiki: he dies of sickness in 212 ABU), and his daughters are grieving him.
   - **Two ways of grieving.** **Reine** attends to the processions. **Thea** keeps her focus on martial matters: in the courtyard she receives oaths of fealty from every lord present, binding them to her **and** her sister regardless of male succession tradition, to curb any of them pressing a claim of his own.
   - **The break.** It's apparent the sisters can't rule in tandem, and **Reine is the only one who fully understands this**. She moves against Thea and plans a coronation for the next day.
@@ -244,8 +249,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - *(Proposed: Azlan's knighthood comes out of it. Thea is gathering swords, and Ep 2's "a knight or a chef" comes true in a war he didn't choose. Azlan sworn to Thea, the side Artemis doesn't take, would make the estrangement physical.)*
 - **Karlaine falls** (author: after the crisis arc). Augmen levels it. *(Proposed: this is Phase III, "the moment negotiations bear fruit": the sisters, or Alfor's Royal Conclave, come close to settling the succession, and Augmen burns the settlement with the city.)*
 
-### Act IV: War of two continents (22, 24, 26) *(proposed)*
-- The Blood Empress strikes, with Khusan's Gurtai and Scylla.
+### Act IV: The war in Icos (22, 24, 26) *(proposed)*
+- ~~The Blood Empress strikes, with Khusan's Gurtai and Scylla.~~ **Moved to the future story** (author, 12 Dec). *(Proposed: the war in Icos is now the Stadian Succession war, with Augmen breaking every attempt at peace. Azlan's knighthood and death sit inside it.)*
 - **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
 - The gang allies with Alfor. *(Revised 9 Dec: Kiro, their attacker in Ep 12, is no longer at Alfor's side; abandoned by Alfor and Augmen, he's on his own. See* Kiro *under Character arcs.)*
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
@@ -271,7 +276,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 - **Theme** (author): "Just as Anteo manipulated Augmen to destroy the jotuun, Augmen now manipulates kingdoms to destroy each other."
 - **How it connects** *(proposed)*:
-  - **Oprax is the Blood Empress's empire** (wiki), so Phase II is what draws her into the war, with the Gurtai and Scylla.
+  - **Oprax is the Blood Empress's empire** (wiki). *(Revised 12 Dec: her invasion moves to the future story. Proposed: Phase II still shows Oprax the opportunity, but she doesn't strike until after S1, when Vaenera is High Sovereign; where the old notes say "as Oprax moves in," read Oprax watching and preparing.)*
   - **Neru'Augma dies by its own success.** S'Afar's dream of leading beside Augmen ends with Augmen absorbing them. Azra's hunt for Neru'Augma loses its target, and the thing she was hunting is now far worse.
   - **Azlan's death** fits Phase II–III: a knight in the war in Icos, killed by Augmen.
   - Augmen weakening Alfor sets up Act V: the High King who survives Augmen is already in tatters when the revelations land.
@@ -587,10 +592,13 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Theara dies before Kiro is introduced; his turn against Alfor isn't strictly because of her execution.
 - Zorina turns on Alfor late in the season to protect her kin, gives Mirak and Artemis High Sonham's whereabouts, and aims Mirak at killing Alfor.
 - Mirak possibly dies at High Sonham defending Alfor; Augmen is held long enough for Alfor, Azra and Vaenera to escape; Artemis possibly fights beside Mirak and is spared. Whether Azlan dies before or after is open.
-- **The Stadian Succession Crisis** (4 Dec) is its own arc in Icos, before Karlaine falls and the Blood Empress arrives: the gang pass Arlene's blockade, dock at Karlaine, find Lanis dead, Thea takes oaths for both sisters, Reine moves against her with a coronation, and Thea learns of it by letter.
+- **The Stadian Succession Crisis** (4 Dec) is its own arc in Icos, before Karlaine falls: the gang pass Arlene's blockade, dock at Karlaine, find Lanis dead, Thea takes oaths for both sisters, Reine moves against her with a coronation, and Thea learns of it by letter.
 - Koto grows proactive over the season, negotiates for Thea in Icos, wins back the Crannochs at Moirlander's Respite, as a Talvo who shows Gideon's humility where her father never came, and ends S1 advocating for Vaenera at High Sonham.
 - Azra and Vaenera see themselves in Reine and Thea: subtle tension, foreshadowing Azra fighting the High Queen in later seasons.
 - Rost Talvo's fate: the moors version (he fled west, the Hand killed him and staged it as a hilltribe killing, the Crannochs kept his sword; Koto learns it through her humility at the Respite, Onfroi calls Alfor out, Dismas is sent to Trion).
+
+### Resolved (12 Dec 2026)
+- The Blood Empress and the Gurtai's war on Stade move to the future story, after Vaenera ascends as High Sovereign; she and Koto work on it together while their own conflict brews underneath.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
