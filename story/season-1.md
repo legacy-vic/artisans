@@ -359,6 +359,24 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
+- **His word: courage** (author, 16 Dec). He sees himself as a cowardly follower, and Artemis calls him a coward. He ends standing alone against Augmen.
+- **On the page so far** (Eps 1A, 2, 4; old Eps 8, 10, 14):
+  - **Ep 1A.** Warm from the first line (the nickname, the apology, the hug, the feast, the tree). In the raid, **his cry ("Mama! Papa!") makes his father turn, and he's cut down from behind**; Artemis tries to cover his mouth too late. *(Proposed: the root of his cowardice: the one time he spoke up, his father died.)*
+  - **Ep 2.** The cautious voice ("can't be worth our lives"; "They're stories"). Bends the truth in his favour (the "dropped" egg; "I was never a thief"). The dream: a knight or a chef, a farmstead, one wife. Swoons over Koto. "...Yeah" to Onfroi's "I'm sorry, son."
+  - **Ep 4.** Kneels at once to Tanzu's bow. Restrains Artemis at the stables; "Dude. I don't hate you." **The tulkai plan is his and it works**, but Artemis has already gone. Apologises to Koto without an excuse. Works out the test. In Sulala, in Koto's armour, he can't swing the sword.
+  - **Old Ep 8.** "PEOPLE DIED!" Then he **calls the guards on Artemis's escape plan** and covers his ears while they beat him. Sees through Tibs ("a delicate way of describing grooming").
+  - **Old Eps 10 and 14.** Apologises for not finding Artemis in time. Protective of Tanzu. Can't look away from Orsena's swordsmen ("So what if I was?").
+- **Patterns:** each time he speaks up, someone he loves is hurt (1A, old Ep 8), so he plans but never insists. His plans get overrun (the tulkai, the mutiny), which feeds the fissure. The knight is seeded three times (the Ep 2 wish, Koto's armour and the unswung sword, the swordsmen). He believes in roots and family, and dies with neither.
+- **His death** (author, 16 Dec):
+  - Augmen arrives on the battlefield in Icos and **the fighting stops**. Nobody raises a blade against him, even when commanded; they've all seen what he can do.
+  - Azlan, angry that everyone is letting it happen, steps forward and gives a **monologue directed at no one**, which defines his conflict: there will always be someone who does what they want, to whomever they want, whenever they want. It doesn't need to be that way; all it takes is for someone to stand up.
+  - He **raises his blade to the sky and charges**. A few soldiers follow, one by one, but they're too far back to reach him; he fights Augmen alone.
+  - Augmen is unbothered and evades his first swings. Azlan **lands a punch and tackles him to the ground**, and growls through his teeth that he's **done standing by**.
+  - Augmen chuckles, rolls on top of him, and **crushes his breastplate with kinmatter**. Azlan, holding Augmen's neck, tightens his grip through the pain. Augmen crushes further; the grip loosens, but his hands stay grasping. One final crunch, and Azlan dies **still holding on**, until Augmen tosses his hands aside.
+  - **The army watched the whole thing and didn't intervene.**
+  - *(Proposed echoes: the 1A cry is answered by a shout that rallies; "done standing by" answers the Sulala crowd that wouldn't move for "Stop that wagon!" and the Suran civilians who wouldn't help the queen. His sword finally swings, the opposite of Sulala.)*
+  - *(Flag: the proposed "bound" Tibs death, a chain around Amari's throat held while he's stabbed, now mirrors this. Either make it a deliberate echo, two men dying holding on for Artemis, or change Tibs' death so Azlan's stands alone.)*
+- **Still open:** whether Azlan knows his cry made his father turn; whether the revision keeps him calling the guards in Ep 8; his age vs old Ep 8's "over half our lives"; any romantic thread; who of the gang (Tanzu?) sees his death.
 - **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
   - **What the reveal is** (author, 2 Dec): *how* Artemis knew of the raid. For a while Artemis tells Azlan he simply saw the raiders, which is how he knew to warn him in Ep 1A. The truth is that **Artemis ran with them**.
   - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their remains** (his mother and the baby didn't survive: the bandits killed her after looting what they could; the remains aren't charred). He finally let them go after that.
@@ -661,6 +679,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Koto's freedom: in trying to break her chains she finds they may not have been chains; she becomes the Talvo she was meant to be by accident. She learns Tanzu is a girl only at the period scene, then overcompensates. She first meets Artemis in Novon (he only saw her in Kama). She takes charge in Orsena's court. Cedric and most Talvos stay subtextual.
 - Tanzu's word is worth, built on identity: the kid who boasts she's Tanzu the Great becomes it. She gets more scenes (Azlan too) and an arc toward being her own person; alone after S1, she is taller and far more capable when Artemis returns.
 - Tanzu: narration is gender neutral; Rhea, not Ria; the tjarka is unnamed until Artemis names her Sheila in Suran ("Dreg" is an insult); she and Artemis work through the cargo choice around Sulala.
+- Azlan's word is courage. His death: Augmen stops the war cold; Azlan's monologue (someone always does what they want to whomever they want; all it takes is someone standing up), his lone charge, the punch and tackle, and his death under Augmen's kinmatter, still holding on, while the army watches.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
