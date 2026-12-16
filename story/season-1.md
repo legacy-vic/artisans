@@ -531,7 +531,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Why:** the Shroud survives as a remnant that wants Suran back, and an uncrowned king the Keirans want dead is the perfect tool. Crown Amersi and the Shroud rules Suran through him, as it always did. Aila lost her standing by surviving Suran when her mother didn't: to the remnant she's the heir who ran, sent to collect petty debts like Amesh's (her maroon hair, not yet fully red, says she hasn't been dunked in a long time). Bringing them Amersi is the feat that buys her place back.
   - **The remnant is in Phylomina** (author), around the **fighting pits**. That district has its own laws, and scoundrels worm around it easily. Vaenera isn't Matause, and many of her people see her as a foreign child who doesn't know what's good for them; her courtiers steer her away from anything that might tip her off to how the Shroud works. So the Shroud hides in the one city the gang thinks is safe, under a queen who can't see it.
   - **Aila and Amersi** (author): her hold over him causes friction, but before the betrayal they find common ground in shared trauma (Suran took his father and her mother, in the same battle, from opposite sides) and talk it out.
-  - **The twist** (author): **Amersi goes with her willingly**, once she tells him what he'll get: Suran, a crown, and the Keirans out. It's still a betrayal of the gang: the two of them leave without a word, and to everyone else it looks exactly like what Amersi once warned them she'd do, sell him out.
+  - **The twist** (author): **Amersi goes with her willingly**, once she tells him what he'll get: Suran, a crown, and the Keirans out. *(Revised 16 Dec: what wins him is retribution, not the crown. See* Prince Amersi*.)* It's still a betrayal of the gang: the two of them leave without a word, and to everyone else it looks exactly like what Amersi once warned them she'd do, sell him out.
   - **What she tells herself** *(proposed)*: it gives Amersi what he wants. He gets the crown; the Shroud gets the strings. Half true, and both of them may know which half is the lie.
   - **How** *(proposed)*: with the very traits the gang came to rely on. Phylomina is chaos: the Artemis–Azlan rift, Tibs turning up, Azra and Vaenera, the search for Midori, preparations to sail on Vaenera's ship. The remnant has a ship waiting, and Aila leaves by the exit she'd already picked out. The habit that saved them so often is the one that empties the room.
   - **A token for Artemis** *(proposed)*: she leaves him one small sign that their quiet understanding was real, so he alone doesn't take her for a cutthroat, and her return has weight.
@@ -543,8 +543,27 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **How she knows:** the Hand buys Dismas's quiet passage to Trion through the Shroud, and Aila, newly seated, finds it in the ledgers. Suran and Trion are both on Athura, so she can get there in time.
   - **Amersi is her backup** (author). He already hates Alfor: he knows the High King kept Suran weak when his mother sent word to the western courts. He may also suspect Alfor is why Onfroi's sons keep dropping. Trion is his chance to strike at the Hand.
   - **Why Koto:** the gang believed Aila took Amersi from them, and Koto felt it most, given the pull between them; saving her pays one debt; it doesn't clear the ledger. They once argued over whether Koto had ever earned anything, and by Trion she has (the Crannochs). Aila is the last of a fallen house too, and knows what Koto is about to become.
-  - **The cost:** breaking a Shroud contract forfeits the seat she betrayed everyone for. She loses it and her life in the same act. *(Open: what it costs Amersi, whose crown depends on the Shroud she just crossed, and whose mother the Shroud still holds.)*
+  - **The cost:** breaking a Shroud contract forfeits the seat she betrayed everyone for. She loses it and her life in the same act. *(Open: what it costs Amersi, whose crown depends on the Shroud she just crossed, and whose mother the Shroud still holds. Proposed 16 Dec: the Shroud answers through Ai, and that turns his retribution on the Duevals. See* Prince Amersi*.)*
   - Two scenes carry the arc through Icos, where she has no screen time: the betrayal as her exit, and Trion as her return. Koto and Amersi meeting again at Trion also pays off the pull between them.
+
+**Prince Amersi**
+- **His word is *retribution*** (author, 15 Dec). Not *inheritance*: "Suran has fallen, it has no use for me" (Ep 10) shows he cares little for the crown itself. He's proud, and what he wants is for the people who wronged Suran and his father to pay.
+- **On the page so far** (old Eps 10 and 14): his father's son, who speaks Arvaan's opinions as his own; a temper that apologizes only to family; sharp in a crisis and hopeless at court, where Koto has to rein him in; a skeptic with a soft spot for Tanzu.
+  - Every proper channel fails him. Suran's people watch his mother bleed, Araeus mocks Arvaan, and the High Conclave ignored Suran's pleas. *(Proposed: play these as the list of who owes him.)*
+- **Who owes him, in order** (author, 16 Dec):
+  1. **The Keirans first.** They killed Arvaan and took Suran. He gets this payback through the Shroud deal.
+  2. **The Duevals later.** The Shroud used him and holds his mother. By the time he gets his payback on them, **the victory feels hollow, because he grew fond of Aila.**
+  3. **Alfor, indirectly.**
+- **Alfor and the clans** (author, 16 Dec). The Zuul dynasty indirectly let Athura's criminal clans prosper; by what means is still open. **Alfor isn't in league with them**, but he knew they surrounded Suran well before the war, and afterward he **deliberately dragged out deliberation to postpone any aid**. So Amersi can take his vengeance on Alfor indirectly.
+  - *(Proposed: what Alfor knew, and when, is one of the revelations that gets him deposed in 30A, and Amersi is the one who brings it. Suran's letters to the western courts, which Ai sent and Alfor sat on, are his proof. A king Alfor left to fall helps unseat him: retribution without a blade.)*
+  - *(Proposed, for the open "by what means": the Union forbids seizing weakened territory (Tarris Kalmere's founding rule), so neighbors who might have cleared out the clans were barred from stepping in. And the Zuul's Hand hunts kinmatter and the jotuun, not criminals, so the clans grew in the space the Union never policed.)*
+- **The arc** *(proposed, 15–16 Dec; order and targets from the author)*:
+  1. **Eps 10–14: pride and grief.** Every channel fails him, and each failure adds a name.
+  2. **Phylomina: Aila offers retribution, not a crown.** The Keirans who killed his father. He goes willingly, and the crown is the price he's willing to wear. Choosing payback over the gang and Koto is what makes this a betrayal on his side too.
+  3. **Icos, off screen: payback on the Keirans.** The Shroud retakes Suran and he gets what he wanted. It doesn't fill the hole, and at Trion Koto sees what it made of him.
+  4. **Trion: the debt he can't collect.** As Aila's backup he finally strikes at Alfor's Hand. Then Aila dies saving Koto, and he learns the Shroud has held his mother all along. His target turns to the Duevals.
+  5. **Later: payback on the Duevals**, hollow because of Aila. *(Open: late S1 or the future story.)*
+- **Explained, not excused** *(proposed)*: he leaves the gang and Koto for payback, and what comes back to him is his mother as a hostage and a crown on Shroud strings.
 
 ---
 
@@ -599,6 +618,9 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 ### Resolved (12 Dec 2026)
 - The Blood Empress and the Gurtai's war on Stade move to the future story, after Vaenera ascends as High Sovereign; she and Koto work on it together while their own conflict brews underneath.
+
+### Resolved (16 Dec 2026)
+- Amersi's word is retribution. He gets payback on the Keirans first and on the Duevals later, hollow because he grew fond of Aila. Alfor knew the clans surrounded Suran before the war and deliberately postponed aid; Amersi's vengeance on him is indirect.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
