@@ -247,7 +247,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - *(Proposed: the voyage to Icos is Vaenera's, sailing for King Lanis's funeral, which gives her ship, the gang and Tibs in the brig a reason to dock at Karlaine.)*
   - *(Proposed: Tibs' reveal to Azlan, and Amari's and Tibs' deaths, play out inside the crisis, in or near Karlaine.)*
   - *(Proposed: Azlan's knighthood comes out of it. Thea is gathering swords, and Ep 2's "a knight or a chef" comes true in a war he didn't choose. Azlan sworn to Thea, the side Artemis doesn't take, would make the estrangement physical.)*
-- **Karlaine falls** (author: after the crisis arc). Augmen levels it. *(Proposed: this is Phase III, "the moment negotiations bear fruit": the sisters, or Alfor's Royal Conclave, come close to settling the succession, and Augmen burns the settlement with the city.)*
+- **Karlaine falls** (author: after the crisis arc). Augmen levels it. *(Proposed: this is Phase III, "the moment negotiations bear fruit": the sisters, or Alfor's Royal Conclave, come close to settling the succession, and Augmen burns the settlement with the city.)* **Azlan dies here** (author, 16 Dec), with Koto and Thea watching.
 
 ### Act IV: The war in Icos (22, 24, 26) *(proposed)*
 - ~~The Blood Empress strikes, with Khusan's Gurtai and Scylla.~~ **Moved to the future story** (author, 12 Dec). *(Proposed: the war in Icos is now the Stadian Succession war, with Augmen breaking every attempt at peace. Azlan's knighthood and death sit inside it.)*
@@ -320,7 +320,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - *(Proposed)* It isn't only irony: Mirak believes the jotuun fell the moment they meddled in the politics of man, and killing the High King is the deepest meddling there is. At the last moment he lives by his own creed.
   - *(Proposed)* If Mirak's attempt wounds Alfor before he turns to defend him, that's why Alfor is "nearing his final moments" in Ep 28.
 - **Azlan's death, before or after High Sonham** (author: unsure). Once Azlan is dead, Artemis stops wasting time on words; his motive is to kill Augmen.
-  - *(Proposed: after.)* Order: Augmen's offer (Artemis listens) → Artemis asks Mirak → Zorina arrives → High Sonham, Mirak dies → Augmen cuts through the war on his way back to Athura, and Azlan, a knight, dies trying to stop him → Artemis hunts him in silence. Each loss is heavier than the last, and Azlan is the one that ends the talking.
+  - **Settled (author, 16 Dec): before.** Azlan dies when Augmen levels Karlaine, while Artemis is away with Mirak; Artemis returns to a lit pyre at Stade. *(Proposed order now: Augmen's offer (Artemis listens) → Artemis goes to Mirak → Karlaine is leveled and Azlan dies → Artemis misses the pyre → Zorina arrives → High Sonham, Mirak dies → the final battle. Artemis's talking ends at Karlaine, so whatever he says to Augmen at High Sonham is no longer a negotiation.)*
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
 - **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
 
@@ -376,7 +376,16 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **The army watched the whole thing and didn't intervene.**
   - *(Proposed echoes: the 1A cry is answered by a shout that rallies; "done standing by" answers the Sulala crowd that wouldn't move for "Stop that wagon!" and the Suran civilians who wouldn't help the queen. His sword finally swings, the opposite of Sulala.)*
   - *(Flag: the proposed "bound" Tibs death, a chain around Amari's throat held while he's stabbed, now mirrors this. Either make it a deliberate echo, two men dying holding on for Artemis, or change Tibs' death so Azlan's stands alone.)*
-- **Still open:** whether Azlan knows his cry made his father turn; whether the revision keeps him calling the guards in Ep 8; his age vs old Ep 8's "over half our lives"; any romantic thread; who of the gang (Tanzu?) sees his death.
+- **Settled** (author, 16 Dec):
+  - **He knows his cry made his father turn, and hates himself for it.** His father always told him to be strong whenever he cried, and Azlan reads that moment as his own failure.
+  - **The guards (Ep 8 revision):** a similar moment may stay, but changed. Azlan tries to intervene and tells them to stop; they turn and ask if he wants it too, and **he goes quiet and lets it continue**. Afterward he tries to apologize and gets no response. **That moment lives in his head for the rest of his story** (and "done standing by" answers it).
+  - Old Ep 8's "over half our lives" will be reworked to fit the revised timeline.
+  - **Koto.** He's romantically interested in her but doesn't pursue it the way Artemis does: subtle, humble, chivalrous. **Koto never realizes he's flirting**; it's played for comedy. It bites after his death: on his body she finds **a letter he never gave her**, crumpled once he'd finished writing it and tucked beneath his chestplate because he was too embarrassed to admit his feelings. She reads it, his blood staining parts of it, and breaks down.
+- **Who sees it, and after** (author, 16 Dec):
+  - **Koto is on the battlefield beside Thea.** Both watch in horror as **Karlaine is leveled and Azlan is slain**. Koto tries to run to him; Thea holds her back, knowing she'd die too.
+  - The rest learn of his death after the fact. **His funeral pyre is held at Stade** (the castle), with Tanzu and Koto present.
+  - **Artemis is told while he's away with Mirak**, and gets back only after the pyre is lit. He never gets to see Azlan one last time.
+  - *(Follows from this: Azlan dies when Augmen levels Karlaine, and Mirak is still alive, so his death comes **before High Sonham**. See the order under* The jotuun question*.)*
 - **His father's death** (author): Artemis knows that Tibs' gang burned the homestead, and Azlan finds out. "When is the real question."
   - **What the reveal is** (author, 2 Dec): *how* Artemis knew of the raid. For a while Artemis tells Azlan he simply saw the raiders, which is how he knew to warn him in Ep 1A. The truth is that **Artemis ran with them**.
   - **The revelation** (author): when Azlan inevitably finds out Artemis knew, he reveals that he returned there sometime in the years that followed and **found their remains** (his mother and the baby didn't survive: the bandits killed her after looting what they could; the remains aren't charred). He finally let them go after that.
@@ -680,6 +689,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Tanzu's word is worth, built on identity: the kid who boasts she's Tanzu the Great becomes it. She gets more scenes (Azlan too) and an arc toward being her own person; alone after S1, she is taller and far more capable when Artemis returns.
 - Tanzu: narration is gender neutral; Rhea, not Ria; the tjarka is unnamed until Artemis names her Sheila in Suran ("Dreg" is an insult); she and Artemis work through the cargo choice around Sulala.
 - Azlan's word is courage. His death: Augmen stops the war cold; Azlan's monologue (someone always does what they want to whomever they want; all it takes is someone standing up), his lone charge, the punch and tackle, and his death under Augmen's kinmatter, still holding on, while the army watches.
+- Azlan knows his cry killed his father and hates himself for it. The revised Ep 8 has him tell the guards to stop, then go quiet when asked if he wants it too; he never stops thinking about it. He loves Koto quietly and she never notices; she finds his unsent letter on his body. He dies at Karlaine with Koto and Thea watching; the pyre is at Stade, and Artemis, away with Mirak, arrives after it's lit. So Azlan dies before High Sonham.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
