@@ -76,7 +76,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Written:**
   - Pa'iq, where Tanzu and Akir are introduced.
   - Mirak and the hidrokin scrolls in Mandor Canyon.
-  - Grolls massacre Pa'iq, and Artemis chooses the cargo over the kid. Jiro dies.
+  - Grolls massacre Pa'iq, and Artemis chooses the cargo over the kid. Jiro dies. (Author, 16 Dec: they work through it in several moments in and around Sulala; by his arrest she thinks highly of him.)
   - The knight is revealed as Koto. The cargo turns out to be sand.
   - In Sulala's alleys, **Amari, "the Tirvaan,"** the headhunter Tibs hired, scares off the slavers and stares at Artemis.
 - **Still to write** (beats planned 6 Dec 2026 with the author; full beats on the Notion page). **Ep 4 ends with the arrest in Trion** (author, 6 Dec: the old ending, kept as the better cliffhanger).
@@ -543,7 +543,11 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Act IV: the war.** In the Artemis–Azlan split she makes her own call instead of following Artemis by default. Azlan's death costs her the one who treated her as an equal. She does something truly great with no one watching and never tells anyone: the inverse of the boast.
   - **After S1.** Koto goes to court and Artemis leaves, so she is alone. When Artemis returns (around the Koto–Vaenera conflict) she is taller and far more capable than anyone expected. A stranger mentions "Tanzu the Great" and means it: the name has a reputation of its own, apart from T'Anzu. Maybe some kid now borrows her name.
 - *(Proposed: Tanzu and Azlan as a recurring pairing.)* He is undervalued too (Arvaan's son, "a knight or a chef", in Artemis's shadow), and he got her off the post in Ep 4. Their B-plots start in the Ep 6/8 split, when Koto, Azlan and Tanzu go ahead with the wagon.
-- **Gaps:** the narration in the revised Ep 4 slips to "he" ("as he springs into motion"). Old Ep 8 spells her "Tanzu Ria" (vault: Rhea). Old Ep 14's "...Dreg?" may be the tjarka's name (not in the vault). Artemis choosing the cargo over her is never settled between them.
+- **Settled** (author, 16 Dec):
+  - **Narration is gender neutral for Tanzu**: it never says "he" or "she" about her (Ep 4's "as he springs into motion" is a mistake). Characters who don't know yet say "he".
+  - **Rhea** is the modern spelling; "Ria" in old Ep 8 is the earlier one.
+  - **The tjarka has no name yet.** Artemis collects it when they pass through Pa'iq again and names her **Sheila** when he splits from everyone in Suran. "Dreg" in old Ep 14 is just an insult.
+  - **The cargo choice gets worked through**: Artemis and Tanzu have several moments in and around Sulala, and by his arrest she thinks highly of him, which is why she's so eager to see him free in Ep 8.
 
 **Aila Dueval**
 - She is introduced in the revised Ep 4: back in Pa'iq to collect what's owed to her (author: **Amesh's debt to the Crimson Shroud**; Amesh died in the groll attack), she captures the "white haired man" rumored to be why Pa'iq fell, and Tanzu with him.
@@ -656,6 +660,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Amersi's word is retribution. He gets payback on the Keirans first and on the Duevals later, hollow because he grew fond of Aila. Alfor knew the clans surrounded Suran before the war and deliberately postponed aid; Amersi's vengeance on him is indirect.
 - Koto's freedom: in trying to break her chains she finds they may not have been chains; she becomes the Talvo she was meant to be by accident. She learns Tanzu is a girl only at the period scene, then overcompensates. She first meets Artemis in Novon (he only saw her in Kama). She takes charge in Orsena's court. Cedric and most Talvos stay subtextual.
 - Tanzu's word is worth, built on identity: the kid who boasts she's Tanzu the Great becomes it. She gets more scenes (Azlan too) and an arc toward being her own person; alone after S1, she is taller and far more capable when Artemis returns.
+- Tanzu: narration is gender neutral; Rhea, not Ria; the tjarka is unnamed until Artemis names her Sheila in Suran ("Dreg" is an insult); she and Artemis work through the cargo choice around Sulala.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
@@ -667,6 +672,6 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 | Keiran Clan | "Kieran" (old Ep 10) | Keiran Clan | A spelling slip. |
 | Koto's mother | "Queen Avia" (old Ep 14) | Queen Kota Talvo | The old draft uses an outdated name. |
 | Koto's title | "Princess Koto of Trion" (old Ep 14) | Princess of Talvar | Use Talvar. |
-| Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Fix stray "he" in narration; characters who don't know yet (Koto before the period scene) say "he" on purpose. |
+| Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Narration stays gender neutral for Tanzu (fix Ep 4's "he"); characters who don't know yet (Koto before the period scene) say "he" on purpose. Old Ep 8's "Ria" becomes Rhea. |
 | Midori's fate | "arrested" (Tibs, before Ep 8) | — | **Resolved (4 Dec):** a half truth. Tibs framed her; she is alive in Phylomina. |
 | Aila's introduction | old Ep 6 | — | **Resolved:** moved to the revised Ep 4, at Pa'iq. |
