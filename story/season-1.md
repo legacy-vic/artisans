@@ -480,6 +480,26 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Beyond S1** (author): after Vaenera is crowned, the order among the realms begins collapsing, and Koto does all she can to help maintain things. Those she actively assists turn to her before they turn to Vaenera, posing a threat to Vaenera's authority. Not immediately, but it eventually boils over into **Vaenera and Koto warring against one another, despite wanting the same thing**. This is the culmination of the **Zuul:Talvo feud**.
   - *(Proposed: S1 should plant it. Koto earns loyalty by helping people directly (Novon in Ep 2, Suran's royals in Ep 10), while Vaenera is chosen from above. Their first meeting in Act IV or V could show both wanting the same thing in different ways.)*
 - **After Suran** (author): Koto and Amersi stay with everyone else. The gang splits up in Suran and regroups in Suran days later.
+- **Her word: freedom** (author, 14 Dec; refined 16 Dec). In trying to break her chains, she realizes they might not have been chains after all. She slips into the role of the Talvo she was meant to be **entirely by accident**: freedom isn't escaping the crown, it's choosing it.
+  - *(Proposed: the end needs her to say it aloud. In old Ep 14 she says she has "no choice but to serve"; by the end she could walk away to the countryside, and chooses to rule. The Trion massacre forces the crown on her, so the choice has to be shown, not assumed.)*
+- **On the page so far** (Ep 1, revised Eps 2 and 4, old Eps 8, 10 and 14):
+  - **Ep 1, Kama (unnamed).** First a small girl in a carriage, silent while a man reads a rehearsed speech; about three years later she speaks to the crowd herself. Artemis stares; Azra rolls her eyes. **They never meet in Kama** (author): he saw her years before; they first meet formally in Novon, Ep 2, and she never knows.
+  - **Ep 2.** Defers to Jiro until someone is about to be hurt ("Lay down your arms!"); she defends others before herself. Confident and talkative in the realm, small at her father's table ("Right, my mistake"). Wants freedom on the veranda, then calls it "childish fantasies."
+  - **Ep 4.** Already run away. Lies her way through Sulala's gate in her father's name ("I am its writ"). Hurt by "Did you know?", then insists the sand be delivered anyway. Timid again before Ahaad.
+  - **Old Ep 8.** Her first free act gets Artemis and Azlan jailed, so she overcorrects into obedience ("we cannot break laws"). Tanzu is her conscience.
+  - **Old Ep 10.** Leads the rescue of Ai and Amersi and steadies him when the civilians won't help.
+  - **Old Ep 14.** "It's been almost liberating." "Stop calling me 'princess'." Her dream is the countryside and three children. Skilled at court: reins in Amersi, makes Niles apologize, handles Araeus.
+- **Patterns to use:**
+  - **She borrows her father's authority by lying about it** (Ep 4's writ, Ep 14's "veiled guards"). At the Respite it turns around: she wins the Crannochs by naming his flaws, not hiding behind his name. Ep 4 seeds it when she stops Azlan's apology for Jiro, expecting an excuse.
+  - **Her freedom costs other people first** (the arrest), which is why she retreats into obedience before she grows past it.
+  - **Neither she nor Artemis takes the other's hand** (Ep 2's spar), matching his quirk of offering a hand but never taking one.
+- **Tanzu** (author, 16 Dec). Koto doesn't learn Tanzu is a girl until **the period scene**; until then she says "he" (Ep 4's "he" is correct). From then on she **overcompensates**, dressing her up and trying to make her feel better, never realizing Tanzu never wanted to be treated any differently. The irony: she puts Tanzu in the dress and shoes and shows her off, the way Koto herself was paraded.
+- **Orsena's court** (author, 16 Dec). The old Ep 14 beats may move around, but Koto still **takes charge in Orsena's court**.
+- **The Talvos are felt, not stated** (author, 16 Dec). Cedric's role is quiet and subtextual: his past actions are felt but never explained, and the same goes for most of the Talvos. Ep 2's line that nothing reached Cedric "save for me" stays unexplained on purpose.
+- **Still to place:**
+  - The arranged engagement with Amersi (old Ep 14): another cage she didn't choose, ended painfully by his betrayal.
+  - A Koto–Vaenera beat in S1 to seed the S2 war; she has no scenes yet with Vaenera, Azra or Mirak.
+  - Azlan: warm and courteous with her but almost no conflict yet.
 
 **The case of Rost Talvo** (author, 4 Dec)
 - **What the author has fixed:**
@@ -621,6 +641,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 ### Resolved (16 Dec 2026)
 - Amersi's word is retribution. He gets payback on the Keirans first and on the Duevals later, hollow because he grew fond of Aila. Alfor knew the clans surrounded Suran before the war and deliberately postponed aid; Amersi's vengeance on him is indirect.
+- Koto's freedom: in trying to break her chains she finds they may not have been chains; she becomes the Talvo she was meant to be by accident. She learns Tanzu is a girl only at the period scene, then overcompensates. She first meets Artemis in Novon (he only saw her in Kama). She takes charge in Orsena's court. Cedric and most Talvos stay subtextual.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
@@ -631,6 +652,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 | Savvad court | "Yeni" (old Ep 14) | Orsena | **Resolved:** Yeni is now Orsena. |
 | Keiran Clan | "Kieran" (old Ep 10) | Keiran Clan | A spelling slip. |
 | Koto's mother | "Queen Avia" (old Ep 14) | Queen Kota Talvo | The old draft uses an outdated name. |
-| Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Fix the stray "he" in the scripts. |
+| Koto's title | "Princess Koto of Trion" (old Ep 14) | Princess of Talvar | Use Talvar. |
+| Tanzu | "she" (Notion) | Alora "Tanzu" Rhea, 12 | Consistent. Fix stray "he" in narration; characters who don't know yet (Koto before the period scene) say "he" on purpose. |
 | Midori's fate | "arrested" (Tibs, before Ep 8) | — | **Resolved (4 Dec):** a half truth. Tibs framed her; she is alive in Phylomina. |
 | Aila's introduction | old Ep 6 | — | **Resolved:** moved to the revised Ep 4, at Pa'iq. |
