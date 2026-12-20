@@ -434,6 +434,23 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Tibs**
 - A father figure whose love comes with strings.
+- **His word: possession** (author, 20 Dec), with **control** working underneath it; the story shows the possession. He loves people as things he owns: "your tools" (to Midori), "my boy," "my two favorite prodigies," "my people," "family business."
+- **The raid on Azlan's homestead** (author, 20 Dec): Azra told the gang about it, but **every score they run is Tibs' call**, so he and Azra are both to blame. **Artemis still blames himself** for having trusted Azra with it.
+- **On the page so far** (Ep 1A, Ep 2, old Ep 8; Ep 6 and revised Ep 8 from the plan):
+  - **Ep 1A.** Touches Artemis's hair "as if he's trying to see if it's real"; "Call me Uncle Tibs." Brings a roast too fine for Kama; Artemis is the only child who won't take a plate. Snatches Midori's letter to the king and recruits Artemis: "don't tell her… do you trust me?" Midori: "It's always 'should have' with you." At the anointing, lies that Midori left the kids in his care ("we're all family"). Dismisses Azra to her face to give Artemis the Suran caravan job.
+  - **Ep 2.** Azra: "I have Tibs to thank for my life." Artemis: "Tibs saved you because he knew he could use you."
+  - **Old Ep 8.** "When have I not kept my word with you? …Before the last time." Apologizes, asks for protection, then **points the inmates at Azlan over the tart he hid**. To Azlan: "I see him as a son." Azlan: "What a delicate way of describing grooming."
+- **Patterns to use:**
+  - **He puts his blame on someone smaller:** the tart on Azlan, the arrest on Midori, the failed heist on Azra, Midori's absence covered with a lie. Dying for Artemis is the first time he takes the blow himself.
+  - **He taught Artemis to keep secrets.** "Don't tell her. Do you trust me?" Years later Artemis tells Azra, "Don't tell anyone about the homestead."
+  - **Food is how he buys love** (the roast, the tart). On the brig, Azlan is the only one who brings *him* food, and Tibs uses it against him.
+  - **His promises cost nothing:** "should have," "I'm sorry," "you have my word," "this time I'm serious."
+- **Still open:**
+  - When Tibs tells Azlan that Artemis ran with the raiders, he's confessing his own gang's crime too, and the call was his. He'd need to spin it ("your friend chose that house"), or not care, because by then cutting Artemis off matters more to him.
+  - "Before the last time": the earlier broken promise to Artemis is never named.
+  - The vault's "mentally stable" vs the Ep 6 paranoia.
+  - Who "Your kid should've been here" (1A) means: Artemis or Azra.
+  - *(Proposed, his death: letting go rather than holding on, so Azlan's dying grip stays his alone. The freed version: Azlan unlocks the brig; Tibs kills Amari with a crossbow, as at Morowai; his last line releases Artemis instead of calling him back.)*
 - **Artemis and Azra are both his favourites** (author, 2 Dec). Artemis left Tibs and the gang early on; Azra stuck with him and won his adoration for it.
   - Over time Tibs grew more and more obsessed with getting Artemis back, feeling the gang had more success with Artemis around. He's holding on to an **idealized version of Artemis**, which makes Artemis seem his favourite over anyone, even Azra, who has been loyal since the beginning.
   - Not until Azra leaves does he even remotely try to appeal to her, when he arrives in Phylomina.
@@ -690,6 +707,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Tanzu: narration is gender neutral; Rhea, not Ria; the tjarka is unnamed until Artemis names her Sheila in Suran ("Dreg" is an insult); she and Artemis work through the cargo choice around Sulala.
 - Azlan's word is courage. His death: Augmen stops the war cold; Azlan's monologue (someone always does what they want to whomever they want; all it takes is someone standing up), his lone charge, the punch and tackle, and his death under Augmen's kinmatter, still holding on, while the army watches.
 - Azlan knows his cry killed his father and hates himself for it. The revised Ep 8 has him tell the guards to stop, then go quiet when asked if he wants it too; he never stops thinking about it. He loves Koto quietly and she never notices; she finds his unsent letter on his body. He dies at Karlaine with Koto and Thea watching; the pyre is at Stade, and Artemis, away with Mirak, arrives after it's lit. So Azlan dies before High Sonham.
+- Tibs' word is possession, with control underneath; show the possession. Every score is Tibs' call, so he and Azra share the blame for the homestead; Artemis still blames himself for trusting Azra with it.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
