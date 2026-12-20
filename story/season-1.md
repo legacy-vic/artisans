@@ -253,13 +253,15 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - ~~The Blood Empress strikes, with Khusan's Gurtai and Scylla.~~ **Moved to the future story** (author, 12 Dec). *(Proposed: the war in Icos is now the Stadian Succession war, with Augmen breaking every attempt at peace. Azlan's knighthood and death sit inside it.)*
 - **Azra and Vaenera**, her half-sister, after their meeting in Phylomina; Luscena joins the fight.
 - The gang allies with Alfor. *(Revised 9 Dec: Kiro, their attacker in Ep 12, is no longer at Alfor's side; abandoned by Alfor and Augmen, he's on his own. See* Kiro *under Character arcs.)*
+- **Zorina turns against Alfor** (author, 4 Dec; moved from Act V to Act IV, before High Sonham, author, 20 Dec). Alfor consistently threatens the safety of a family she doesn't personally know, but her family nonetheless (her kin in Morgar, the grandniece she watches over from afar). She travels to **Mirak and Artemis**, gives them the whereabouts of **High Sonham**, and aims Mirak toward killing Alfor. Augmen's goal is also to erase Alfor and every other Zuul from a seat of power.
+  - **Mirak refuses on the spot** (author, 20 Dec). Zorina believes he and Artemis might go along with it; Mirak shuts it down. **The proposal lingers in Artemis's mind.**
+  - **Artemis goes to High Sonham for Augmen, not Alfor** (author, 20 Dec). After Karlaine his one purpose is killing Augmen, so the season's climax keeps a single target. The Alfor idea (for example, that Ayala was killed on Alfor's orders) carries into Act V or Season 2, where Alfor is deposed anyway.
+  - This plays the card she kept when she let Mirak live at Medjet (wiki: Zorina).
+  - **Zorina's betrayal is how Augmen finds High Sonham** (author, 20 Dec), though she never tells him anything. She gives the location only to Mirak and Artemis; Augmen is tracking Artemis, and Artemis leads him there. See *The road to High Sonham* under Augmen's campaign.
 - **Artemis stops Augmen** (about Ep 26). Payoffs for "the god beyond the cracked wall" (Augmen, author) and for Azlan's "sacrifices": **Azlan, now a knight in the war in Icos, is killed by Augmen** (author), before Artemis stops him.
 
 ### Act V: A new era (28, 30A) *(proposed)*
 - **Ep 28:** the revelations. Kiro turns against Alfor, though **not strictly because of Theara's execution** (author, 4 Dec); Alfor has already left him for dead (author, 9 Dec), and he ends S1 a rogue. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. He tells her in a desperate attempt to seat her on the High Throne and secure his succession, believing it must pass to someone of Zuul blood, as his grandfather Anteo wished (author, 2 Dec). All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
-- **Zorina turns against Alfor** late in the season (author, 4 Dec). Alfor consistently threatens the safety of a family she doesn't personally know, but her family nonetheless (her kin in Morgar, the grandniece she watches over from afar). She travels to **Mirak and Artemis**, gives them the whereabouts of **High Sonham**, and aims Mirak toward killing Alfor. Whether he actually does is unknown (author). Augmen's goal is also to erase Alfor and every other Zuul from a seat of power.
-  - This plays the card she kept when she let Mirak live at Medjet (wiki: Zorina).
-  - *(Proposed: Zorina's betrayal is how Augmen finds High Sonham. He has been sparing Artemis and keeping track of him, so when Mirak and Artemis go, he follows. Her card plays twice: once for her, once for him.)*
 - **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
@@ -314,11 +316,30 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - "The union must go." See *The jotuun question* below for how Augmen, Mirak and Artemis each see it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
   - Azra being at Alfor's side places her with Vaenera in Act IV, apart from Artemis, which fits their rift.
 - **The meeting is at High Sonham** (author), so this is where Augmen's search for it pays off.
-- **Mirak dies at High Sonham, defending Alfor** (author, 4 Dec, "possibly"). Zorina aimed him at killing Alfor, yet when Augmen comes for the High King, Mirak protects him: exactly what the jotuun would have done.
+- **Mirak dies at High Sonham, defending Alfor** (author, 4 Dec, "possibly"). He refused Zorina's aim (author, 20 Dec), yet when Augmen comes for the High King, Mirak protects him: exactly what the jotuun would have done.
+  - **Why he's there** (author, 20 Dec): he follows Artemis to High Sonham to stop him. Artemis has gone to kill Augmen, and Mirak goes to keep him from throwing his life away. When Augmen comes for the High King, Mirak defends Alfor and dies.
   - Augmen is distracted with Mirak long enough for **Alfor to escape with Azra and Vaenera**.
   - **Artemis possibly fights alongside Mirak, and Augmen spares him** again. Another person close to Artemis dies, and it eats him up inside.
   - *(Proposed)* It isn't only irony: Mirak believes the jotuun fell the moment they meddled in the politics of man, and killing the High King is the deepest meddling there is. At the last moment he lives by his own creed.
-  - *(Proposed)* If Mirak's attempt wounds Alfor before he turns to defend him, that's why Alfor is "nearing his final moments" in Ep 28.
+  - Alfor is "nearing his final moments" in Ep 28 because of Augmen at High Sonham (see Augmen's campaign, Act IV: by the time he's done, Alfor is already weakened). Nobody from the gang makes an attempt on him.
+- **The road to High Sonham** (author, 20 Dec):
+  - **How Augmen tracks Artemis.** He knows a forbidden art from his visits to the jotuun temples that may let him sense nearby jotuun. He's also tan'we, like Artemis, so he's a skilled tracker. He knows where they go until they enter a city, and he doesn't need to follow them inside: it's enough to know they're there and that they don't know he's tracking them.
+  - **Kiro is with him.** Kiro knows restraint, so while they track Artemis through Icos he doesn't just attack. Augmen commends this regularly: praise that was "something my own master refused to do."
+  - **Kiro's slip.** Augmen has never faced the Inquisitors, so he doesn't know he's travelling with one. On the road Kiro says: "This road... He's heading to High Sonham?" Augmen slowly turns his head. *He knew all along, and said nothing?* Augmen has little patience for anyone who toys with him; he learned that lesson with Anteo.
+  - *(Proposed)* Artemis goes to High Sonham because Augmen told him at the offer what he wants: Alfor, and every Zuul in power, gone. Artemis can't find Augmen, so he goes where Augmen is bound to come, and where Azra and Vaenera are. In guarding that door, he's the one who leads the monster to it: the homestead again, with Artemis this time as the one who gives the location away.
+- **The showdown** (author, 20 Dec) is chaos:
+  - Artemis has only just stayed ahead of Augmen and Kiro.
+  - Augmen tries to kill Alfor after Alfor refuses to heed him (after the face-to-face above).
+  - Mirak dies defending Alfor.
+  - **Kiro's inner conflict shows:** he stops Augmen landing the killing blow on Alfor, which turns Augmen's full wrath on him: "You dare!?"
+  - **Vaenera and Azra lead Alfor away.**
+  - **Open (author):** Artemis wouldn't simply walk away from High Sonham while Augmen is still breathing.
+  - *(Proposed answer: he doesn't walk away from Augmen; Augmen walks away from him, and Artemis stays with Mirak.)*
+    - Mirak's stand costs Augmen: he wounds him badly enough that, with Alfor gone, Augmen withdraws instead of giving chase. That's why he goes back to Athura to raise his temple rather than finishing the war in Icos.
+    - Augmen spares Artemis again: he's beaten and pinned when Augmen leaves, and Kiro is left broken.
+    - Artemis could still crawl after him, and chooses not to: Mirak is dying. He missed Azlan's last moments and arrived to a lit pyre; he won't miss Mirak's. For a man who only acts for his own people, staying is the one choice that's fully in character.
+    - Then the hunter becomes the hunted: Augmen tracked Artemis across Icos, and now Artemis, tan'we too, tracks Augmen to Athura for the final battle.
+    - Kiro survives as the one Augmen left for dead. He arrived with Augmen, so the Hand treat him as a traitor even though he just saved the king, and leave him for dead too, all but Akiyana. Both abandonments in one place.
 - **Azlan's death, before or after High Sonham** (author: unsure). Once Azlan is dead, Artemis stops wasting time on words; his motive is to kill Augmen.
   - **Settled (author, 16 Dec): before.** Azlan dies when Augmen levels Karlaine, while Artemis is away with Mirak; Artemis returns to a lit pyre at Stade. *(Proposed order now: Augmen's offer (Artemis listens) → Artemis goes to Mirak → Karlaine is leveled and Azlan dies → Artemis misses the pyre → Zorina arrives → High Sonham, Mirak dies → the final battle. Artemis's talking ends at Karlaine, so whatever he says to Augmen at High Sonham is no longer a negotiation.)*
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
@@ -471,8 +492,21 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - His crew frees him off-screen. He follows Artemis to Phylomina, gets one chance from Azra, rides Vaenera's ship to Icos in the brig *(proposed)*, and tells Azlan that Artemis ran with the raiders. **His return ends him:** he dies killing Amari to save Artemis. Proof, at the end, of how much Artemis, or the Artemis he idealized, meant to him.
 
 **Mirak**
+- **His word: legacy** (author, 20 Dec). He protects the legacy of the jotuun by hoarding as much as he can from nearby temples without being noticed, fully believing he's the last of his kind. Artemis is the heir he never expected, and Artemis ends the season unable to choose what to do with what he was given.
 - Artemis's teacher in kinmatter (the Suran storyline): "The true purpose of a jotuun is to protect the balance of all matter that makes life possible."
-- Wants the jotuun back, sees the Union as the obstacle, and believes the jotuun fell when they took an interest in the politics of man. **He possibly dies at High Sonham, defending Alfor from Augmen** (author, 4 Dec), though Zorina had aimed him at killing Alfor.
+- Wants the jotuun back, sees the Union as the obstacle, and believes the jotuun fell when they took an interest in the politics of man. **He possibly dies at High Sonham, defending Alfor from Augmen** (author, 4 Dec). Zorina aimed him at killing Alfor, and he refused on the spot.
+- **Ayala** (author): Artemis reminds him of Ayala the moment they meet, but he reveals nothing about her until later. (Teases only; see the parentage rule above.)
+- **How he teaches** (author): he sees another jotuun in Artemis, rough around the edges, and **never condemns his tenacity** the way Ad Regalis condemned Augmen's. A little edge is necessary in a world so harsh. His tutelage is aimed mainly at the *way* Artemis thinks: before anyone can channel kinmatter, the mind has to be reforged, or there's no aptitude at all.
+- **Augmen starts as a tale** (author). Mirak tells it to Artemis as a cautionary tale, because he sees a lot of Augmen's traits in him and is trying to wean them out. Artemis doesn't change overnight.
+  - *(Proposed)* So when Augmen walks out of the tale and into the world, Artemis already knows the story, and Mirak learns he wasn't the last jotuun after all. The legacy he hoarded alone has two heirs fighting over it, and one of them is the cautionary tale.
+- **His family are all dead** (author).
+- *On the page so far:* warm and wry ("Welcome in!"), a killer under the shopkeeper (he put down the dra'iq Mephisto fifty-seven years ago "to make room"), and a teacher of few words ("Breathe." "I said *ease*." "You try until trying isn't necessary").
+- **Patterns** *(proposed)*:
+  - **Hope beats caution.** Sworn to secrecy, he asks a thief about the jotuun, shows him kinmatter out of pique (revised Ep 4), and speaks for Amabi (old Ep 14). He wants an heir more than he wants to stay hidden.
+  - **He gives without a price.** Aila: "What do I owe you?" Mirak: "Nothing." The one man her ledger can't account for. Tibs fed Artemis with strings; Mirak gives with none.
+  - **Artemis's second father figure, and Tibs' opposite.** Tibs taught him to keep secrets for the gang; Mirak hands him the most dangerous secret there is, to keep for the world.
+  - **He survived because others stayed.** He left the Temple of Khada to find his family, and the temple fell while he was gone; Ayala died protecting him at Medjet. At High Sonham he's the one who stays.
+- **Open** *(proposed)*: no scenes yet with Koto, Azra or Vaenera, all of whom are near High Sonham; when he joins the gang's travels in the revision; the weeper definition (see the table under the Suran storyline).
 
 **Augmen**
 - The monster he thinks the world needs. Spares Artemis because he believes he's Ayala's child, offers him a place in a reformed jotuun, and dies when Artemis stops him at his new temple in Athura.
@@ -488,6 +522,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - He meets the gang in Suran (Ep 10) and attacks them in Orsena (Ep 12), returns to Alfor at High Sonham (Ep 14), falls in with Augmen in Act III, and is abandoned by both Augmen and Alfor. **By the end of S1 he is a rogue** (author, 9 Dec).
 - He turns on Alfor in Act V, **not strictly because of Theara's execution** (author, 4 Dec): Theara died before he's introduced, when he was still young and not yet in training as an Inquisitor. *Open:* what does turn him.
 - Proposed: he is the "reflection of yourself" from Abasse's prophecy, an orphan who was molded the way Tibs tried to mold Artemis.
+- **Revised (author, 20 Dec):** after Orsena Kiro returns to Demeia to reclaim his lost honour with Alfor and the Hand, and in hunting Artemis he finds Augmen in the Temple of Yolotl. Augmen takes advantage of his eagerness to prove himself and names him his apprentice, until he no longer sees use in him. Kiro is still with Augmen when they track Artemis to High Sonham; his slip on the road and his saving Alfor there end it (see *The road to High Sonham* and *The showdown*). Where the older notes below put the break at the Temple of Isi, or Kiro alone in Act IV, this overrides them. *(Proposed: at Isi Augmen chooses Artemis, Artemis refuses, so Augmen keeps Kiro; Kiro has watched his teacher prefer his rival and stays anyway.)*
 - **His S1 arc** (author, 9 Dec):
   1. **Away to make up for Orsena.** After failing there, Kiro is out on his own to make up for it.
   2. **He discovers Augmen, a jotuun temple, or both** (which is open), and wants to learn more to become even more powerful, **like Artemis**.
@@ -504,9 +539,9 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - *(Proposed: the two abandonments can be one event. Augmen discards Kiro at the Temple of Isi and leaves him wounded; when the Hand learns he trained with Augmen, Alfor treats him as a traitor and the Inquisitors leave him for dead. Or they're separate: Augmen first, then Alfor when Kiro crawls back. Open.)*
 - **Augmen's apprentice** *(proposed, 4 Dec; built on the author's old idea; the arc above overrides it where they differ)*.
   - **The old idea** (author): Kiro, already away from Alfor, is taken in by Augmen as a sort of apprentice before Augmen ever meets Artemis. They wander from temple to temple collecting knowledge while Augmen trains him, then has him do his dirty work. That puts Kiro on Artemis's radar, and Artemis confronts him at the **Temple of Isi**, where Augmen is present and meets Artemis for the first time. Almost immediately Kiro is worthless to him, and Augmen wants Artemis as his apprentice instead. **Goal** (author): a more intimate rivalry between Kiro and Artemis, with more than one face-off.
-  - **Why Augmen takes him: High Sonham.** Augmen is searching Icos for it and never went there in life; Kiro, Alfor's ward, was raised there. Augmen trains him to turn him, as Anteo once turned Augmen. **Kiro never gives up the location**, which is why he's worthless so quickly: his loyalty won't break, and then Artemis walks in with Ayala's face. Augmen finds High Sonham another way (Zorina, Mirak and Artemis).
+  - ~~**Why Augmen takes him: High Sonham.**~~ *(Superseded 20 Dec: Augmen doesn't know Kiro is an Inquisitor; he takes him for his eagerness. Kept for reference.)* Augmen is searching Icos for it and never went there in life; Kiro, Alfor's ward, was raised there. Augmen trains him to turn him, as Anteo once turned Augmen. **Kiro never gives up the location**, which is why he's worthless so quickly: his loyalty won't break, and then Artemis walks in with Ayala's face. Augmen finds High Sonham another way (Zorina, Mirak and Artemis).
   - **Why he's away from Alfor** (author, 9 Dec): **to make up for Orsena.** Kiro can never fail a task. *(Superseded: Alfor sending him to look into Augmen's return.)* He goes to Augmen, or to a jotuun temple, out of hunger for power like Artemis's, not on orders. *(Proposed: he can still tell himself it serves Alfor, which makes Alfor's abandonment land harder.)*
-  - **What turns him** *(proposed; the author's 9 Dec arc makes the abandonment the break, and this the reason)*: Augmen recognizes elektrokin as jotuun-taught: "Who taught you this? The Zuuls kill jotuun. Your teacher is dead, isn't she? Ask your king how." Kiro doesn't believe it. Late in the season **Zorina**, who led Theara's execution and nearly killed Kiro as a child, turns on Alfor and can confirm it. Augmen plants the doubt; Zorina proves it; it breaks him in Ep 28. He turns not strictly because of Theara's death, but because Alfor lied to him about it his whole life.
+  - **What turns him** *(proposed; flag, 20 Dec: "Ask your king how" assumes Augmen knows Kiro serves Alfor, which he doesn't until the slip, so the line moves to after it or goes; the author's 9 Dec arc makes the abandonment the break, and this the reason)*: Augmen recognizes elektrokin as jotuun-taught: "Who taught you this? The Zuuls kill jotuun. Your teacher is dead, isn't she? Ask your king how." Kiro doesn't believe it. Late in the season **Zorina**, who led Theara's execution and nearly killed Kiro as a child, turns on Alfor and can confirm it. Augmen plants the doubt; Zorina proves it; it breaks him in Ep 28. He turns not strictly because of Theara's death, but because Alfor lied to him about it his whole life.
   - **Five face-offs with Artemis:**
     1. **Suran (Ep 10):** they cross paths without a real fight. The white-haired boy marked by death and the white-eyed boy with the crescent mark notice each other.
     2. **Orsena (Ep 12):** Artemis's new kinmatter (Mirak) against Kiro's crude elektrokin (Theara). Both learned from a jotuun-line teacher; both are orphans shaped by a father figure (Tibs, Alfor). Kiro wins or draws, and still counts it a failure.
@@ -666,7 +701,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 5. **Tibs' intentions in Morowai**, and how they come out.
 6. **Akir:** missing since Pa'iq. Where does he turn up?
 7. **Augmen's temple:** where in Athura he builds it (the site of the final battle; see the options under *Augmen's campaign*).
-8. **Mirak's death:** how and when. The author is undecided (see *The jotuun question*).
+8. **Mirak's death:** still "possibly" at High Sonham, defending Alfor from Augmen (see *The jotuun question*). He refuses Zorina, Artemis goes for Augmen, and Mirak follows to stop him (20 Dec). Open: why Artemis leaves High Sonham with Augmen alive (a proposed answer is under *The showdown*).
 9. **The heist itself.** The arrest is near Trion; where the Bank of Pearls heist happens is still open.
 
 ### Resolved (29 Nov 2026)
@@ -719,6 +754,12 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Azlan knows his cry killed his father and hates himself for it. The revised Ep 8 has him tell the guards to stop, then go quiet when asked if he wants it too; he never stops thinking about it. He loves Koto quietly and she never notices; she finds his unsent letter on his body. He dies at Karlaine with Koto and Thea watching; the pyre is at Stade, and Artemis, away with Mirak, arrives after it's lit. So Azlan dies before High Sonham.
 - Tibs' word is possession, with control underneath; show the possession. Every score is Tibs' call, so he and Azra share the blame for the homestead; Artemis still blames himself for trusting Azra with it.
 - Tibs dies letting go: on a bridge in Karlaine, Azlan pushes Amari off Artemis; Tibs, still chained, misses with a crossbow, then pierces Amari as he leaps down, and Amari falls onto him.
+
+### Resolved (20 Dec 2026)
+- Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
+- Mirak refuses Zorina's aim at Alfor on the spot; the idea lingers in Artemis. Zorina's visit moves to Act IV, before High Sonham. Artemis goes there for Augmen, not Alfor; Mirak follows to stop him and dies defending Alfor. The Alfor idea carries into Act V or Season 2.
+- Zorina's betrayal is how Augmen finds High Sonham: Augmen tracks Artemis (a forbidden art that may sense jotuun, plus tan'we tracking up to the city walls), and Kiro, his apprentice since the Temple of Yolotl, gives away the destination on the road without meaning to. At High Sonham Kiro stops Augmen killing Alfor ("You dare!?"), Mirak dies defending Alfor, and Vaenera and Azra lead Alfor away.
+- Old Ep 12's "200 years ago" came from the old timescale; the new timescale already makes the jotuun ancient history, and the line changes in the revision.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
