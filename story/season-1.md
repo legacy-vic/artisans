@@ -348,13 +348,19 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ## After High Sonham: Alfor and the Hand
 (Author, 20 Dec, unless marked proposed.)
 - **Kiro** is left alone to face the Hand, and he knows he can't. His only option is to **flee and go into hiding**.
-- **Alfor survives** and seeks refuge at a ruler's capital, knowing he's unsafe there too: Karlaine fell to Augmen within a single hour. *(Open: which capital.)*
+- **Alfor survives** and seeks refuge at a ruler's capital, knowing he's unsafe there too: Karlaine fell to Augmen within a single hour.
+  - **The capital is Phylomina** (author, 20 Dec). Vaenera and Azra lead him there. It has Athura's most feared navy, the citadel on the cliff, and the sea between him and Augmen, and he still knows it isn't safe. The High King takes shelter with the line his grandfather cast out (Dendrilla, Alexium). It sets up Ep 28, where he reveals Vaenera's Zuul blood in her own court, and it puts Luscena at hand for Koto's ride to Trion, also in Athura.
   - He may be a target for Zorina, but he still has loyalists in the Hand. **Dismas** could be among them.
 - **Onfroi confronts Alfor in front of everyone.** Without the secrecy of High Sonham, the High King can't hide from him anymore. Onfroi announces he's returning to Trion and **pulling Talvar out of the Union, and his allies with him.** Alfor watches him go and says nothing.
   - Then, in total privacy, he whispers to Dismas: **"Deal with the separatists,"** or words to that effect.
   - That starts **Dismas's trail of bodies, which leads to Trion** (see *What happened to Rost*, step 8, and Aila's end).
   - *(Proposed)* This replaces the Royal Conclave as where Onfroi accuses Alfor. Koto's word about Rost (from the Respite) is what he's carrying when he does it. The rulers who've gathered around the refugee king are effectively the Conclave anyway.
-  - *(Proposed)* The trail is Onfroi's allies, one by one, on the way to Trion: each of them left the Union with him and dies for it. Koto sees the pattern and races Dismas to Trion on Luscena.
+  - **The trail is Onfroi's allies** (author, 20 Dec), killed one by one on the way to Trion. Onfroi has other allies who don't die. The ones who do:
+    - **The Crannochs.** They kept Rost's sword, and Colum is the living witness behind the accusation, so their deaths bury the proof. Before the Hand, Dismas left a trail of mutilated bodies across Stade; now he does it again, with a king's blessing.
+    - **Suran.** Amersi already hates Alfor for keeping Suran weak. Dismas's trail passes through, Aila (newly seated) finds the Hand buying his passage through the Shroud in the ledgers, and Amersi comes to Trion as her backup because he's on the list too.
+    - **The Ermsburrys**, Onfroi's mother's kin, which makes it personal for Koto.
+    - **A Morgari chief.** Dismas's orders now reach Zorina's grandniece's tribe. *(Flag: Zorina has already turned by then, so this sharpens what she does in Act V rather than causing her turn.)*
+  - *(Proposed)* Koto sees the pattern and races Dismas to Trion on Luscena.
   - *(Proposed)* It also brings the story back to Athura: Trion and Suran are both there, and so is Augmen's temple, so Act V's threads close on one continent.
 - **The Hand, one by one** *(proposed)*:
   - **Why High Sonham was exposed:** the Hand was out on Alfor's country-wide manhunt for Augmen ("he trusts his country-wide manhunt"). They come back to a broken High Sonham, a fled king, and a traitor in Kiro.
@@ -364,7 +370,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Azhar** finally gets his chance. With Kiro gone and Dismas away, the Hand needs every blade, and the hunt for Kiro is the fight Kiro always refused him. Whether he finds him can wait for Season 2.
   - **Lucien** is set by Alfor to find who gave away High Sonham. His only real bond in the Hand is Zorina. He either works it out and says nothing, or works it out and gives her up, which is how Zorina's turn comes to light in Act V.
   - **Cyreth** keeps her oath and stays at Alfor's side. Her home principality, Karlem, was just leveled with Karlaine, by a man the crown couldn't stop, and the order Dismas carries out is exactly the kind of butchery she trained as a knight to stand against. She doesn't question it. Seed for Season 2.
-  - **Dismas** gets the best kills of his life: a king's licence to murder rulers. Trion is where he meets Koto, the last of a slaughtered house like himself, and where Aila dies. *(Still open: whether Dismas survives Trion.)*
+  - **Dismas** gets the best kills of his life: a king's licence to murder rulers. Trion is where he meets Koto, the last of a slaughtered house like himself, and where Aila dies.
+    - **He survives Trion** (author, 20 Dec). *(Proposed:)* Wounded, and without the answer he was waiting there for. When Alfor is deposed in 30A, the man who held his leash is gone, and with the Hand falling apart nothing stops him touching the Inquisitors who got to him. Koto and Amersi both have unfinished business with him in Season 2.
 
 ## The jotuun question: Augmen, Mirak and Artemis
 (Author's notes, 30 Nov 2026; verbatim in `sources/notes-jotuun-question.md`.)
@@ -633,7 +640,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - *(Proposed)* Koto ends S1 as the last Talvo and Talvar's ruler, yet still backing Vaenera, of Zuul blood, which sharpens the S2 war between them.
 - **Open:**
   - What proof is strong enough for a public accusation: Rost's sword, a Hand tattoo the tribes saw, or a living witness.
-  - Whether Dismas spares Koto, and why. *(Proposed 4 Dec: he doesn't; Aila dies saving her, with Amersi as her backup. See Aila Dueval.)*
+  - Whether Dismas spares Koto, and why. *(Proposed 4 Dec: he doesn't; Aila dies saving her, with Amersi as her backup. See Aila Dueval.)* **Dismas survives Trion** (author, 20 Dec).
   - Where the massacre lands; about Ep 28, with the revelations, is likeliest.
   - How Rand and Egon died.
 
@@ -781,6 +788,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Mirak refuses Zorina's aim at Alfor on the spot; the idea lingers in Artemis. Zorina's visit moves to Act IV, before High Sonham. Artemis goes there for Augmen, not Alfor; Mirak follows to stop him and dies defending Alfor. The Alfor idea carries into Act V or Season 2.
 - Zorina's betrayal is how Augmen finds High Sonham: Augmen tracks Artemis (a forbidden art that may sense jotuun, plus tan'we tracking up to the city walls), and Kiro, his apprentice since the Temple of Yolotl, gives away the destination on the road without meaning to. At High Sonham Kiro stops Augmen killing Alfor ("You dare!?"), Mirak dies defending Alfor, and Vaenera and Azra lead Alfor away.
 - After High Sonham: Kiro, alone against the Hand, flees into hiding. Alfor takes refuge at a ruler's capital, knowing he's unsafe anywhere. Onfroi confronts him publicly and leaves for Trion, pulling out of the Union with his allies; Alfor says nothing, then privately tells Dismas to deal with the separatists, and Dismas's trail of bodies leads to Trion.
+- Alfor takes refuge in Phylomina. Dismas's trail kills the Crannochs, Suran's allies, the Ermsburrys and a Morgari chief; Onfroi has other allies who survive. Dismas survives Trion.
 - Old Ep 12's "200 years ago" came from the old timescale; the new timescale already makes the jotuun ancient history, and the line changes in the revision.
 
 ## Continuity flags (between the episodes and the wiki)
