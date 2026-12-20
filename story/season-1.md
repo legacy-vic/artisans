@@ -345,6 +345,27 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
 - **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
 
+## After High Sonham: Alfor and the Hand
+(Author, 20 Dec, unless marked proposed.)
+- **Kiro** is left alone to face the Hand, and he knows he can't. His only option is to **flee and go into hiding**.
+- **Alfor survives** and seeks refuge at a ruler's capital, knowing he's unsafe there too: Karlaine fell to Augmen within a single hour. *(Open: which capital.)*
+  - He may be a target for Zorina, but he still has loyalists in the Hand. **Dismas** could be among them.
+- **Onfroi confronts Alfor in front of everyone.** Without the secrecy of High Sonham, the High King can't hide from him anymore. Onfroi announces he's returning to Trion and **pulling Talvar out of the Union, and his allies with him.** Alfor watches him go and says nothing.
+  - Then, in total privacy, he whispers to Dismas: **"Deal with the separatists,"** or words to that effect.
+  - That starts **Dismas's trail of bodies, which leads to Trion** (see *What happened to Rost*, step 8, and Aila's end).
+  - *(Proposed)* This replaces the Royal Conclave as where Onfroi accuses Alfor. Koto's word about Rost (from the Respite) is what he's carrying when he does it. The rulers who've gathered around the refugee king are effectively the Conclave anyway.
+  - *(Proposed)* The trail is Onfroi's allies, one by one, on the way to Trion: each of them left the Union with him and dies for it. Koto sees the pattern and races Dismas to Trion on Luscena.
+  - *(Proposed)* It also brings the story back to Athura: Trion and Suran are both there, and so is Augmen's temple, so Act V's threads close on one continent.
+- **The Hand, one by one** *(proposed)*:
+  - **Why High Sonham was exposed:** the Hand was out on Alfor's country-wide manhunt for Augmen ("he trusts his country-wide manhunt"). They come back to a broken High Sonham, a fled king, and a traitor in Kiro.
+  - **Zorina** stays, composed and loyal on the surface, as she was after Medjet: the woman who stood by, standing by again, waiting for Alfor to fall. Alfor knows only a handful of people knew where High Sonham was. In Act V she's the one who finds Kiro in hiding and tells him the truth about Theara, turning him on Alfor: a blackmailer playing her last card, using the boy she almost killed.
+  - **Adrien** leads the hunt for Kiro. Kiro trusts him most, and Adrien has told himself for years that he doesn't care. Now he has to prove it.
+  - **Akiyana** finds Kiro first, and lets him go. That's the "all but Akiyana": the closest thing to a choice she's made since the company. It's a debt for a later season, and a secret she now keeps from the Hand, as she kept her suspicions from Kiro.
+  - **Azhar** finally gets his chance. With Kiro gone and Dismas away, the Hand needs every blade, and the hunt for Kiro is the fight Kiro always refused him. Whether he finds him can wait for Season 2.
+  - **Lucien** is set by Alfor to find who gave away High Sonham. His only real bond in the Hand is Zorina. He either works it out and says nothing, or works it out and gives her up, which is how Zorina's turn comes to light in Act V.
+  - **Cyreth** keeps her oath and stays at Alfor's side. Her home principality, Karlem, was just leveled with Karlaine, by a man the crown couldn't stop, and the order Dismas carries out is exactly the kind of butchery she trained as a knight to stand against. She doesn't question it. Seed for Season 2.
+  - **Dismas** gets the best kills of his life: a king's licence to murder rulers. Trion is where he meets Koto, the last of a slaughtered house like himself, and where Aila dies. *(Still open: whether Dismas survives Trion.)*
+
 ## The jotuun question: Augmen, Mirak and Artemis
 (Author's notes, 30 Nov 2026; verbatim in `sources/notes-jotuun-question.md`.)
 - **Augmen**, much like Artemis, has a conviction he cannot always control once it gets going. He feels he is the only person whose will is strong enough to do what "needs" to be done. *"Is this what a true jotuun would strive to do?"*
@@ -532,7 +553,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
        - **It also closes the tracking hole.** At Demeia nobody knows Augmen is back, Kiro included, and Kiro is a trusted Inquisitor out alone to make up for Orsena, so the Hand has no reason to tail him. They learn the truth only once Augmen goes loud in Icos. The irony: when Kiro "could have killed him," he didn't know who he was. By the time he did, he wanted what Augmen knew.
        - **Why he refuses to say where Augmen is:** not loyalty (Augmen has betrayed him by then) but his flaw. He means to kill Augmen himself and erase both Orsena and the apprenticeship. Handing over the location makes the Hand the heroes and him the traitor. So he says nothing, and they attack him on the spot and leave him for dead, all but Akiyana. He goes rogue for the same reason he left: he can't stand to fail.
        - From Demeia they travel together to Icos and its temples, ending at the **Temple of Isi**, where Artemis confronts him and Augmen drops him.
-  3. **Betrayed by Augmen**, and **left for dead by Alfor and the Inquisitors**, all except **Akiyana**. He has nowhere to turn.
+  3. **Betrayed by Augmen**, and **left for dead by Alfor and the Inquisitors**, all except **Akiyana**. He has nowhere to turn. **Revised (author, 20 Dec):** after High Sonham he's left alone to face the Hand, knows he can't, and flees into hiding (see *After High Sonham*).
   4. **By the end of S1 he is a rogue.**
   - *(Proposed: Akiyana is the exception because she's his spear mentor (wiki), the one Hand member who taught him rather than used him. Sparing him, or simply not leaving him, is a debt he can collect in a later season.)*
   - **The Hand's betrayal** (author, 9 Dec) comes from the training with Augmen, largely because **Kiro refuses to tell them where Augmen is**, and it's evident Kiro was around him while he was vulnerable. To them, he could have killed the biggest threat in the realm's history and chose to chase power instead. He's hunted down, if not attacked on the spot. (See *Settled* above for why nobody tracked him sooner.)
@@ -605,8 +626,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   4. **The tribes knew better.** After Gideon they'd never harm a Talvo. They brought his body and his sword to the **Respite**, the way they once brought Gideon their feuds.
   5. **The Crannochs buried him and kept the sword**, waiting for a Talvo to come and ask. Onfroi crossed Icos every year and never came: his neglect of the Crannochs cost him the answer he's been hunting.
   6. **Koto's humility opens it.** When she admits her father's flaws and asks for House Crannoch's histories, Colum tells her of the last Talvo who passed through. **She learns before anyone else**, so she has reason to fear Alfor while the gang is allied with him.
-  7. **She sends word to Onfroi.** With what he's gathered on Rand (who vanished escorting a shipment to Crage) and Egon, it's enough to **accuse Alfor in public**, most likely at the Royal Conclave.
-  8. **Dismas at Trion.** Alfor sends Dismas; Vaenera lends Koto Luscena; Koto arrives too late. Dismas, who butchered his own family and burned their manse, makes Koto what he once was: the last of a slaughtered house. Killing his father gave him nothing, and waiting for her may be him trying to learn why.
+  7. **She sends word to Onfroi.** With what he's gathered on Rand (who vanished escorting a shipment to Crage) and Egon, it's enough to **accuse Alfor in public**, most likely at the Royal Conclave. **Revised (author, 20 Dec):** he confronts Alfor in front of everyone at the capital where Alfor takes refuge after High Sonham, and leaves for Trion, pulling out of the Union with his allies (see *After High Sonham*).
+  8. **Dismas at Trion.** Alfor sends Dismas ("Deal with the separatists," author, 20 Dec), and his trail of bodies leads to Trion; Vaenera lends Koto Luscena; Koto arrives too late. Dismas, who butchered his own family and burned their manse, makes Koto what he once was: the last of a slaughtered house. Killing his father gave him nothing, and waiting for her may be him trying to learn why.
 - *(Proposed)* **The sand shipment** in Eps 2–4 is Onfroi testing Rand's old route to see who interferes: his investigation on screen from the start.
 - *(Proposed)* **Dismas killed Rost too**, so the man waiting for her in Trion is the same one who killed her brother.
 - *(Proposed)* Koto ends S1 as the last Talvo and Talvar's ruler, yet still backing Vaenera, of Zuul blood, which sharpens the S2 war between them.
@@ -759,6 +780,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
 - Mirak refuses Zorina's aim at Alfor on the spot; the idea lingers in Artemis. Zorina's visit moves to Act IV, before High Sonham. Artemis goes there for Augmen, not Alfor; Mirak follows to stop him and dies defending Alfor. The Alfor idea carries into Act V or Season 2.
 - Zorina's betrayal is how Augmen finds High Sonham: Augmen tracks Artemis (a forbidden art that may sense jotuun, plus tan'we tracking up to the city walls), and Kiro, his apprentice since the Temple of Yolotl, gives away the destination on the road without meaning to. At High Sonham Kiro stops Augmen killing Alfor ("You dare!?"), Mirak dies defending Alfor, and Vaenera and Azra lead Alfor away.
+- After High Sonham: Kiro, alone against the Hand, flees into hiding. Alfor takes refuge at a ruler's capital, knowing he's unsafe anywhere. Onfroi confronts him publicly and leaves for Trion, pulling out of the Union with his allies; Alfor says nothing, then privately tells Dismas to deal with the separatists, and Dismas's trail of bodies leads to Trion.
 - Old Ep 12's "200 years ago" came from the old timescale; the new timescale already makes the jotuun ancient history, and the line changes in the revision.
 
 ## Continuity flags (between the episodes and the wiki)
