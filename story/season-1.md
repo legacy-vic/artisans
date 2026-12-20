@@ -414,9 +414,18 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
          - **Why he isn't thrown overboard:** Vaenera hates pirates and scoundrels and would want him hanged. Azra speaks for him once, because **he's the man who pulled her out of Morowai**. After Ep 6 she's no longer loyal to the man who once threatened to kill her, but she would give him **exactly one chance** if they cross paths in Phylomina (author). "The man who saved her in Morowai" also earns him **a quiet respect from Vaenera** (author). *(Proposed: it's the first time Vaenera hears how her sister survived. Tibs then spends Azra's one chance on telling Azlan.)* He also has leverage: he knows more about Midori than he's said (her disappearance is still open), and he trades a piece of it for passage.
          - **Why it's Azlan he gets to:** Azlan is the only one decent enough to bring him food. Over the voyage Tibs works on him the way he works on everyone, and he waits. When Azlan finally softens toward Artemis, Tibs tells him, so Artemis will have no one left but him.
          - **The silence simmers** through the rest of Phylomina and the whole voyage, so the reveal lands in Icos (or on arrival), just as reconciliation looks close.
-         - **Tibs' death** follows in Icos: Amari, still hunting Artemis, catches up. **Tibs dies killing Amari** (author). Either he somehow gets free of his binds to do it, or he doesn't, and is killed *because* he's bound. His worst act and his one act of real love land within days of each other.
-         - *(Proposed, the bound version)* Tibs is still in chains when Amari comes for Artemis. He can't fight clean, so he uses what he has: he gets the chain around Amari's throat and holds on while Amari stabs him, again and again, and doesn't let go. The chains are why he dies and how he wins. Artemis arrives to find them both dead, or Tibs with just enough left for one line.
-         - *(Proposed, the freed version)* Azlan, who has just learned the truth from Tibs, holds the key. Whether he unlocks the brig, knowing what Tibs is, becomes Azlan's choice, and the last thing that passes between them.
+         - **The bridge in Karlaine** (author, 20 Dec; Tibs dies *letting go*, not holding on):
+           - Amari follows the gang to Icos. The final confrontation is in **Karlaine**: Amari and Artemis fight **on a bridge**; Azlan and Tibs are beneath it beside a waterway, looking for a quick way up.
+           - Tibs, **still chained**, finds a crossbow. Azlan rushes up a flight of steps. Artemis evades Amari long enough for Azlan to reach them and **push Amari away**.
+           - Tibs fires up at Amari and **misses**. Amari assesses the threat at once and **leaps down**. Tibs rushes to nock another bolt, lifts the crossbow, and **pierces Amari, who falls onto him**.
+           - *(Proposed sharpening:)*
+             - **The chain costs the first shot.** Under the bridge Tibs asks Azlan, who carries the key, to unchain him: "I can't shoot like this." Azlan, who has just learned the truth from him, refuses and runs for the steps. The chain between Tibs' wrists drags his aim, so the miss is Azlan's distrust as much as Tibs' hands.
+             - **"No loose ends."** Tibs' own words from Ep 6 come back to him: Amari says them as he leaps down onto the man who hired him.
+             - **The pounce.** Amari comes down like the tirvaan his title echoes (the beast that took Afina's group in 1A). Tibs, chained, foot in the stirrup, gets the second bolt nocked only as Amari lands, and fires at point-blank. Amari's blade is already in him; they fall together at the water's edge.
+             - **Artemis watches from above.** Azlan's push leaves Artemis hanging from the bridge's edge, and from there he sees it all below him, unable to reach them.
+             - **The last line lets him go.** Artemis comes down the steps. Tibs doesn't call him back or ask for anything: something like "Go on. You were never mine to keep." It's the first thing he ever gives Artemis without strings.
+             - **Azlan kneels with the key.** He unlocks the chains on a dying man (or Tibs waves it off: "Keep it"). Whether Azlan frees him is the last thing between them.
+             - **Bookend.** Karlaine is where Azlan saves Artemis on the bridge, and where he later dies when Augmen levels the city. If the same bridge falls in that attack, Koto's view of his death can run past it.
   - **Either way they split up** (author): Artemis is meant to deal with Augmen, and **Azlan becomes a knight, fighting the war in Icos**. Inevitably, **Azlan is killed by Augmen**, which leaves Artemis without closure.
   - *(Proposed timing of the reveal, pick one:)* **(a)** Act III, when Tibs returns and dies. **(b)** Act V, alongside Alfor's revelations. **(c)** S2. Since Azlan dies to Augmen and Artemis stops Augmen in S1 (about Ep 26), the reveal has to come before Act IV, so (a) fits best.
   - *(Proposed: Azlan's death to Augmen is Abasse's "his sacrifices would not go unnoticed," and the loss feeds Artemis's fight with Augmen.)*
@@ -450,7 +459,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - "Before the last time": the earlier broken promise to Artemis is never named.
   - The vault's "mentally stable" vs the Ep 6 paranoia.
   - Who "Your kid should've been here" (1A) means: Artemis or Azra.
-  - *(Proposed, his death: letting go rather than holding on, so Azlan's dying grip stays his alone. The freed version: Azlan unlocks the brig; Tibs kills Amari with a crossbow, as at Morowai; his last line releases Artemis instead of calling him back.)*
+  - **His death** (author, 20 Dec): letting go, on the bridge in Karlaine. See *Tibs in the brig* under Azlan.
 - **Artemis and Azra are both his favourites** (author, 2 Dec). Artemis left Tibs and the gang early on; Azra stuck with him and won his adoration for it.
   - Over time Tibs grew more and more obsessed with getting Artemis back, feeling the gang had more success with Artemis around. He's holding on to an **idealized version of Artemis**, which makes Artemis seem his favourite over anyone, even Azra, who has been loyal since the beginning.
   - Not until Azra leaves does he even remotely try to appeal to her, when he arrives in Phylomina.
@@ -470,7 +479,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 **Amari, "the Tirvaan"**
 - A headhunter known across Bali and Abu, hired by Tibs to bring Artemis in.
 - He fails three times (Eps 6–10). His professional pride turns personal, and he **decides on his own to kill Artemis**.
-- He keeps hunting after Tibs' arrest. When Tibs tries to stop him, **Amari stabs him, and Tibs kills him** (author, 2 Dec). Both die, in Icos.
+- He keeps hunting after Tibs' arrest and follows the gang to Icos. **On a bridge in Karlaine** he fights Artemis; Azlan pushes him off, he leaps down on Tibs, and **Tibs' second crossbow bolt kills him as he falls onto Tibs** (author, 20 Dec). Both die.
 - His title echoes the tirvaan that took Afina's group in Ep 1A.
 
 **Kiro**
@@ -708,6 +717,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Azlan's word is courage. His death: Augmen stops the war cold; Azlan's monologue (someone always does what they want to whomever they want; all it takes is someone standing up), his lone charge, the punch and tackle, and his death under Augmen's kinmatter, still holding on, while the army watches.
 - Azlan knows his cry killed his father and hates himself for it. The revised Ep 8 has him tell the guards to stop, then go quiet when asked if he wants it too; he never stops thinking about it. He loves Koto quietly and she never notices; she finds his unsent letter on his body. He dies at Karlaine with Koto and Thea watching; the pyre is at Stade, and Artemis, away with Mirak, arrives after it's lit. So Azlan dies before High Sonham.
 - Tibs' word is possession, with control underneath; show the possession. Every score is Tibs' call, so he and Azra share the blame for the homestead; Artemis still blames himself for trusting Azra with it.
+- Tibs dies letting go: on a bridge in Karlaine, Azlan pushes Amari off Artemis; Tibs, still chained, misses with a crossbow, then pierces Amari as he leaps down, and Amari falls onto him.
 
 ## Continuity flags (between the episodes and the wiki)
 | Item | Episodes / Notion | Wiki | Note |
