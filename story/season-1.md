@@ -162,6 +162,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **Setup:** the entire gang is split up after their arrival in Suran. Artemis is lost, and Azra and Azlan are searching for him.
 - **OLD beats** (the author's labels; **replaced by the NEW beats** under his rule of thumb, unless both can work together. *(Proposed: the old woman's confrontation could still work alongside the weeper.)*):
   - An old woman confronts Artemis on sins from his past. Mirak tries to defuse it, but Artemis concedes and leaves to find his friends. (In the old Ep 12 draft she's the shopkeeper Minoa, mother of Aprea and of **Ano**: "They say Oies walks among men.")
+    - *(Author, 23 Dec: the family in Suran's outskirts recognizing him is canon, alongside the weeper.)*
   - At the meeting place he finds everyone except Koto and Prince Amersi. Azlan says he was just out looking for him; Artemis finds it hard to believe. Aila fills him in.
   - Chased by Keiran warriors, Aila and Azlan get split from Artemis and Tanzu. Artemis uses kinmatter to evade them.
 - **His captors** (author) are low-tier members of **Neru'Augma** who capture people and hold them in discreet locations for **S'Afar** to drain their energy. They don't know of Mirak or Artemis. See *World lore* below.
@@ -226,6 +227,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Old notes are in `sources/old-notes-phylomina.md` (verbatim); more are coming.
   - **What happened to Midori** (author, 4 Dec):
     - **The lie Tibs told:** Talvarian knights hauled her away to be imprisoned for evading her taxes when she left Kama for Khamu. Artemis believed it because it made sense: he'd found her letters.
+      - **When he told them** (author, 23 Dec): off screen. At first Tibs gave Artemis and Azra no details, only "I'm sorry," as if for their loss; she could have been dead or simply elsewhere. Later, seeing Artemis still attached to her and often visiting the orphanage, he felt he owed them something more honest and came clean about the arrest, and nothing more. It worked in his favor: Artemis already disliked Talvarian authority, and this compounded it. *(So 1A's "Why did you leave?" at the empty orphanage stands: he hadn't been told yet.)*
     - **The half truth:** the authorities did confront Midori, but they were after Tibs. He was a wanted man, though all they knew of was *a ringo* who used local children to pull off crimes. **Tibs framed Midori** so she would take the fall for him.
     - **Her release:** in the months after, Tibs used Azra, Artemis and several other kids for small-scale crimes, which tipped off the authorities at Trion that they had the wrong ringo. Midori was freed, but barred from ever buying property in Talvar again, since she had defaulted on her payments when she owned the orphanage.
     - **Why she never came back:** she wandered, looking for Artemis, Afina and Azra. In Khamu she heard that Afina's remains, along with other children's, had been found half eaten. How could she not think the worst? She believes all her children died, and Tibs kept her from being there the night they were found.
@@ -343,6 +345,18 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Azlan's death, before or after High Sonham** (author: unsure). Once Azlan is dead, Artemis stops wasting time on words; his motive is to kill Augmen.
   - **Settled (author, 16 Dec): before.** Azlan dies when Augmen levels Karlaine, while Artemis is away with Mirak; Artemis returns to a lit pyre at Stade. *(Proposed order now: Augmen's offer (Artemis listens) → Artemis goes to Mirak → Karlaine is leveled and Azlan dies → Artemis misses the pyre → Zorina arrives → High Sonham, Mirak dies → the final battle. Artemis's talking ends at Karlaine, so whatever he says to Augmen at High Sonham is no longer a negotiation.)*
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
+  - **How it goes** (author, 23 Dec):
+    - **Augmen handles Artemis effortlessly.** Artemis is trying to kill him the whole time; Augmen is trying to reason with him, and to incapacitate him without crippling him or worse.
+    - Artemis tires, and ends up beaten on the ground. Augmen stands over him, tries once more to reason, and finally blurts out what's been in his heart:
+      - He loved his daughter like no other. He hated those who turned their backs on her, and felt betrayed when she turned her back on him. Even so, he never once thought to work against her interests.
+      - He only wanted to *see* her again, and the jotuun refused him time and time again, the same way they refused to advance his training. He felt stuck, and without an ally.
+      - His disdain for the Zuul dynasty comes down to one man, **Anteo**. He believes that when he finally found his daughter at Isi, it must have been Anteo who killed him; by then he'd come to understand Anteo's ways.
+    - After the monologue, **Artemis catches him off guard and pierces his heart with a rock spire.** Augmen says nothing. He looks down at the tip protruding from his heart, loses consciousness, and falls limp, still held up by the spire.
+    - Artemis stands, grabs him by the hair and lifts his face to his own. He studies him, either to make sure he's truly dead this time or for a likeness in kin he has quietly hoped to see all his life. **It isn't clear which.** *(Fits the rule: teases, never confirmation.)*
+    - He walks away with harsh bruises and a limp.
+    - **Augmen never learns the truth, that his daughter is the one who killed him, and he never reawakens.**
+  - **What it does to Artemis** (author, 23 Dec): no profound change. He was blinded by rage and killed the man he thought he had to. It's the trap he's been falling into all season: letting his convictions take full control, determined to prove any who doubted him, real or imagined, wrong.
+  - **The same death twice** (wiki, *Ten-Year War*): at Isi, Ayala killed him with a spire of stone, after he'd tried to explain himself to her. *(Proposed: stage the two to match, so the audience recognizes the death before Artemis could.)*
 - **Where the temple stands** (not decided). Options in Athura *(proposed)*: **(a) near Medjet** in Abu, his homeland, where Ayala buried him and where she died. **(b) Qis**, where Ayala hid the last seven jotuun, the natural ground for a new order. **(c) Mandor Canyon**, Mirak's home, where Artemis first used kinmatter. Recommended: (a). He'd raise the new order on the ground of his grave and his daughter's death.
 
 ## After High Sonham: Alfor and the Hand
@@ -396,6 +410,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ## Character arcs
 
 **Artemis** goes from cursed nobody to the one who stopped Augmen.
+- **His word: conviction** *(Claude's pick; the author's 23 Dec notes on the final battle use it, "letting his convictions take full control")*. It means both certainty and a guilty verdict: he passed judgement on himself as a child ("I deserved it," at eight) and has driven at everything with the same certainty since.
 - **Origin:** unknown, and meant to stay that way. No grand revelation and no newfound belonging: he ends up a lone sojourner whose only people are the ones he chose, and who chose him.
 - **Rule: teases, never confirmation** (author). There will be several teases toward his parentage, but nothing should be too overt to elicit confirmation. Mirak's white-haired master hint (old Ep 12) gets softened in the revision.
 - **Flaw:** recklessness and grabbing for proof ("I need this"; choosing the cargo over Tanzu). Ep 8 makes him face what it costs.
@@ -405,6 +420,20 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **His old self, his true self, prevails** no matter what he tries, but late in his story, likely S3 onward (author).
 - **Hunting** (author): his attempt to establish an internal ideological dominance over his old self. Yet many times, when others are harming animals, he steps in even when he doesn't particularly want to. It's a contradiction he hates, but people are full of contradictions.
 - **Kinmatter growth:** hidrokin scrolls (Ep 4), then Mirak (the Suran storyline, before Orsena), then mastery (Act IV).
+  - *(Note, 23 Dec: Augmen beats him effortlessly in the final battle, so "mastery" is too strong. He wins by surprise, not by skill.)*
+- **What he hides** (author, 23 Dec):
+  - **Nobody living knows about the cub, and he intends to keep it that way.** He doesn't make a habit of talking about his past, and actively avoids it when he can.
+  - The only recent canon exceptions are **the weeper** and **the family in Suran's outskirts who recognize him** (Ano's mother and sister; old Ep 12).
+  - If he ever told anyone he'd be very guarded, and would pull away at once if he felt judged. **Mirak is a good choice, but Artemis wouldn't bring it up for no reason.**
+    - *(Proposed reason: at High Sonham the dying Mirak won't let him take the blame for it. Artemis can't bear being forgiven by someone who doesn't know him, so he starts to tell him: a few words, no names. Mirak dies before answering, or answers without judging. Either way nobody living knows.)*
+  - **Midori and Afina:** he wouldn't lie to her, but he'd hesitate to be entirely forthcoming, especially with others around. *(Proposed: he tells her Afina died at the Trials, and stops short of how the hunt went wrong.)*
+- **Azra tells him before he goes to fight Augmen** (author, 23 Dec) that she told Azlan the tip was hers. *(Proposed: when he passes through Phylomina on Augmen's trail. She can also tell him how Azlan took it, so what he learns is where he and Azlan stood, too late to act on it. He goes to the fight with that.)*
+- **"The last being you see"** (Abasse, Ep 2): the being who stops the egg job is Azra. A long-range payoff, well beyond this season (author, 23 Dec).
+- **Patterns** *(proposed)*:
+  - **He agrees, then does it anyway,** and someone else pays: "You're right," then the cub; no questions about Azlan's plan, then the wagon; High Sonham, and Mirak pays. The final battle is the last of the season: Augmen gives him every reason to stop.
+  - **The young groll repeats the cub** (Ep 4). One look from him would be enough; nobody else there could know why.
+  - **"Not it!"** is a game about not being the one to blame, played by someone who's sure he is.
+  - **He misses endings:** Azlan's death, Tibs' last words. Staying with Mirak is the first time he breaks it.
 
 **Azlan, the "righteous one"**
 - He is the moral spine who finally stands up to Artemis in Ep 8.
@@ -806,6 +835,11 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Azlan knows his cry killed his father and hates himself for it. The revised Ep 8 has him tell the guards to stop, then go quiet when asked if he wants it too; he never stops thinking about it. He loves Koto quietly and she never notices; she finds his unsent letter on his body. He dies at Karlaine with Koto and Thea watching; the pyre is at Stade, and Artemis, away with Mirak, arrives after it's lit. So Azlan dies before High Sonham.
 - Tibs' word is possession, with control underneath; show the possession. Every score is Tibs' call, so he and Azra share the blame for the homestead; Artemis still blames himself for trusting Azra with it.
 - Tibs dies letting go: on a bridge in Karlaine, Azlan pushes Amari off Artemis; Tibs, still chained, misses with a crossbow, then pierces Amari as he leaps down, and Amari falls onto him.
+
+### Resolved (23 Dec 2026)
+- The final battle: Augmen beats Artemis effortlessly while trying to reason with him, pours out his heart about Ayala and Anteo, and Artemis kills him by surprise with a rock spire. Augmen never learns Ayala killed him, and never reawakens. Artemis isn't changed by it.
+- Nobody living learns about the cub. Artemis wouldn't lie to Midori about Afina, but holds back. Azra tells him about her confession to Azlan before the final battle.
+- Tibs first told Artemis and Azra only "I'm sorry" about Midori, and the arrest story later, off screen.
 
 ### Resolved (20 Dec 2026)
 - Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
