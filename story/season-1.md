@@ -313,6 +313,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - *(Proposed, 4 Dec: this scene happens at the **Temple of Isi**, where Artemis confronts Kiro, Augmen's discarded apprentice. See* Kiro *under Character arcs.)*
   - **This is an earlier meeting** (author), not the final battle. *(Proposed, revised 4 Dec: it happens in Icos **before** High Sonham. Artemis still talks and still considers, which can't happen after Azlan dies, and Mirak is still alive to give him the other side of the jotuun question.)*
 - **Why Augmen doesn't kill Artemis** (author): the Ayala white-hair tease is absolutely intentional. It's the sole reason he doesn't immediately kill Artemis. The resemblance is so uncanny that Augmen believes his daughter had a child, though he never outright confirms this. (Wiki: Ayala, his daughter, was born with white hair, and Mirak, her apprentice, says Artemis looks just like his master.)
+  - **Keep it ambiguous** (author, 23 Dec): Midori's description of Artemis's mother may send people digging through the lore, so **several answers should be possible and none confirmed**. The wiki no longer gives a year for Ayala's death.
+  - *(Note: her death still falls before Alfor was crowned, about 176 ABU, since he sent the Hand as a prince, and Artemis was born about 192. The wiki already leaves another door open: Alfor has often wondered whether Ayala bore his father a bastard. A child of hers could be the cloaked parent at Midori's door, or have nothing to do with him.)*
 - **Reading the scene** *(proposed)*:
   - Augmen's charge, "wars and criminal uprisings orchestrated by the very men you all proudly serve under," is the first public crack in Alfor. Vaenera's "You lie" sets up the Act V revelations, so she has to eat those words.
   - "The union must go." See *The jotuun question* below for how Augmen, Mirak and Artemis each see it. "The demon likes you. Do not let it in" becomes Augmen offering Artemis a place in his new order as Ayala's heir.
@@ -332,12 +334,17 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **The showdown** (author, 20 Dec) is chaos:
   - Artemis has only just stayed ahead of Augmen and Kiro.
   - Augmen tries to kill Alfor after Alfor refuses to heed him (after the face-to-face above).
+  - **Mirak tells Augmen the truth about Ayala** (author, 23 Dec, "likely"), in an attempt to give him closure. Aside from Zorina, he's the last person alive to have seen her.
+    - *(To fit the final battle, where Augmen still believes Anteo killed him: Mirak tells him how* she *died, on the cliffs near Medjet at the hands of Zuul's Hand, and leaves out who killed* him*.)*
+    - *(Proposed)* Closure does the opposite. The Hand answers to the Zuul standing in the room, so the truth turns a man making demands into the one who goes for Alfor's throat, and Mirak dies defending Alfor from the rage he set off.
+    - **Zorina avoids Augmen at all costs** (author, 23 Dec): she delivered the killing blow. *(Proposed: one more reason she sends Mirak and Artemis instead of going herself.)*
   - Mirak dies defending Alfor.
   - **Kiro's inner conflict shows:** he stops Augmen landing the killing blow on Alfor, which turns Augmen's full wrath on him: "You dare!?"
   - **Vaenera and Azra lead Alfor away.**
   - **Open (author):** Artemis wouldn't simply walk away from High Sonham while Augmen is still breathing.
   - *(Proposed answer: he doesn't walk away from Augmen; Augmen walks away from him, and Artemis stays with Mirak.)*
     - Mirak's stand costs Augmen: he wounds him badly enough that, with Alfor gone, Augmen withdraws instead of giving chase. That's why he goes back to Athura to raise his temple rather than finishing the war in Icos.
+    - **Wounded, he's still a threat to an army** (author, 23 Dec). A wound doesn't hinder the magic, only how the body can move to be its conduit; short of incapacitating him, a wounded Augmen can still flatten a battalion. So beating Artemis effortlessly while wounded is consistent.
     - Augmen spares Artemis again: he's beaten and pinned when Augmen leaves, and Kiro is left broken.
     - Artemis could still crawl after him, and chooses not to: Mirak is dying. He missed Azlan's last moments and arrived to a lit pyre; he won't miss Mirak's. For a man who only acts for his own people, staying is the one choice that's fully in character.
     - Then the hunter becomes the hunted: Augmen tracked Artemis across Icos, and now Artemis, tan'we too, tracks Augmen to Athura for the final battle.
@@ -579,6 +586,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Ayala** (author): Artemis reminds him of Ayala the moment they meet, but he reveals nothing about her until later. (Teases only; see the parentage rule above.)
 - **How he teaches** (author): he sees another jotuun in Artemis, rough around the edges, and **never condemns his tenacity** the way Ad Regalis condemned Augmen's. A little edge is necessary in a world so harsh. His tutelage is aimed mainly at the *way* Artemis thinks: before anyone can channel kinmatter, the mind has to be reforged, or there's no aptitude at all.
 - **Augmen starts as a tale** (author). Mirak tells it to Artemis as a cautionary tale, because he sees a lot of Augmen's traits in him and is trying to wean them out. Artemis doesn't change overnight.
+  - **How he died comes later** (author, 23 Dec). Nobody canonically knows Ayala killed her father, but the boy she trained for years may have been told, so Mirak is the natural one to tell it. He **leaves it out of the first few mentions**. Later Artemis asks how a man with that much power ended up dying at all: he wants that power too, and is poking at how to avoid losing it.
+  - *(Proposed)* So Artemis stands over Augmen in the final battle knowing the truth, hears him blame Anteo, and says nothing. The audience has to have heard Mirak's answer before then.
   - *(Proposed)* So when Augmen walks out of the tale and into the world, Artemis already knows the story, and Mirak learns he wasn't the last jotuun after all. The legacy he hoarded alone has two heirs fighting over it, and one of them is the cautionary tale.
 - **His family are all dead** (author).
 - *On the page so far:* warm and wry ("Welcome in!"), a killer under the shopkeeper (he put down the dra'iq Mephisto fifty-seven years ago "to make room"), and a teacher of few words ("Breathe." "I said *ease*." "You try until trying isn't necessary").
@@ -591,6 +600,16 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Augmen**
 - The monster he thinks the world needs. Spares Artemis because he believes he's Ayala's child, offers him a place in a reformed jotuun, and dies when Artemis stops him at his new temple in Athura.
+- **His word: open.** *(Claude's pick: refusal. Everyone refuses him and he can't accept a no; he also refuses to see his own guilt, where Artemis convicts himself.)*
+- **What he wakes to** (author, 23 Dec):
+  - He wakes wanting to reunite with Ayala, already suspecting the worst: that Anteo had her killed after killing him. It's false, but he knows nothing of what happened after he died.
+  - Neru'Augma tell him it's 211 ABU and the jotuun are extinct, until now. They herald him as **the last jotuun**, the only one who can bring about a new world order, under S'Afar's direction, of course.
+  - *(So Neru'Augma, Mirak and Augmen have each believed there was only one left. Finding Mirak alive, and a white-haired boy, breaks the one thing he was told on waking.)*
+- **Patterns** *(proposed)*:
+  - **Someone stands in the doorway:** Aniketh, Ad Regalis, Azlan, Mirak and Kiro. Only Kiro survives it.
+  - **He does what was done to him:** Anteo used him, so he uses kingdoms; he gives Kiro the praise his own master refused him.
+  - **He explains himself, and dies:** Ayala, then Artemis.
+  - **His cause keeps shrinking:** the Union, the Zuuls, Anteo, then one girl he wasn't allowed to see.
 
 **Amari, "the Tirvaan"**
 - A headhunter known across Bali and Abu, hired by Tibs to bring Artemis in.
@@ -838,6 +857,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 ### Resolved (23 Dec 2026)
 - The final battle: Augmen beats Artemis effortlessly while trying to reason with him, pours out his heart about Ayala and Anteo, and Artemis kills him by surprise with a rock spire. Augmen never learns Ayala killed him, and never reawakens. Artemis isn't changed by it.
+- Augmen wakes hoping for Ayala and suspecting Anteo killed her; Neru'Augma call him the last jotuun. Mirak likely tells him the truth about her death at High Sonham. Zorina avoids him at all costs.
+- Mirak may know Ayala killed Augmen, and tells Artemis only when he asks how such a man could die. The dates around Ayala's death stay blurred. Wounds limit a jotuun's body, not the magic.
 - Nobody living learns about the cub. Artemis wouldn't lie to Midori about Afina, but holds back. Azra tells him about her confession to Azlan before the final battle.
 - Tibs first told Artemis and Azra only "I'm sorry" about Midori, and the arrest story later, off screen.
 
