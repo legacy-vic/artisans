@@ -1,0 +1,607 @@
+/* The look of the wiki. Change the values here first: they drive everything below.
+   --accent is set per page from the realm colours in wiki.toml. */
+:root {
+  --bg: #f4f5f8;
+  --panel: #ffffff;
+  --text: #1d2130;
+  --muted: #5d6478;
+  --line: #d9dce6;
+  --missing: #b3372f;
+  --link: color-mix(in oklab, var(--accent) 82%, black);
+  --tint: color-mix(in oklab, var(--accent) 9%, var(--panel));
+  --display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --body: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --text-size: 1.0625rem;
+  --page: 1180px;
+  --measure: 72ch;
+  --sidebar: 250px;
+  --infobox: 290px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12141c; --panel: #191c27; --text: #e3e5ee; --muted: #9aa1b5; --line: #2d3243; --missing: #f08a80;
+    --link: color-mix(in oklab, var(--accent) 52%, white);
+    --tint: color-mix(in oklab, var(--accent) 20%, var(--panel));
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12141c; --panel: #191c27; --text: #e3e5ee; --muted: #9aa1b5; --line: #2d3243; --missing: #f08a80;
+  --link: color-mix(in oklab, var(--accent) 52%, white);
+  --tint: color-mix(in oklab, var(--accent) 20%, var(--panel));
+  color-scheme: dark;
+}
+
+/* Reading settings (the Aa button) */
+:root[data-size="s"] { --text-size: .95rem }
+:root[data-size="l"] { --text-size: 1.2rem }
+:root[data-size="xl"] { --text-size: 1.35rem }
+:root[data-size="xxl"] { --text-size: 1.55rem }
+:root[data-font="serif"] { --body: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif }
+:root[data-font="clear"] { --body: OpenDyslexic, "Atkinson Hyperlegible", "Comic Sans MS", Verdana, sans-serif; --display: var(--body) }
+:root[data-spacing="wide"] .prose { line-height: 2; letter-spacing: .03em; word-spacing: .12em }
+
+* { box-sizing: border-box }
+html { scroll-padding-top: 4.5rem }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--bg); color: var(--text); font: var(--text-size)/1.65 var(--body) }
+a { color: var(--link); text-underline-offset: .15em; text-decoration-thickness: 1px }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px }
+h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-weight: 500; line-height: 1.2; text-wrap: balance }
+h1 { font-size: 2.5rem; margin: .2rem 0 .6rem }
+h2 { font-size: 1.6rem; margin: 2rem 0 .6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--line) }
+h3 { font-size: 1.28rem; margin: 1.6rem 0 .4rem }
+h4, h5, h6 { font-size: 1.1rem; margin: 1.3rem 0 .3rem }
+img { max-width: 100%; height: auto }
+.skip { position: absolute; left: -999px }
+.skip:focus { left: 1rem; top: 1rem; z-index: 30; background: var(--panel); padding: .5rem 1rem }
+
+/* Top bar */
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 1rem; height: 3.5rem;
+  padding: 0 max(1rem, calc((100vw - var(--page) - var(--sidebar)) / 2)); background: var(--panel);
+  border-bottom: 3px solid var(--accent) }
+.brand { font: 500 1.45rem/1 var(--display); color: var(--text); text-decoration: none }
+.topbar button { border: 0; background: none; color: inherit; font-size: 1.25rem; padding: .35rem .5rem; cursor: pointer }
+.menu { display: none }
+.search { position: relative; flex: 1; max-width: 30rem; margin-left: auto }
+input[type="search"] { width: 100%; font: inherit; font-size: 1rem; color: inherit; background: var(--bg);
+  border: 1px solid var(--line); border-radius: 6px; padding: .4rem .75rem }
+#results { position: absolute; inset: calc(100% + .4rem) 0 auto; margin: 0; padding: .3rem; list-style: none;
+  max-height: 70vh; overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / .2) }
+#results a { display: block; padding: .45rem .6rem; border-radius: 5px; color: inherit; text-decoration: none }
+#results a:hover, #results a.on { background: var(--tint) }
+#results small { display: block; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+#results .uncategorized { color: var(--muted); font-style: italic; font-size: .9em }
+#results .none { padding: .5rem .6rem; color: var(--muted) }
+
+/* Layout */
+.layout { display: grid; grid-template-columns: var(--sidebar) minmax(0, 1fr); gap: 2rem;
+  max-width: calc(var(--page) + var(--sidebar)); margin: 0 auto; padding: 1.5rem 1rem 4rem }
+.sidebar { position: sticky; top: 5rem; align-self: start; max-height: calc(100vh - 6rem); overflow-y: auto; font-size: .95rem }
+.sidebar a { color: inherit; text-decoration: none }
+.sidebar a:hover { color: var(--link); text-decoration: underline }
+.quick { display: grid; gap: .3rem; padding-bottom: 1rem; margin-bottom: .75rem; border-bottom: 1px solid var(--line) }
+.tree ul { list-style: none; margin: 0; padding: 0 }
+.tree ul ul { padding-left: .95rem }
+.tree li { padding: .1rem 0 }
+.tree .leaf { padding-left: 1.05rem }
+.tree summary { cursor: pointer }
+.tree summary::marker { color: var(--muted); font-size: .75em }
+.tree a[aria-current] { font-weight: 650; color: var(--link) }
+.count { color: var(--muted); font-size: .8em; margin-left: .4rem; font-variant-numeric: tabular-nums }
+main { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem 2.25rem 2.5rem; min-width: 0 }
+
+/* Articles */
+.crumbs { color: var(--muted); font-size: .88rem }
+.crumbs a { color: inherit }
+.crumbs span { opacity: .5 }
+.nicknames { color: var(--muted); font-style: italic; text-wrap: balance }
+p.nicknames { margin: -.35rem 0 1rem; font: italic 1.25rem/1.35 var(--display) }
+p.nicknames + .aliases { margin-top: -.7rem }
+.infobox h2 .nicknames { display: block; margin-top: .15rem; font-size: 1rem; line-height: 1.3 }
+.nicknames q { quotes: "\201c" "\201d"; color: var(--text) }
+.aliases { margin: -.3rem 0 1rem; color: var(--muted); font-style: italic }
+.prose > * { max-width: var(--measure) }
+.prose p { margin: 0 0 1em }
+.prose > .table-wrap { max-width: none }
+.brief { max-width: var(--measure); margin: 0 0 1.3rem; font-size: 1.08em }
+.brief p { margin: 0 0 .8em }
+.brief > :last-child { margin-bottom: 0 }
+.redlink { color: var(--missing); text-decoration: underline dotted; text-underline-offset: .2em; cursor: help }
+.notice { border: 1px dashed var(--line); border-radius: 6px; padding: .55rem .9rem; color: var(--muted);
+  font-size: .95rem; max-width: var(--measure) }
+.infobox { float: right; width: var(--infobox); margin: .25rem 0 1.25rem 1.75rem; border: 1px solid var(--line);
+  border-radius: 8px; overflow: hidden; font-size: .93rem; line-height: 1.45; background: var(--panel) }
+.infobox h2 { margin: 0; padding: .6rem .9rem; border: 0; font-size: 1.2rem; text-align: center; background: var(--tint) }
+.infobox img { display: block; width: 100% }
+.infobox dl { margin: 0 }
+.infobox dl div { display: grid; grid-template-columns: 6.2rem 1fr; gap: .6rem; padding: .42rem .9rem; border-top: 1px solid var(--line) }
+.infobox dt { color: var(--muted) }
+.infobox dd { margin: 0; overflow-wrap: anywhere }
+.infobox .kin { list-style: none; margin: 0; padding: 0 }
+.infobox .kin li + li { margin-top: .3rem }
+.infobox small { color: var(--muted); font-size: .86em }
+.toc { display: inline-block; min-width: 14rem; max-width: 100%; margin: .3rem 0 1.2rem; padding: .6rem 1rem;
+  background: var(--tint); border-radius: 6px; font-size: .95rem }
+.toc summary { cursor: pointer; font-weight: 600 }
+.toc ul { list-style: none; margin: .4rem 0 0; padding: 0 }
+.toc-3 { padding-left: 1rem } .toc-4 { padding-left: 2rem } .toc-5, .toc-6 { padding-left: 3rem }
+
+/* Family trees. Box sizes and spacing are the numbers at the top of familytree.js. */
+.prose > .family { max-width: none }
+.family { clear: both; margin: 1.2rem 0 }
+:is(h2, h3, h4, h5, h6):has(+ .family) { clear: both }
+/* The folded "Family" section on character pages. */
+.prose > .callout-family { clear: both; max-width: none; margin: 1.6rem 0; padding: 0; background: none }
+.callout-family > summary { padding: .3rem 0; border-bottom: 1px solid var(--line); cursor: pointer;
+  font: 500 1.6rem/1.2 var(--display) }
+.callout-family > summary::marker { color: var(--muted); font-size: .7em }
+.family-tree { overflow-x: auto; padding: .2rem 0 .6rem }
+.ft-canvas { position: relative; margin: 0 auto }
+.ft-canvas svg { position: absolute; inset: 0; max-width: none; overflow: visible }
+.ft-canvas path { fill: none; stroke: var(--muted); stroke-width: 1.5 }
+.ft-canvas path.ft-dotted { stroke-dasharray: 2 4 }
+.ft-canvas path.ft-dashed { stroke-dasharray: 8 5 }
+.ft-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1.3rem; margin-top: .6rem; font-size: .85rem; color: var(--muted) }
+.ft-swatch { display: inline-block; width: 28px; margin-right: 8px; vertical-align: middle; border-top: 2px dashed var(--muted) }
+.ft-swatch-dotted { border-top-style: dotted }
+.ft-box { position: absolute; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2px 5px;
+  font-size: 13px; line-height: 17px; overflow-wrap: anywhere; background: var(--panel); border: 1.5px solid var(--muted) }
+.ft-box a { text-decoration: none }
+.ft-box a:hover { text-decoration: underline }
+.ft-plain, .ft-self { font-weight: 700 }
+.ft-self { background: var(--tint); border: 3px double var(--accent) }
+.ft-error { color: var(--missing) }
+
+/* Other diagrams (Mermaid). Colours follow the page, so they switch with the theme. */
+.prose > .diagram { max-width: none }
+.diagram { clear: both; margin: 1.2rem 0; padding: 1rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 8px }
+.diagram svg { display: block; margin: 0 auto; max-width: 100% !important; height: auto }
+.diagram .diagram-names { margin: 0; columns: 15rem }
+.diagram .node :is(rect, polygon, path, circle) { fill: var(--tint) !important; stroke: var(--accent) !important }
+.diagram .node circle { fill: var(--panel) !important }
+.diagram .edgePaths path, .diagram path.flowchart-link { stroke: var(--muted) !important }
+.diagram .marker { fill: var(--muted) !important; stroke: var(--muted) !important }
+.diagram .cluster rect { fill: transparent !important; stroke: var(--line) !important }
+.diagram :is(.nodeLabel, .edgeLabel, .cluster-label, .label) { color: var(--text) !important; fill: var(--text) !important }
+.diagram .nodeLabel a { color: var(--link) !important }
+.diagram :is(.edgeLabel, .edgeLabel p, .labelBkg) { background: var(--panel) !important }
+
+blockquote { margin: 1em 0; padding: .1rem 0 .1rem 1.1rem; border-left: 3px solid var(--line); color: var(--muted) }
+.callout { margin: 1em 0; padding: .7rem 1rem; background: var(--tint); border-radius: 6px }
+.callout summary, .callout-title { font-weight: 600; margin: 0 }
+.table-wrap { overflow-x: auto; margin: 1rem 0 }
+table { border-collapse: collapse; width: 100%; font-size: .97rem }
+th, td { text-align: left; vertical-align: top; padding: .45rem .7rem; border-bottom: 1px solid var(--line) }
+th { background: var(--tint); font-weight: 600 }
+.sortable th button { all: unset; cursor: pointer; white-space: nowrap }
+.sortable th button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px }
+.sortable th[aria-sort="ascending"] button::after { content: " ▲"; font-size: .7em }
+.sortable th[aria-sort="descending"] button::after { content: " ▼"; font-size: .7em }
+.filter { max-width: 20rem }
+.article-foot { clear: both; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .95rem }
+.categories { display: flex; flex-wrap: wrap; gap: .5rem; align-items: baseline }
+.categories h2 { all: unset; color: var(--muted) }
+.categories ul { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 0 }
+.categories a { display: block; padding: .1rem .65rem; border-radius: 99px; background: var(--tint); text-decoration: none }
+.backlinks { margin-top: 1rem }
+.backlinks summary { cursor: pointer }
+.backlinks ul, .columns, .recent ul { columns: 15rem; padding-left: 1.2rem }
+.edited { color: var(--muted); font-size: .88rem }
+
+/* Home and listings */
+.hero { margin-bottom: 1.2rem }
+.hero h1 { font-size: clamp(2.8rem, 7vw, 4.4rem); margin: 0 }
+.tagline { margin: .1rem 0 0; color: var(--muted); font: italic 1.25rem/1.4 var(--display) }
+.lead { font-size: 1.15rem }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: .8rem; margin: 1.2rem 0 }
+.card { display: block; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: 8px; color: inherit; text-decoration: none }
+.card:hover { border-color: var(--link); background: var(--tint) }
+.card strong { display: block; font: 500 1.25rem/1.3 var(--display) }
+.card span { color: var(--muted); font-size: .92rem }
+.letters { columns: 15rem; column-gap: 2rem; margin-top: 1rem }
+.letter { break-inside: avoid; margin-bottom: 1rem }
+.letter h2 { margin: 0 0 .3rem; font-size: 1.2rem }
+.letter ul { list-style: none; margin: 0; padding: 0 }
+
+/* Hover preview */
+#preview { position: absolute; z-index: 25; width: 320px; max-width: calc(100vw - 2rem); padding: .8rem 1rem; font-size: .92rem;
+  line-height: 1.5; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--preview, var(--accent));
+  border-radius: 6px; box-shadow: 0 10px 30px rgb(0 0 0 / .22); pointer-events: none }
+#preview strong { display: block; font: 500 1.15rem/1.3 var(--display) }
+
+/* Reading settings panel */
+.reading { position: relative }
+.topbar .aa { font: 500 1.1rem/1 var(--display) }
+.reading .panel { position: absolute; right: 0; top: calc(100% + .6rem); display: grid; gap: .6rem; width: 15.5rem; padding: .9rem 1rem;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 10px 30px rgb(0 0 0 / .2); font-size: .95rem }
+.reading label { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); align-items: center; gap: .5rem }
+select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: .3rem .5rem; max-width: 100% }
+
+/* Pronunciations and glossary words */
+.pronounced { margin: -.3rem 0 1rem; color: var(--muted) }
+.pronounced span { color: var(--text); font-style: italic }
+.say { border: 0; background: none; cursor: pointer; font-size: 1rem }
+dfn { font-style: normal }
+dfn[data-tip] { position: relative; border-bottom: 1px dotted var(--muted); cursor: help }
+dfn[data-tip]:is(:hover, :focus)::after { content: attr(data-tip); position: absolute; left: 0; bottom: calc(100% + .3rem); z-index: 24; width: max-content;
+  max-width: min(18rem, 70vw); padding: .4rem .7rem; font-size: .88rem; line-height: 1.4; background: var(--panel); color: var(--text);
+  border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 6px 18px rgb(0 0 0 / .2) }
+.glossary td:first-child { font-weight: 600; min-width: 9rem }
+
+/* Filters */
+.filters { display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; margin: 1rem 0 }
+.pick { display: inline-flex; align-items: center; gap: .4rem; color: var(--muted); font-size: .92rem }
+.pick select { max-width: 11rem; color: var(--text) }
+.shown { color: var(--muted); font-size: .92rem }
+
+/* Profile box extras */
+.infobox .caption { margin: 0; padding: .4rem .9rem; font-size: .86rem; color: var(--muted); text-align: center }
+/* A house's sigil on a shield: beside the name, and small before links to the house. */
+.shield { --shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 116' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V56C100 86 76 104 50 116C24 104 0 86 0 56Z'/%3E%3C/svg%3E");
+  display: inline-block; box-sizing: border-box; width: 1.35em; aspect-ratio: 100 / 116; padding: 1px; margin-right: .35em; vertical-align: -.35em;
+  background: #a99a6b; -webkit-mask: var(--shape) 0 0 / 100% 100% no-repeat; mask: var(--shape) 0 0 / 100% 100% no-repeat }
+.shield img, .infobox .shield img { display: block; width: 100%; height: 100%; object-fit: cover;
+  -webkit-mask: var(--shape) 0 0 / 100% 100% no-repeat; mask: var(--shape) 0 0 / 100% 100% no-repeat }
+.infobox h2.arms { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .6rem .7rem }
+.arms .no-shield { flex: none; width: 42px }
+.infobox .sworn { margin: 0; padding-left: 1.05em }
+.infobox .sworn li + li { margin-top: .3rem }
+.infobox .sworn li::marker { color: var(--muted) }
+.infobox .sworn small { font-style: italic }
+.arms .name { flex: 1; min-width: 0 }
+.arms .shield { flex: none; width: 42px; padding: 1.5px; margin: 0 }
+a.shield:hover, a.shield:focus-visible { background: var(--link) }
+.locator { position: relative; display: block; border-top: 1px solid var(--line) }
+.locator svg { display: block; width: 100%; aspect-ratio: 1.6; background: #3f6f73 }
+.locator circle { fill: none; stroke: #fff; stroke-width: 3; paint-order: stroke }
+.locator circle.dot { fill: #c8261c; stroke: #fff; stroke-width: 2 }
+.locator path { fill: var(--realm); fill-opacity: .4; stroke: var(--realm); stroke-width: 2.5; vector-effect: non-scaling-stroke }
+.locator path.plain { stroke: none }
+.locator path.edge { fill: none }
+.locator span { position: absolute; right: .5rem; bottom: .5rem; padding: .1rem .55rem; border-radius: 99px; font-size: .8rem;
+  background: rgb(12 16 28 / .78); color: #fff }
+.locator:hover span { background: #0c101c }
+
+/* Members and residents */
+.people { clear: both; margin-top: 2rem }
+.people ul { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem .9rem }
+.people li { display: flex; align-items: center; gap: .6rem; line-height: 1.35 }
+.people img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; object-position: top }
+.people small { display: block; color: var(--muted) }
+.dead { color: var(--muted); cursor: help }
+
+/* Navigation boxes, neighbours, connections */
+.navbox { margin: 0 0 .7rem; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: .92rem }
+.navbox summary { padding: .45rem .9rem; background: var(--tint); font-weight: 600; cursor: pointer }
+.navbox summary a { color: inherit }
+.navbox dl { margin: 0 }
+.navbox dl div { display: grid; grid-template-columns: 9.5rem 1fr; border-top: 1px solid var(--line) }
+.navbox dl div:not(:has(dt)) { grid-template-columns: 1fr }
+.navbox dt { padding: .45rem .9rem; color: var(--muted); border-right: 1px solid var(--line) }
+.navbox dd { margin: 0; padding: .45rem .9rem }
+.navbox dd span { color: var(--muted) }
+.navbox a { text-decoration: none }
+.navbox a:hover { text-decoration: underline }
+.categories { margin-top: 1rem }
+.neighbours { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.4rem }
+.neighbours a { text-decoration: none; padding: .5rem .9rem; border: 1px solid var(--line); border-radius: 8px; min-width: 0; overflow-wrap: anywhere }
+.neighbours a:hover { border-color: var(--link); background: var(--tint) }
+.neighbours a[rel="next"] { margin-left: auto; text-align: right }
+.neighbours small { display: block; color: var(--muted) }
+.connections { margin-top: .6rem }
+.connections summary { cursor: pointer }
+.web { margin-top: .7rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--bg) }
+.web svg { display: block; width: 100%; min-width: 620px; height: auto }
+.web line { stroke: var(--line); stroke-width: 1.2 }
+.web line.own { stroke: var(--muted); stroke-width: 1.4 }
+.web rect { fill: var(--panel); stroke: var(--node); stroke-width: 1.6 }
+.web .self rect { fill: var(--tint); stroke-width: 3 }
+.web text { fill: var(--text); font-size: 13px; text-anchor: middle }
+.web a { text-decoration: none; cursor: pointer }
+.web a:is(:hover, :focus-visible) rect { fill: var(--tint) }
+
+/* Chronology and recent changes */
+.chronology { margin: 1.4rem 0 1rem; border-left: 3px solid var(--accent); max-width: var(--measure) }
+.chronology section { position: relative; padding: 0 0 .6rem 1.5rem }
+.chronology section::before { content: ""; position: absolute; left: -9px; top: .5rem; width: 15px; height: 15px; border-radius: 50%;
+  background: var(--panel); border: 3px solid var(--accent) }
+.chronology h2 { margin: 0 0 .3rem; border: 0; font-size: 1.35rem }
+.chronology ul, .undated { list-style: none; margin: 0; padding: 0; max-width: var(--measure) }
+.chronology li, .undated li { margin-bottom: .8rem }
+.chronology li p, .undated li p { margin: .1rem 0 0 }
+.chronology li > a, .undated li > a { font-weight: 600 }
+.changes summary { cursor: pointer; font-weight: 600; margin: .4rem 0 }
+
+/* Kinship */
+.relate { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; max-width: 44rem }
+.relate input { flex: 1 1 13rem; width: auto }
+.relate button { font: inherit; padding: .35rem .7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: inherit; cursor: pointer }
+.verdict { font-size: 1.25rem; margin: 1.5rem 0 .8rem }
+.kin-line { list-style: none; margin: 0 0 1.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem .4rem; align-items: flex-end }
+.kin-line li { display: flex; align-items: flex-end; gap: .4rem }
+.kin-line li > :last-child { padding: .35rem .8rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg) }
+.kin-line small { color: var(--muted); padding-bottom: .4rem }
+.kin-line small::after { content: " →" }
+
+/* The map */
+.layout.wide { grid-template-columns: minmax(0, 1fr); max-width: 1640px }
+.layout.wide .sidebar { display: none }
+.layout.wide .sidebar.open { display: block; position: static; max-height: none }
+.layout.wide main { padding: 1.2rem 1.4rem 2.5rem }
+body:has(.layout.wide) .menu { display: block }
+.atlas-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: .8rem }
+.atlas-head h1 { margin: 0 }
+.atlas-find { flex: 0 1 18rem }
+.atlas { position: relative; height: min(78vh, 1000px); min-height: 420px; border-radius: 8px; overflow: hidden; background: #23454c; --px: 1; --pin: 1 }
+.atlas > svg { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; user-select: none }
+.atlas > svg:active { cursor: grabbing }
+.atlas image { pointer-events: none }
+.m-realms path { fill: var(--realm); fill-opacity: .24; stroke: var(--realm); stroke-width: 2; vector-effect: non-scaling-stroke; transition: fill-opacity .15s }
+.m-realms path.dashed { stroke-dasharray: 6 5 }
+.m-realms a:hover path { fill-opacity: .36 }
+.m-realms a.on path { fill-opacity: .48; stroke-width: 3.5 }
+.atlas .m-realms .m-domains path { stroke: none; transition: fill-opacity .15s }
+.atlas .m-realms .m-domains .m-domain { fill: #fff; fill-opacity: .1 }
+.atlas .m-realms .m-domains .m-domain.t1 { fill: #000; fill-opacity: .08 }
+.atlas .m-realms .m-domains .m-domain:hover { fill-opacity: .22 }
+.atlas .m-realms .m-domains .m-dborder { fill: none; stroke: #1c1622; stroke-opacity: .6; stroke-width: 1.5; stroke-dasharray: 5 4;
+  vector-effect: non-scaling-stroke; pointer-events: none }
+.no-domains :is(.m-domains, .m-provinces, .atlas-ranks), .atlas:not(.no-domains) .m-flat { display: none }
+.m-realms path.m-flat { stroke: none }
+.m-realms path.m-outline { fill: none; stroke: var(--realm) }
+.m-realms .m-provinces path { fill-opacity: .3 }
+.m-realms a:hover .m-provinces path { fill-opacity: .3 }
+.m-realms a .m-provinces path:hover { fill-opacity: .5 }
+.m-realms a.on .m-provinces path { fill-opacity: .42; stroke-width: 2.5 }
+.atlas-ranks { display: grid; gap: .1rem; margin: .1rem 0 .3rem 1.45rem; font-size: .85em }
+.atlas-ranks span { display: flex; align-items: center; gap: .4rem }
+.atlas-ranks i { width: .8em; height: .8em; border: 1px solid var(--muted); border-radius: 2px }
+.atlas-tip { position: absolute; z-index: 5; pointer-events: none; padding: .25rem .6rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--panel); color: inherit; font: 600 .88rem/1.3 var(--body); white-space: nowrap; box-shadow: 0 2px 8px rgb(0 0 0 / .25) }
+.atlas-tip small { display: block; font-weight: 400; color: var(--muted) }
+.m-paths { pointer-events: none }
+.m-paths path { fill: none; stroke-linejoin: round; stroke-linecap: round; stroke-width: 1.3 }
+.m-paths .m-road { stroke: #6b5227; stroke-opacity: .75 }
+.m-paths .m-track { stroke: #efe9cf; stroke-opacity: .65; stroke-dasharray: .2 3 }
+.m-paths .m-sea { stroke: #fff; stroke-opacity: .6; stroke-dasharray: 4 3.5 }
+.m-paths .m-danger { stroke: #ff5544; stroke-opacity: .75; stroke-dasharray: 4 3.5 }
+.m-paths .m-bridge { stroke: #493a20; stroke-width: 2.6 }
+.m-paths .m-wall { stroke: #14161d; stroke-width: 2 }
+.m-names text { font: 700 calc(20px * var(--px)) var(--display); letter-spacing: .14em; text-anchor: middle; fill: #10131c; stroke: rgb(255 255 255 / .88);
+  stroke-width: calc(4.5px * var(--px)); stroke-linejoin: round; paint-order: stroke; pointer-events: none }
+.m-names path, .m-seas path { fill: none; stroke: none }
+/* Seas: pale italic capitals on the water, never buttons */
+.m-seas { pointer-events: none }
+.m-seas text { font: italic 500 calc(15px * var(--px)) var(--display); letter-spacing: .3em; text-anchor: middle; fill: #e6f1f4;
+  stroke: rgb(12 40 52 / .7); stroke-width: calc(3px * var(--px)); paint-order: stroke; stroke-linejoin: round; text-transform: uppercase }
+.m-seas .big { font-size: calc(20px * var(--px)); letter-spacing: .45em }
+.m-seas .small { font-size: calc(12px * var(--px)); letter-spacing: .2em }
+.m-seas .dark { fill: #1f3b48; stroke: rgb(255 255 255 / .8) }
+@media (max-width: 640px) { .m-seas text { font-size: calc(9px * var(--px)); letter-spacing: .15em } .m-seas .big { font-size: calc(10px * var(--px)); letter-spacing: .2em }
+  .atlas[data-level="1"] .m-names text { font-size: calc(12px * var(--px)); letter-spacing: .06em; stroke-width: calc(3px * var(--px)) }
+  .atlas[data-level="1"] :is(.m-town, .m-castle, .m-temple, .m-tale):not(.on, .partner) { display: none } }   /* a phone's full view has no room for them */
+.no-seas .m-seas { display: none }
+.m-places a { cursor: pointer; text-decoration: none; outline: none }
+.pin { transform: scale(var(--pin)) }
+.pin > :first-child { fill: #14a0f0; stroke: #0b1a2c; stroke-width: 1.6 }
+.pin .in { fill: #fff; stroke: none }
+.m-city .in { fill: #0b1a2c }
+.m-temple .pin > :first-child { fill: #d9d5c8; stroke: #22252e; stroke-width: 1.3 }
+.lost .pin > :first-child { fill: #a3a6ae }
+.pin text { font: 600 13px var(--body); text-anchor: middle; fill: #10131c; stroke: rgb(255 255 255 / .85); stroke-width: 3.2px; paint-order: stroke }
+.m-capital .pin text { font-size: 15px }
+.atlas[data-level="1"] :is(.m-town, .m-castle, .m-temple, .m-city):not(:hover, :focus-visible, .on, .partner) text { display: none }
+.atlas[data-level="2"] :is(.m-town, .m-castle, .m-temple):not(:hover, :focus-visible, .on, .partner) text { display: none }
+.atlas .m-places a[data-wait]:not(:hover, :focus-visible, .on, .partner) text, .atlas .m-lore a.m-poi[data-wait]:not(:hover, :focus-visible) text { display: none }   /* no room yet: map.js, layNames */
+.m-places a:is(:hover, :focus-visible, .on) .pin > :first-child { fill: #c8261c }
+.no-realms :is(.m-realms, .m-names), .no-paths .m-paths, .no-settled :is(.m-town, .m-city, .m-capital):not(.lost), .no-castles .m-castle:not(.lost),
+  .no-temples .m-temple, .no-lost .lost { display: none }
+.atlas-tools { position: absolute; right: .8rem; top: .8rem; display: grid; gap: .35rem }
+.atlas-tools button { width: 2.4rem; height: 2.4rem; font-size: 1.2rem; line-height: 1; border: 1px solid var(--line); border-radius: 8px; background: var(--panel);
+  color: inherit; cursor: pointer }
+.atlas-layers { position: absolute; left: .8rem; bottom: .8rem; margin: 0; padding: .5rem .8rem .6rem; border: 1px solid var(--line);
+  border-radius: 8px; background: color-mix(in srgb, var(--panel) 92%, transparent); font-size: .88rem }
+.atlas-layers summary { font-weight: 600; cursor: pointer }
+.atlas-layers label { display: flex; align-items: center; gap: .4rem; cursor: pointer }
+.atlas-card { position: absolute; left: .8rem; top: .8rem; width: 290px; max-width: calc(100% - 5rem); max-height: 60%; overflow-y: auto; padding: .8rem 1rem;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--panel); box-shadow: 0 8px 24px rgb(0 0 0 / .3); font-size: .94rem; line-height: 1.5 }
+.atlas-card strong { display: block; padding-right: 1.5rem; font: 500 1.3rem/1.25 var(--display) }
+.atlas-card small { color: var(--muted) }
+.atlas-card p { margin: .4rem 0 .5rem }
+.atlas-card .close { position: absolute; right: .4rem; top: .3rem; border: 0; background: none; color: inherit; font-size: 1.4rem; line-height: 1; padding: .2rem .5rem; cursor: pointer }
+/* Trade: the panel under a settlement's card, and its routes on the map */
+@media (min-width: 641px) { .atlas-card:has(.trade-goods) { max-height: calc(100% - 1.6rem) } }
+.atlas-card h3 { margin: .9rem 0 .3rem; padding-top: .7rem; border-top: 1px solid var(--line); font: 600 .8rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.trade-stats { display: flex; gap: 1.1rem; margin: 0 0 .5rem; font-size: .85rem }
+.trade-stats dt { display: inline; color: var(--muted) }
+.trade-stats dd { display: inline; margin: 0 0 0 .3rem; font-weight: 600 }
+.atlas-card .trade-pros { margin: 0 0 .2rem; font-size: .85rem; color: var(--muted) }
+.trade-pros b { margin-left: .2rem; font-weight: 600 }
+.trade-pros b span { font-size: .7rem; letter-spacing: -.05em }
+.trade-pros .p2, .trade-pros .p1 { color: #4caf6e }
+.trade-pros .p0 { color: var(--text, inherit) }
+.trade-pros .p-1 { color: #f0a03d }
+.trade-pros .p-2 { color: #e05545 }
+.trade-goods { list-style: none; margin: 0; padding: 0 }
+.trade-goods button { display: flex; align-items: center; gap: .5rem; width: 100%; padding: .22rem .4rem; border: 1px solid transparent; border-radius: 6px;
+  background: none; color: inherit; font: inherit; font-size: .9rem; text-align: left; cursor: pointer }
+.trade-goods button:hover { background: var(--tint) }
+.trade-goods .icon { width: 1.4rem; text-align: center }
+.trade-goods .cap { margin-left: auto; font-size: .8rem; font-weight: 600; white-space: nowrap }
+.trade-goods .out .cap, .trade-key .out { color: #f08a24 }
+.trade-goods .in .cap, .trade-key .in { color: #3d9cf0 }
+.trade-goods .even .cap { color: var(--muted) }
+.trade-goods button.picked.out { border-color: #f08a24; background: rgb(240 138 36 / .14) }
+.trade-goods button.picked.in { border-color: #3d9cf0; background: rgb(61 156 240 / .14) }
+.trade-goods button.picked.even { border-color: var(--line) }
+.trade-key { margin: .5rem 0 0; font-size: .82rem; color: var(--muted) }
+.trade-key span { font-weight: 600 }
+.m-trade { pointer-events: none }
+.m-trade path { fill: none; stroke-linejoin: round; stroke-linecap: round }
+.m-trade path.tr-white { stroke: #fff; stroke-opacity: .85; stroke-width: calc(2px * var(--px)); filter: drop-shadow(0 0 calc(1.5px * var(--px)) rgb(0 0 0 / .6)) }
+.m-trade path.tr-out { stroke: #f08a24; stroke-width: calc(4px * var(--px)) }
+.m-trade path.tr-in { stroke: #3d9cf0; stroke-width: calc(4px * var(--px)) }
+.m-trade text { dominant-baseline: central; stroke: #10131c; stroke-width: calc(1px * var(--px)); paint-order: stroke }
+.m-trade text.tr-out { fill: #ffd2a3 }
+.m-trade text.tr-in { fill: #cfe7ff }
+.no-trade:not(.good-view) .m-trade { display: none }   /* choosing a good always shows its routes */
+.atlas-card h4 { margin: .55rem 0 .15rem; font: 600 .78rem var(--body); color: var(--muted) }
+.trade-key .trade-all { padding: 0; border: 0; background: none; color: var(--accent, inherit); font: inherit; text-decoration: underline; cursor: pointer }
+.m-trade .tr-hit { fill: none; stroke: transparent; stroke-width: calc(12px * var(--px)); pointer-events: stroke; cursor: pointer }
+.atlas-route { position: absolute; z-index: 6; max-width: 260px; max-height: 50%; overflow-y: auto; padding: .5rem .75rem; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--panel); box-shadow: 0 6px 18px rgb(0 0 0 / .3); font-size: .86rem; line-height: 1.45 }
+.atlas-route strong { display: block; margin-top: .3rem; font-weight: 600 }
+.atlas-route strong:first-child { margin-top: 0 }
+.atlas-route ul { margin: .1rem 0 0; padding: 0; list-style: none }
+.atlas-good { margin-top: .3rem }
+.atlas-good select { max-width: 11rem; font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 5px }
+/* Sellers and buyers: a ring on each pin, orange if the place sells more goods than it buys, blue if the reverse */
+.atlas:not(.no-roles, .good-view) .m-places a.t-sells .pin > :first-child { stroke: #f08a24; stroke-width: 2.6 }
+.atlas:not(.no-roles, .good-view) .m-places a.t-buys .pin > :first-child { stroke: #3d9cf0; stroke-width: 2.6 }
+.good-view .m-places a.g-sell .pin > :first-child { stroke: #f08a24; stroke-width: 3 }
+.good-view .m-places a.g-buy .pin > :first-child { stroke: #3d9cf0; stroke-width: 3 }
+.good-view .m-places a:not(.g-sell, .g-buy) { opacity: .35 }
+.m-places a.partner .pin text { font-weight: 700 }
+.atlas-list { columns: 15rem; column-gap: 2rem }
+.atlas-list section { break-inside: avoid; margin-bottom: 1.2rem }
+.atlas-list h2 { margin: 0 0 .3rem; font-size: 1.15rem }
+.atlas-list ul { list-style: none; margin: 0; padding: 0 }
+.atlas-list button { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 1rem; padding: 0 .3rem }
+
+/* Daily boxes on the home page */
+.dailies { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin: 1.4rem 0 }
+.daily { position: relative; padding: 1rem 1.2rem 3rem; border: 1px solid var(--line); border-radius: 8px }
+.daily-featured { grid-column: 1 / -1; background: var(--tint) }
+.daily h2 { margin: 0 0 .5rem; padding: 0; border: 0; font: 600 .95rem/1.3 var(--body); color: var(--muted) }
+.daily h3 { margin: 0 0 .3rem; font-size: 1.5rem }
+.daily p { margin: 0 0 .4rem }
+.daily img { float: right; width: 110px; margin: 0 0 .5rem 1rem; border-radius: 6px }
+.daily blockquote { margin: 0 0 .5rem; color: inherit; font: italic 1.15rem/1.5 var(--display) }
+.daily button { position: absolute; left: 1.2rem; bottom: .8rem; font: inherit; font-size: .88rem; padding: 0; border: 0; background: none; color: var(--link); cursor: pointer;
+  text-decoration: underline; text-underline-offset: .15em }
+.card img { display: block; width: calc(100% + 2rem); max-width: none; margin: -.85rem -1rem .7rem; height: 110px; object-fit: cover; border-radius: 7px 7px 0 0 }
+#preview img { float: right; width: 70px; margin: 0 0 .4rem .7rem; border-radius: 5px }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0, 1fr); padding: 1rem 0 3rem }
+  main { border-radius: 0; border-inline: 0; padding: 1.1rem 1rem 2rem }
+  .menu { display: block }
+  .sidebar { display: none; position: static; max-height: none; padding: 0 1rem }
+  .sidebar.open { display: block }
+  h1 { font-size: 2rem }
+}
+@media (max-width: 640px) {
+  .infobox { float: none; width: 100%; margin: .5rem 0 1.25rem }
+  /* The Brief before the profile box */
+  article:has(> .brief) { display: flex; flex-direction: column }
+  article:has(> .brief) > * { order: 2; min-width: 0 }
+  article:has(> .brief) > :is(.crumbs, h1, .nicknames, .aliases, .pronounced, .brief) { order: 1 }
+  article:has(> .brief) > .toc { align-self: start }
+  .brand { font-size: 1.2rem }
+  .topbar { gap: .35rem; padding: 0 .6rem }
+  .navbox dl div { grid-template-columns: 1fr }
+  .navbox dt { border: 0; padding-bottom: 0 }
+  .layout.wide main { padding: 1rem .7rem 2rem }
+  .dailies { grid-template-columns: minmax(0, 1fr) }
+  .atlas { height: 72vh }
+  .atlas-layers { top: .8rem; bottom: auto; padding: .35rem .7rem }
+  .atlas-card { top: auto; bottom: .6rem; left: .6rem; right: .6rem; width: auto; max-width: none; max-height: 42% }
+  .reading .panel { right: -3rem }
+}
+@media print { .topbar, .sidebar, .backlinks, .connections, .neighbours, .navbox { display: none } .layout { display: block } main { border: 0 } }
+
+/* Ink: realm borders drawn in on hover, and a ripple where a place is chosen */
+.m-realms a.inking > path { stroke-dasharray: var(--len); animation: ink 1s ease-out }
+@keyframes ink { from { stroke-dashoffset: var(--len) } to { stroke-dashoffset: 0 } }
+.m-fx { pointer-events: none }
+.m-fx .ripple { fill: none; stroke: #1a1410; stroke-width: calc(2px * var(--px)); transform-box: fill-box; transform-origin: center;
+  animation: ripple .8s ease-out forwards }
+@keyframes ripple { from { transform: scale(.15); opacity: .9 } to { transform: scale(1); opacity: 0 } }
+
+/* Lore on the map: tales, places of interest and dated history */
+.m-lore a { cursor: pointer; outline: none }
+.m-lore .mk { transform: scale(var(--pin)) }
+.m-tale circle { fill: #f3e7c9; stroke: #2a1d12; stroke-width: 1.2 }
+.m-tale path { fill: none; stroke: #2a1d12; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round }
+.m-tale.k-massacre path, .m-tale.k-burning path { fill: #9b2a1e; stroke: #4a120c }
+.m-tale.fable circle { fill: #efe6d2; stroke-dasharray: 2 1.5; opacity: .8 }
+.m-tale.fable path { opacity: .7 }
+.m-tale:is(:hover, :focus-visible) circle { fill: #fff6dc; stroke-width: 2 }
+.m-poi .d { fill: #e8d9a8; stroke: #3a2a14; stroke-width: 1.1 }
+.m-poi text { font: 600 11.5px var(--display); text-anchor: middle; fill: #1d160d; stroke: rgb(255 248 230 / .85); stroke-width: 3px;
+  paint-order: stroke; display: none; pointer-events: none }
+.atlas[data-level="3"] .m-poi:not(.bead) text, .m-poi:is(:hover, :focus-visible) text { display: inline }
+.m-poi:is(:hover, :focus-visible) .d { fill: #fff2c4; stroke-width: 1.8 }
+.m-event circle { fill: #2a1d12; stroke: #f3e7c9; stroke-width: .9 }
+.m-event path { fill: #f6d77a }
+.atlas[data-level="1"] :is(.m-poi, .m-event) { display: none }
+.no-tales .m-tale, .no-poi .m-poi, .no-events .m-event { display: none }
+.atlas-card .lore-history, .atlas-card .lore-here { list-style: none; margin: 0; padding: 0; font-size: .86rem }
+.lore-history li { margin: .25rem 0; line-height: 1.4 }
+.lore-history li.more { display: none }
+.lore-history.all li.more { display: block }
+.lore-history b { display: inline-block; min-width: 4.3rem; color: var(--muted); font-weight: 600 }
+.lore-history a { font-size: .8rem; white-space: nowrap }
+.lore-history a::before { content: "→ " }
+.lore-here li { margin: .1rem 0 }
+.lore-here small { color: var(--muted) }
+:is(.lore-here, .lore-more, .lore-at) button, .lore-more, .lore-at { padding: 0; border: 0; background: none; color: var(--accent, inherit);
+  font: inherit; text-decoration: underline; cursor: pointer }
+.lore-more { margin-top: .2rem; font-size: .82rem }
+.lore-at { margin-top: .4rem }
+
+/* Travel: journeys, reach, the scale bar and the ruler */
+.travel-row { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-top: .6rem }
+.travel-row button, .travel-modes button { padding: .25rem .6rem; border: 1px solid var(--line); border-radius: 999px; background: var(--tint, transparent);
+  color: inherit; font: inherit; font-size: .82rem; cursor: pointer }
+.travel-row button:hover, .travel-modes button:hover { border-color: #d9a441 }
+.travel-pick { font-size: .85rem; color: #d9a441; font-weight: 600 }
+.atlas.picking .m-places a { cursor: crosshair }
+.travel-modes { display: flex; flex-wrap: wrap; gap: .35rem; margin: .55rem 0 .4rem }
+.travel-modes button { display: grid; text-align: left; border-radius: 8px; line-height: 1.25 }
+.travel-modes button b { font-size: .95rem }
+.travel-modes button.on { border-color: #d9a441; background: rgb(217 164 65 / .16) }
+.travel-legs { margin: .2rem 0; padding-left: 1.1rem; font-size: .86rem }
+.travel-legs .k-sea { color: #5fa8d8 }
+.travel-via, .travel-note { margin: .35rem 0 0; font-size: .82rem; color: var(--muted) }
+.m-journey { pointer-events: none }
+.m-journey path { fill: none; stroke-linecap: round; stroke-linejoin: round }
+.m-journey .j-under { stroke: #1a1208; stroke-opacity: .55; stroke-width: calc(6px * var(--px)) }
+.m-journey .j-line { stroke: #f2c14e; stroke-width: calc(3px * var(--px)); stroke-dasharray: calc(10px * var(--px)) calc(7px * var(--px));
+  animation: march 1.2s linear infinite }
+@keyframes march { to { stroke-dashoffset: calc(-17px * var(--px)) } }
+@media (prefers-reduced-motion: reduce) { .m-journey .j-line { animation: none } }
+.m-journey .reach { stroke-width: calc(4px * var(--px)) }
+.m-journey .r7 { stroke: #d9a441; stroke-opacity: .75 }
+.m-journey .r3 { stroke: #f08a24 }
+.m-journey .r1 { stroke: #e04a2a; stroke-width: calc(5px * var(--px)) }
+.reach-key { margin-top: .5rem; font-size: .85rem }
+.reach-key p { margin: .15rem 0 }
+.reach-key i { display: inline-block; width: 1.4rem; height: .3rem; margin-right: .35rem; vertical-align: middle; border-radius: 2px }
+.reach-key i.r1 { background: #e04a2a } .reach-key i.r3 { background: #f08a24 } .reach-key i.r7 { background: #d9a441 }
+.atlas-scale { position: absolute; right: .8rem; bottom: .8rem; padding: .25rem .5rem .3rem; border-radius: 6px; font-size: .75rem;
+  background: color-mix(in srgb, var(--panel) 85%, transparent); pointer-events: none }
+.atlas-scale i { display: block; height: .35rem; margin-bottom: .15rem; border: 2px solid currentColor; border-top: 0 }
+.atlas-tools button[aria-pressed="true"] { border-color: #d9a441; background: rgb(217 164 65 / .25) }
+.atlas.measuring > svg { cursor: crosshair }
+.m-ruler { pointer-events: none }
+.m-ruler path { fill: none; stroke: #fff }
+.m-ruler circle { fill: #fff; stroke: #1a1208 }
+.m-ruler text { font-family: var(--body); font-weight: 600; fill: #fff; stroke: #1a1208; paint-order: stroke }
+.m-ruler .pace { font-weight: 500; fill: #f1e6cc }
+@media (max-width: 640px) { .atlas-scale { bottom: auto; top: .6rem; right: 3.6rem } }
+
+/* Wide places of interest: a name written along the land or water, never a button. map.js sets the size.
+   Small capitals on land, italics on water; pale on dark ground, dark on light ground. */
+.m-areas { pointer-events: none }
+.m-areas path { fill: none; stroke: none }
+.m-areas text[data-wait] { visibility: hidden }
+.m-areas text { font-family: var(--display); font-weight: 600; font-variant: small-caps; text-anchor: middle; paint-order: stroke; stroke-linejoin: round }
+.m-areas .dark { fill: #24180b; stroke: rgb(255 250 236 / .9) }
+.m-areas .pale { fill: #fff8e6; stroke: rgb(22 16 10 / .85) }
+.m-areas .water { font-variant: normal; font-style: italic }
+.m-areas .pale.water { fill: #eefaff; stroke: rgb(8 34 46 / .85) }
+.atlas[data-level="1"] .m-areas, .no-poi .m-areas { display: none }
