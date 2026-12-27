@@ -600,7 +600,9 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Augmen**
 - The monster he thinks the world needs. Spares Artemis because he believes he's Ayala's child, offers him a place in a reformed jotuun, and dies when Artemis stops him at his new temple in Athura.
-- **His word: open.** *(Claude's pick: refusal. Everyone refuses him and he can't accept a no; he also refuses to see his own guilt, where Artemis convicts himself.)*
+- **His word: ambition** (author, 27 Dec). Chasing power is what led to his downfall, and being separated from his daughter compounded it.
+  - *(Proposed, how it runs through him:)* he joined the jotuun because he needed something to be, and forced the liberation of Oricos to get his result. Quintecrakin cost him the order, Ayala and Aniketh. The war he made possible ended at his daughter's temple, by her hand.
+  - *(Proposed, in S1:)* he wakes wanting Ayala, learns she's gone, and reaches for power again: a new generation of jotuun, made his way. Artemis wants the same power, so Augmen shows him where the wanting leads. Artemis wins without taking the lesson.
 - **What he wakes to** (author, 23 Dec):
   - He wakes wanting to reunite with Ayala, already suspecting the worst: that Anteo had her killed after killing him. It's false, but he knows nothing of what happened after he died.
   - Neru'Augma tell him it's 211 ABU and the jotuun are extinct, until now. They herald him as **the last jotuun**, the only one who can bring about a new world order, under S'Afar's direction, of course.
@@ -861,6 +863,9 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Mirak may know Ayala killed Augmen, and tells Artemis only when he asks how such a man could die. The dates around Ayala's death stay blurred. Wounds limit a jotuun's body, not the magic.
 - Nobody living learns about the cub. Artemis wouldn't lie to Midori about Afina, but holds back. Azra tells him about her confession to Azlan before the final battle.
 - Tibs first told Artemis and Azra only "I'm sorry" about Midori, and the arrest story later, off screen.
+
+### Resolved (27 Dec 2026)
+- Augmen's word is ambition: chasing power led to his downfall, and losing his daughter compounded it.
 
 ### Resolved (20 Dec 2026)
 - Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
