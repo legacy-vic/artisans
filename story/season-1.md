@@ -399,17 +399,17 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
     - **Later:** it makes the war between them in later seasons hurt more, because this is the time they held.
   - **The attempt on Azra** (author, 30 Dec):
     1. **Alfor gives the order to Cyreth, and she questions it.** Both sisters helped him when he needed it most, even when he didn't deserve it. They're all on this ship because of those two, sailing away from a danger his own dynasty created. She has never openly questioned him until now. She relents when she sees his glare: she'll obey, or die as well.
-    2. **Another Inquisitor does it.** Adrien *("perhaps")* attacks Azra and throws her overboard. Cyreth rushes to her defense a little too late, and clashes blades with him. Her integrity as a knight has always been in question for the way she serves the crown, and she's had enough of it.
+    2. **Adrien does it.** He attacks Azra and throws her overboard. Cyreth rushes to her defense a little too late, and clashes blades with him. Her integrity as a knight has always been in question for the way she serves the crown, and she's had enough of it.
     3. **Vaenera hears the singing steel** and shouts for them to stop at once. Cyreth is about to best Adrien when she's stabbed in the back, in front of everyone.
     4. **Alfor betrays Adrien.** He tells Vaenera she should have him slain. She orders the ship's guard to detain him instead. Alfor and Adrien glare at each other in silence.
     5. **Vaenera runs to the ship's side, screaming for her sister.** She has the crew roll up the sails and send out boats to search the waters, then kneels beside Cyreth.
     6. **Cyreth's last words** are too vague to clue Vaenera in at once. She doesn't understand them until Azra is found.
     - **It isn't Alfor who stabs her** (author, 30 Dec): he can't kill in front of Vaenera, least of all his own people.
-      - *(Proposed: Adrien. Vaenera shouts for them to stop, and Cyreth, a knight to the last, lowers her blade for a queen. Adrien, a pirate, doesn't. It's why Alfor can tell Vaenera to have him slain: everyone saw it.)*
+      - **Adrien stabs her** (accepted by the author, 30 Dec). Vaenera shouts for them to stop, and Cyreth, a knight to the last, lowers her blade for a queen. Adrien, a former pirate, doesn't. It's why Alfor can tell Vaenera to have him slain: everyone saw it.
     - **Azra finds her own way to Phylomina** (author, 30 Dec). Nobody rescues her; Artemis finding her would be too convenient.
-      - *(Proposed)* Everyone thinks she's dead, so she could go anywhere, and she goes back to her sister. It's the clearest proof that she's learned to stay.
-      - *(Proposed)* Until then Vaenera grieves her a second time, as she did after Morowai, with Alfor there to comfort her again. Then a rumor reaches her of a woman in the city, and she asks what she always asks (wiki): is there a mole on her chin?
-      - *(Proposed)* Azra arrives before Artemis passes through on Augmen's trail, so she can still tell him about Azlan before the final battle. She stays out of Alfor's sight and goes to Vaenera around Ep 28.
+      - *(This and the next two accepted by the author, 30 Dec.)* Everyone thinks she's dead, so she could go anywhere, and she goes back to her sister. It's the clearest proof that she's learned to stay.
+      - Until then Vaenera grieves her a second time, as she did after Morowai, with Alfor there to comfort her again. Then a rumor reaches her of a woman in the city, and she asks what she always asks (wiki): is there a mole on her chin?
+      - Azra arrives before Artemis passes through on Augmen's trail, so she can still tell him about Azlan before the final battle. She stays out of Alfor's sight and goes to Vaenera around Ep 28.
     - *(Proposed)*
       - **The words:** "She didn't fall. Neither did he." Vaenera thinks she's raving about the fight. Once Azra tells her what she worked out, she knows who *he* is: their father.
       - **Medjet, reversed.** Zorina stood by while the others died, then stabbed Ayala in the back. Cyreth reveres her and never knew (wiki). Cyreth is the one who doesn't stand by, and she dies the way Ayala did.
@@ -937,7 +937,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Five gaps closed: Augmen notices the Zuul moon on Kiro's face and Kiro lies about it; Alfor told him the jotuun's enemies killed Theara; Alfor knows Kiro saved him and lets the hunt go ahead, which is what turns him; Akiyana sends him to hide in Phylomina, where Alfor also takes refuge; the mission to kill Amabi, spoiled by Azhar, is in Eps 10 and 12.
 - Alfor's word is dominion. He dies over a cup of tea after he's deposed.
 - On the voyage from Icos to Phylomina, Azra works out how Alexium died by asking questions. Alfor has tried to divide the sisters since he met Azra at High Sonham, and perhaps tries to have her killed. The sisters hold, and Azra stays.
-- Cyreth questions Alfor's order to kill Azra, then relents. Adrien (perhaps) throws Azra overboard; Cyreth fights him and is stabbed in the back. Alfor urges Vaenera to have Adrien slain, and she detains him instead. Cyreth's last words only make sense once Azra is found. Alfor isn't the one who stabs her, and Azra finds her own way to Phylomina.
+- Cyreth questions Alfor's order to kill Azra, then relents. Adrien throws Azra overboard; Cyreth fights him, lowers her blade when Vaenera shouts, and he stabs her in the back. Alfor urges Vaenera to have Adrien slain, and she detains him instead. Cyreth's last words only make sense once Azra is found. Azra finds her own way to Phylomina while Vaenera grieves her a second time, tells Artemis about Azlan when he passes through, and goes to Vaenera around Ep 28.
 - Vaenera hands Alfor the cup.
 - Six gaps closed: Alfor blames Kiro for the attack on the gang; the Talvos die because they're outside his control, not from hatred; he killed Alexium for the bloodline he now needs; he lets the war in Stade run; his talk with Artemis comes just before Augmen arrives; he's the final threat through what he's already set in motion.
 
