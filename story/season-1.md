@@ -410,7 +410,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
       - *(This and the next two accepted by the author, 30 Dec.)* Everyone thinks she's dead, so she could go anywhere, and she goes back to her sister. It's the clearest proof that she's learned to stay.
       - Until then Vaenera grieves her a second time, as she did after Morowai, with Alfor there to comfort her again. Then a rumor reaches her of a woman in the city, and she asks what she always asks (wiki): is there a mole on her chin?
       - Azra arrives before Artemis passes through on Augmen's trail, so she can still tell him about Azlan before the final battle. She stays out of Alfor's sight and goes to Vaenera around Ep 28.
-    - *(Proposed)*
+    - **Around the scene** (Claude's proposals, accepted by the author, 30 Dec):
       - **The words:** "She didn't fall. Neither did he." Vaenera thinks she's raving about the fight. Once Azra tells her what she worked out, she knows who *he* is: their father.
       - **Medjet, reversed.** Zorina stood by while the others died, then stabbed Ayala in the back. Cyreth reveres her and never knew (wiki). Cyreth is the one who doesn't stand by, and she dies the way Ayala did.
       - **Adrien is the loose end.** He relied on Cyreth as the one who'd always do exactly what was asked (wiki). Detained and disowned, he has no reason left to keep Alfor's secrets: how Alexium died, and who had Theara killed. Kiro, who trusts him, is hiding in the same city.
@@ -428,7 +428,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **The Hand, one by one** *(proposed)*:
   - **Why High Sonham was exposed:** the Hand was out on Alfor's country-wide manhunt for Augmen ("he trusts his country-wide manhunt"). They come back to a broken High Sonham, a fled king, and a traitor in Kiro.
   - **Zorina** stays, composed and loyal on the surface, as she was after Medjet: the woman who stood by, standing by again, waiting for Alfor to fall. Alfor knows only a handful of people knew where High Sonham was. In Act V she's the one who finds Kiro in hiding and tells him the truth about Theara, turning him on Alfor: a blackmailer playing her last card, using the boy she almost killed.
-  - **Adrien** is on the ship with Alfor and ends the voyage as Vaenera's prisoner (author, 30 Dec; see *The attempt on Azra*). ~~He leads the hunt for Kiro.~~ *(Superseded; proposed: Azhar leads it instead.)*
+  - **Adrien** is on the ship with Alfor and ends the voyage as Vaenera's prisoner (author, 30 Dec; see *The attempt on Azra*). ~~He leads the hunt for Kiro.~~ **Azhar leads it instead** (accepted by the author, 30 Dec).
   - **Akiyana** finds Kiro first, lets him go, and tells him to disappear in Phylomina. That's the "all but Akiyana": the closest thing to a choice she's made since the company. It's a debt for a later season, and a secret she now keeps from the Hand, as she kept her suspicions from Kiro.
   - **Azhar** finally gets his chance. With Kiro gone and Dismas away, the Hand needs every blade, and the hunt for Kiro is the fight Kiro always refused him. Whether he finds him can wait for Season 2.
   - **Lucien** is set by Alfor to find who gave away High Sonham. His only real bond in the Hand is Zorina. He either works it out and says nothing, or works it out and gives her up, which is how Zorina's turn comes to light in Act V.
@@ -938,6 +938,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Alfor's word is dominion. He dies over a cup of tea after he's deposed.
 - On the voyage from Icos to Phylomina, Azra works out how Alexium died by asking questions. Alfor has tried to divide the sisters since he met Azra at High Sonham, and perhaps tries to have her killed. The sisters hold, and Azra stays.
 - Cyreth questions Alfor's order to kill Azra, then relents. Adrien throws Azra overboard; Cyreth fights him, lowers her blade when Vaenera shouts, and he stabs her in the back. Alfor urges Vaenera to have Adrien slain, and she detains him instead. Cyreth's last words only make sense once Azra is found. Azra finds her own way to Phylomina while Vaenera grieves her a second time, tells Artemis about Azlan when he passes through, and goes to Vaenera around Ep 28.
+- Cyreth's last words are "She didn't fall. Neither did he." Azhar leads the hunt for Kiro. Adrien, disowned and in Vaenera's cells, has no reason left to keep Alfor's secrets about Alexium and Theara.
 - Vaenera hands Alfor the cup.
 - Six gaps closed: Alfor blames Kiro for the attack on the gang; the Talvos die because they're outside his control, not from hatred; he killed Alexium for the bloodline he now needs; he lets the war in Stade run; his talk with Artemis comes just before Augmen arrives; he's the final threat through what he's already set in motion.
 
