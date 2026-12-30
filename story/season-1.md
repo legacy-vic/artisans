@@ -274,7 +274,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 
 ### Act V: A new era (28, 30A) *(proposed)*
 - **Ep 28:** the revelations. Kiro turns against Alfor, though **not strictly because of Theara's execution** (author, 4 Dec); Alfor has already left him for dead (author, 9 Dec), and he ends S1 a rogue. The Vessel. Alfor's plans for Vaenera: **nearing his final moments, Alfor reveals her Zuul blood** (author), knowing his time is limited. He tells her in a desperate attempt to seat her on the High Throne and secure his succession, believing it must pass to someone of Zuul blood, as his grandfather Anteo wished (author, 2 Dec). All of his time spent with her now looks like heir training rather than unrelated mentorship. Alfor becomes the final threat.
-- **Ep 30A** is Artemis's half-finale: Alfor is **deposed**, **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
+  - **By now Azra already knows how Alexium died** (author, 30 Dec), from the voyage. When Alfor tells Vaenera of her blood, the sisters understand why.
+- **Ep 30A** is Artemis's half-finale: Alfor is **deposed** and dies over a cup of tea (author, 30 Dec), **Vaenera is chosen** High Queen, and the new era begins. The storylines first meet in 30A/30B (author). *(Proposed: the A and B halves bring both storylines to a close together.)*
 
 ---
 
@@ -343,7 +344,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
     - **The moon on his face** (30 Dec). Kiro wears the crescent from the Zuul sigil under his left eye, and Augmen served Anteo for ten years. Augmen notices it early, and **Kiro lies about it**. At the slip, Augmen looks at the moon again and understands.
   - *(Proposed)* Artemis goes to High Sonham because Augmen told him at the offer what he wants: Alfor, and every Zuul in power, gone. Artemis can't find Augmen, so he goes where Augmen is bound to come, and where Azra and Vaenera are. In guarding that door, he's the one who leads the monster to it: the homestead again, with Artemis this time as the one who gives the location away.
 - **The showdown** (author, 20 Dec) is chaos:
-  - Artemis has only just stayed ahead of Augmen and Kiro.
+  - Artemis has only just stayed ahead of Augmen and Kiro. There's time for one conversation with Alfor (30 Dec; see *Alfor* under Character arcs).
   - Augmen tries to kill Alfor after Alfor refuses to heed him (after the face-to-face above).
   - **Mirak tells Augmen the truth about Ayala** (author, 23 Dec, "likely"), in an attempt to give him closure. Aside from Zorina, he's the last person alive to have seen her.
     - *(To fit the final battle, where Augmen still believes Anteo killed him: Mirak tells him how* she *died, on the cliffs near Medjet at the hands of Zuul's Hand, and leaves out who killed* him*.)*
@@ -385,6 +386,17 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **Alfor survives** and seeks refuge at a ruler's capital, knowing he's unsafe there too: Karlaine fell to Augmen within a single hour.
   - **The capital is Phylomina** (author, 20 Dec). Vaenera and Azra lead him there. It has Athura's most feared navy, the citadel on the cliff, and the sea between him and Augmen, and he still knows it isn't safe. The High King takes shelter with the line his grandfather cast out (Dendrilla, Alexium). It sets up Ep 28, where he reveals Vaenera's Zuul blood in her own court, and it puts Luscena at hand for Koto's ride to Trion, also in Athura.
   - He may be a target for Zorina, but he still has loyalists in the Hand. **Dismas** could be among them.
+- **The voyage to Phylomina** (author, 30 Dec). After the escape from Augmen, Azra, Vaenera and Alfor sail from Icos.
+  - **Azra can't stop thinking.** For days, everything Alfor says doesn't sit right with her, and she starts asking questions. **She's the one who works out how Alexium died.**
+  - **Alfor has been driving a wedge between the sisters** ever since he first met Azra, at High Sonham. At some point he perhaps even tries to have her killed.
+  - **The sisters hold.** Their bond is what survives him, and Azra stays at Vaenera's side. It quietly heals something in her, because she usually leaves people behind for her own ends.
+  - *(Proposed details:)*
+    - **The slip:** his letter of condolence was the first to reach Vaenera, and Azra works out that it came too soon. With High Sonham so far away, he had to have written it before the news could reach him.
+    - **The wedge:** he uses the truth. Azra stole for a living, burned a homestead with a word, and let her sister grieve her for years. He tells Vaenera, kindly, that people like that always leave. It fails because Azra tells Vaenera all of it herself.
+    - **The attempt:** a fall overboard at night, to be taken for grief, exactly how Alexium died. Surviving it is what proves her right. *(Open: which Inquisitor.)*
+    - **Two halves:** Azra finds out *how* Alexium died; Alfor's own reveal of Vaenera's blood in Ep 28 supplies *why*. Alexium's claim was better than his, and now he needs the same bloodline he killed for.
+    - **The storeroom:** in Phylomina the sisters search what Alexium left behind, for Aethel's reply (wiki). Beside it Azra finds her own childhood toy. The man who cast her out had kept it.
+    - **Later:** it makes the war between them in later seasons hurt more, because this is the time they held.
 - **Onfroi confronts Alfor in front of everyone.** Without the secrecy of High Sonham, the High King can't hide from him anymore. Onfroi announces he's returning to Trion and **pulling Talvar out of the Union, and his allies with him.** Alfor watches him go and says nothing.
   - Then, in total privacy, he whispers to Dismas: **"Deal with the separatists,"** or words to that effect.
   - That starts **Dismas's trail of bodies, which leads to Trion** (see *What happened to Rost*, step 8, and Aila's end).
@@ -559,7 +571,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Midori in Phylomina.** Azra, who spent part of her childhood there, finds Midori first, and brings Artemis to her instead of keeping it: an amends she follows through on, landing just as the rift opens, so he can't quite thank her. Midori's first question echoes 1A's "Where's Afina?", and this time they answer it together. Midori tells them she was arrested right before the anointing: Azra learns Midori never abandoned her, and can later work out that Tibs' "she was arrested" story was a half truth. She still gives Tibs his one chance while starting to suspect him, because he pulled her out of Morowai.
   - **Koto.** Two royals who don't fit their crowns: Koto envies Azra's freedom, Azra envies Koto's belonging. Friction first (the thief who hunted Artemis; the "stuck up and spoiled" princess from Kama), then a night scene where Azra tells Koto about Phylomina before anyone else, giving Koto a thread with Vaenera's sister before the Season 2 war. The jealousy over Artemis stays unspoken on both sides.
   - **Tanzu.** Azra notices early that Tanzu is a girl and says nothing: the first secret she keeps *for* someone rather than *from* them, the reverse of the homestead. Koto's discovery at the period scene still lands, and Azra's quiet knowing is its own small beat. She teaches Tanzu to hunt: the kid who'll be Tanzu the Great, and the woman who wants to be a master hunter.
-  - **Alfor.** In the Ep 28 revelations Azra learns that the man she saved at High Sonham and brought to Phylomina had Alexium, the father who raised her, killed. Her wiki goal (retribution) and flaw (vengeance clouds judgement) finally have a target, and she doesn't take it: she stays with Vaenera, who is learning at the same moment that she's of Zuul blood. Alfor dies or is deposed without Azra's hand. (Amersi wants vengeance on Alfor and gets it sideways; Azra could take it and chooses not to.)
+  - **Alfor.** **Revised (author, 30 Dec):** Azra doesn't learn it in the Ep 28 revelations; she works it out herself, by asking questions on the voyage to Phylomina. The man she saved at High Sonham had Alexium, the father who raised her, killed. Her wiki goal (retribution) and flaw (vengeance clouds judgement) finally have a target, and she doesn't take it: she stays with Vaenera, through Alfor's attempts to divide them and the news of her Zuul blood. Staying is what heals (see *The voyage to Phylomina*). Alfor is deposed, and dies, without Azra's hand. (Amersi wants vengeance on Alfor and gets it sideways; Azra could take it and chooses not to.)
   - **The lodge** (rewriting old Ep 14). Keep "Don't do this." / "You know what you're doing." as Artemis being cold to someone who came to make amends, and "You haven't changed one bit…" / "…And you have?" as is. Replace the bounty-hunter lines: Artemis: "And I assume you'd come after us?" Azra: "Not anymore." Then he invites her, reluctantly. Keep her squinting at Venn as a Neru'Augma hint.
   - **The carriage crash** (old Ep 10) stays. In the ambush near Suran, Azra, driving, swerves and throws Artemis out; Neru'Augma's low-tier members find him unconscious and take him. It's why she's at the lodge crossing off a map: her fault again, so the search is part of her redemption.
   - **She goes solo between Ep 6 and Ep 8**, off screen. In Ep 8 Tibs runs his "one last score" on Artemis without his most loyal one, and notices. Weeks alone (the guy), then the dream pulls her toward Artemis, and she turns up for the Ep 10 hunt.
@@ -631,6 +643,22 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - He fails three times (Eps 6–10). His professional pride turns personal, and he **decides on his own to kill Artemis**.
 - He keeps hunting after Tibs' arrest and follows the gang to Icos. **On a bridge in Karlaine** he fights Artemis; Azlan pushes him off, he leaps down on Tibs, and **Tibs' second crossbow bolt kills him as he falls onto Tibs** (author, 20 Dec). Both die.
 - His title echoes the tirvaan that took Afina's group in Ep 1A.
+
+**Alfor**
+- The High King. Charming, detached, and untouchable for as long as High Sonham stays hidden.
+- **His word: dominion** (author, 30 Dec). He can't abide anything he can't control: the jotuun, Theara, Ayala, the Talvos. *(Proposed: Augmen reaches for power and Tibs loves what he owns; Alfor already has the power, loves none of it, and can't bear anything outside it.)*
+- **His mind barely changes; what he controls does** *(proposed)*: a feared name while Suran falls; one step ahead of everyone in Ep 14; then Kiro leaves without orders, Zorina betrays him and Karlaine falls; saved at High Sonham by people he'd use or kill; a guest in Vaenera's palace; and at the end, down to the one heir who can keep the throne in his house.
+- **Patterns** *(proposed)*:
+  - **He kills the parent and raises the child:** Theara and Kiro, Alexium and Vaenera. It echoes Tibs, who framed Midori and kept her children.
+  - **He harms by not answering:** Onfroi's letters, Suran's, Alexium's. His own father and brother never listened to him.
+  - **Someone else always holds the blade,** except once, when he poured his father's tea.
+- **Why the gang allies with him** (30 Dec). His assassins attacked them, so he blames Kiro, who really did leave without orders. It's also why he later lets Kiro be hunted: the boy is his excuse.
+- **The war in Stade** (30 Dec). He lets the succession crisis run, as he let Suran fall. It makes Augmen's accusation at High Sonham true.
+- **His talk with Artemis at High Sonham** (wiki; placed 30 Dec), just before Augmen arrives, about his father and mother. He has always wondered whether Ayala bore his father a child, and now a white-haired boy is standing in front of him. **He never says it.** *(Teases, never confirmation.)*
+- **He works to divide the sisters, and fails** (author, 30 Dec). See *The voyage to Phylomina*.
+- **He's the final threat because of what he's already set in motion** (30 Dec): Dismas, Trion and the succession.
+- **He dies with the tea** (author, 30 Dec), after he's deposed in 30A. He's offered a cup and knows what might be in it. He killed his father with Varrow's Leaf tea, Aethel died smiling, and Alfor has never known whether it meant forgiveness or defeat (wiki). Now he understands the smile.
+  - *Open:* who hands him the cup. *(Proposed: Vaenera, with no word on whether she knew what was in it. Her reign would begin the way his did.)*
 
 **Kiro**
 - The High King's ward and the youngest of his Inquisitors, with elektrokin and the Vessel's stun baton.
@@ -715,7 +743,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - Early on, Onfroi and Kota are sullen and guarded compared to other rulers (they're the first we meet). Onfroi has lost several children: his daughters married off, his sons dead in freak occurrences, and Rost missing, never found. Koto knew and loved Rost as a girl; since he vanished, her upbringing has been far more sheltered than her sisters'.
   - Koto reveals later that her brother went missing long ago, and not much comes of it for a while.
   - **Onfroi is secretly investigating** (wiki: he suspects his children's fates were no accident).
-  - **Alfor is behind it.** He has been snuffing out the Talvo line at every chance, driven by the hatred his grandfather Anteo held for the Talvos, and believes he's doing right by Anteo.
+  - **Alfor is behind it.** He has been snuffing out the Talvo line at every chance. **Revised (30 Dec):** not out of hatred inherited from Anteo; he bears Onfroi no malice (wiki). The hilltribes would follow a Talvo without any crown's leave, and Rost was uniting them, which put him outside Alfor's control.
   - **The revelation pushes Onfroi to call Alfor out publicly**, putting a massive target on his back. Koto fears for her father's life.
   - **Old idea, kept:** after being called out, Alfor sends **Dismas** to clean up the Talvo household in Trion. Koto races him there on **Luscena**, Vaenera's dra'iq, arrives too late, and finds her family butchered with Dismas waiting for her.
 - **The moors version** (chosen by the author, 4 Dec; details proposed by Claude):
@@ -890,6 +918,9 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Ep 14 is Kiro's episode, at High Sonham. It ends when he leaves to resume his hunt and prove his worth to the Hand and, above all, to Alfor. After it, his story and Artemis's run in tandem: he meets Augmen while Artemis and Azra learn of Neru'Augma.
 - Artemis and Azra only find what remains of Neru'Augma's camp. They work out the plan to raise Augmen first, from Azra's knowledge of the name and dealings and Artemis's of Augmen through Mirak; the camp tells them it succeeded.
 - Five gaps closed: Augmen notices the Zuul moon on Kiro's face and Kiro lies about it; Alfor told him the jotuun's enemies killed Theara; Alfor knows Kiro saved him and lets the hunt go ahead, which is what turns him; Akiyana sends him to hide in Phylomina, where Alfor also takes refuge; the mission to kill Amabi, spoiled by Azhar, is in Eps 10 and 12.
+- Alfor's word is dominion. He dies over a cup of tea after he's deposed.
+- On the voyage from Icos to Phylomina, Azra works out how Alexium died by asking questions. Alfor has tried to divide the sisters since he met Azra at High Sonham, and perhaps tries to have her killed. The sisters hold, and Azra stays.
+- Six gaps closed: Alfor blames Kiro for the attack on the gang; the Talvos die because they're outside his control, not from hatred; he killed Alexium for the bloodline he now needs; he lets the war in Stade run; his talk with Artemis comes just before Augmen arrives; he's the final threat through what he's already set in motion.
 
 ### Resolved (20 Dec 2026)
 - Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
@@ -898,7 +929,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - After High Sonham: Kiro, alone against the Hand, flees into hiding. Alfor takes refuge at a ruler's capital, knowing he's unsafe anywhere. Onfroi confronts him publicly and leaves for Trion, pulling out of the Union with his allies; Alfor says nothing, then privately tells Dismas to deal with the separatists, and Dismas's trail of bodies leads to Trion.
 - Alfor takes refuge in Phylomina. Dismas's trail kills the Crannochs, Suran's allies, the Ermsburrys and a Morgari chief; Onfroi has other allies who survive. Dismas survives Trion.
 - Azra told the gang about the homestead before Artemis's promise, and hid it to keep him. Her S1 redemption beat: she tells Azlan the tip was hers. The Cerulean Dream pays off in S2 on Cerulea, a blue moon. Pirates burned Morowai, but Azra blames a man who patrolled Orsenan waters. Her wiki goal stays; goals aren't themes.
-- Azra's open points, all as Claude proposed: she finds Midori in Phylomina and brings Artemis to her; a Koto friendship of two misfit royals; she keeps Tanzu's secret and teaches her to hunt; she learns in Ep 28 that Alfor had Alexium killed and doesn't take revenge; the lodge scene is rewritten ("Not anymore."); the carriage crash stays as how Neru'Augma take Artemis; she goes solo between Ep 6 and Ep 8.
+- Azra's open points, all as Claude proposed: she finds Midori in Phylomina and brings Artemis to her; a Koto friendship of two misfit royals; she keeps Tanzu's secret and teaches her to hunt; she learns that Alfor had Alexium killed and doesn't take revenge (revised 30 Dec: she works it out herself on the voyage to Phylomina); the lodge scene is rewritten ("Not anymore."); the carriage crash stays as how Neru'Augma take Artemis; she goes solo between Ep 6 and Ep 8.
 - Old Ep 12's "200 years ago" came from the old timescale; the new timescale already makes the jotuun ancient history, and the line changes in the revision.
 
 ## Continuity flags (between the episodes and the wiki)
