@@ -390,13 +390,25 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Azra can't stop thinking.** For days, everything Alfor says doesn't sit right with her, and she starts asking questions. **She's the one who works out how Alexium died.**
   - **Alfor has been driving a wedge between the sisters** ever since he first met Azra, at High Sonham. At some point he perhaps even tries to have her killed.
   - **The sisters hold.** Their bond is what survives him, and Azra stays at Vaenera's side. It quietly heals something in her, because she usually leaves people behind for her own ends.
-  - *(Proposed details:)*
+  - **The details** (Claude's proposals, accepted by the author, 30 Dec):
     - **The slip:** his letter of condolence was the first to reach Vaenera, and Azra works out that it came too soon. With High Sonham so far away, he had to have written it before the news could reach him.
     - **The wedge:** he uses the truth. Azra stole for a living, burned a homestead with a word, and let her sister grieve her for years. He tells Vaenera, kindly, that people like that always leave. It fails because Azra tells Vaenera all of it herself.
-    - **The attempt:** a fall overboard at night, to be taken for grief, exactly how Alexium died. Surviving it is what proves her right. *(Open: which Inquisitor.)*
+    - **The attempt:** a fall overboard at night, to be taken for grief, exactly how Alexium died. It goes wrong in front of everyone (see *The attempt on Azra*).
     - **Two halves:** Azra finds out *how* Alexium died; Alfor's own reveal of Vaenera's blood in Ep 28 supplies *why*. Alexium's claim was better than his, and now he needs the same bloodline he killed for.
     - **The storeroom:** in Phylomina the sisters search what Alexium left behind, for Aethel's reply (wiki). Beside it Azra finds her own childhood toy. The man who cast her out had kept it.
     - **Later:** it makes the war between them in later seasons hurt more, because this is the time they held.
+  - **The attempt on Azra** (author, 30 Dec):
+    1. **Alfor gives the order to Cyreth, and she questions it.** Both sisters helped him when he needed it most, even when he didn't deserve it. They're all on this ship because of those two, sailing away from a danger his own dynasty created. She has never openly questioned him until now. She relents when she sees his glare: she'll obey, or die as well.
+    2. **Another Inquisitor does it.** Adrien *("perhaps")* attacks Azra and throws her overboard. Cyreth rushes to her defense a little too late, and clashes blades with him. Her integrity as a knight has always been in question for the way she serves the crown, and she's had enough of it.
+    3. **Vaenera hears the singing steel** and shouts for them to stop at once. Cyreth is about to best Adrien when she's stabbed in the back, in front of everyone.
+    4. **Alfor betrays Adrien.** He tells Vaenera she should have him slain. She orders the ship's guard to detain him instead. Alfor and Adrien glare at each other in silence.
+    5. **Vaenera runs to the ship's side, screaming for her sister.** She has the crew roll up the sails and send out boats to search the waters, then kneels beside Cyreth.
+    6. **Cyreth's last words** are too vague to clue Vaenera in at once. She doesn't understand them until Azra is found.
+    - *Open:* who stabs Cyreth, and when and where Azra is found.
+    - *(Proposed)*
+      - **The words:** "She didn't fall. Neither did he." Vaenera thinks she's raving about the fight. Once Azra tells her what she worked out, she knows who *he* is: their father.
+      - **Medjet, reversed.** Zorina stood by while the others died, then stabbed Ayala in the back. Cyreth reveres her and never knew (wiki). Cyreth is the one who doesn't stand by, and she dies the way Ayala did.
+      - **Adrien is the loose end.** He relied on Cyreth as the one who'd always do exactly what was asked (wiki). Detained and disowned, he has no reason left to keep Alfor's secrets: how Alexium died, and who had Theara killed. Kiro, who trusts him, is hiding in the same city.
 - **Onfroi confronts Alfor in front of everyone.** Without the secrecy of High Sonham, the High King can't hide from him anymore. Onfroi announces he's returning to Trion and **pulling Talvar out of the Union, and his allies with him.** Alfor watches him go and says nothing.
   - Then, in total privacy, he whispers to Dismas: **"Deal with the separatists,"** or words to that effect.
   - That starts **Dismas's trail of bodies, which leads to Trion** (see *What happened to Rost*, step 8, and Aila's end).
@@ -411,11 +423,11 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **The Hand, one by one** *(proposed)*:
   - **Why High Sonham was exposed:** the Hand was out on Alfor's country-wide manhunt for Augmen ("he trusts his country-wide manhunt"). They come back to a broken High Sonham, a fled king, and a traitor in Kiro.
   - **Zorina** stays, composed and loyal on the surface, as she was after Medjet: the woman who stood by, standing by again, waiting for Alfor to fall. Alfor knows only a handful of people knew where High Sonham was. In Act V she's the one who finds Kiro in hiding and tells him the truth about Theara, turning him on Alfor: a blackmailer playing her last card, using the boy she almost killed.
-  - **Adrien** leads the hunt for Kiro. Kiro trusts him most, and Adrien has told himself for years that he doesn't care. Now he has to prove it.
+  - **Adrien** is on the ship with Alfor and ends the voyage as Vaenera's prisoner (author, 30 Dec; see *The attempt on Azra*). ~~He leads the hunt for Kiro.~~ *(Superseded; proposed: Azhar leads it instead.)*
   - **Akiyana** finds Kiro first, lets him go, and tells him to disappear in Phylomina. That's the "all but Akiyana": the closest thing to a choice she's made since the company. It's a debt for a later season, and a secret she now keeps from the Hand, as she kept her suspicions from Kiro.
   - **Azhar** finally gets his chance. With Kiro gone and Dismas away, the Hand needs every blade, and the hunt for Kiro is the fight Kiro always refused him. Whether he finds him can wait for Season 2.
   - **Lucien** is set by Alfor to find who gave away High Sonham. His only real bond in the Hand is Zorina. He either works it out and says nothing, or works it out and gives her up, which is how Zorina's turn comes to light in Act V.
-  - **Cyreth** keeps her oath and stays at Alfor's side. Her home principality, Karlem, was just leveled with Karlaine, by a man the crown couldn't stop, and the order Dismas carries out is exactly the kind of butchery she trained as a knight to stand against. She doesn't question it. Seed for Season 2.
+  - **Cyreth** stays at Alfor's side after High Sonham, and **dies on the voyage to Phylomina, defending Azra** (author, 30 Dec). Her home principality, Karlem, was just leveled with Karlaine, by a man the crown couldn't stop. She questions Alfor openly for the first time, and in the end she keeps the knight's code over the oath. *(Replaces "She doesn't question it. Seed for Season 2.")*
   - **Dismas** gets the best kills of his life: a king's licence to murder rulers. Trion is where he meets Koto, the last of a slaughtered house like himself, and where Aila dies.
     - **He survives Trion** (author, 20 Dec). *(Proposed:)* Wounded, and without the answer he was waiting there for. When Alfor is deposed in 30A, the man who held his leash is gone, and with the Hand falling apart nothing stops him touching the Inquisitors who got to him. Koto and Amersi both have unfinished business with him in Season 2.
 
@@ -658,7 +670,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - **He works to divide the sisters, and fails** (author, 30 Dec). See *The voyage to Phylomina*.
 - **He's the final threat because of what he's already set in motion** (30 Dec): Dismas, Trion and the succession.
 - **He dies with the tea** (author, 30 Dec), after he's deposed in 30A. He's offered a cup and knows what might be in it. He killed his father with Varrow's Leaf tea, Aethel died smiling, and Alfor has never known whether it meant forgiveness or defeat (wiki). Now he understands the smile.
-  - *Open:* who hands him the cup. *(Proposed: Vaenera, with no word on whether she knew what was in it. Her reign would begin the way his did.)*
+  - **Vaenera hands him the cup** (author, 30 Dec). *(It's never confirmed whether she knew what was in it. Her reign begins the way his did.)*
 
 **Kiro**
 - The High King's ward and the youngest of his Inquisitors, with elektrokin and the Vessel's stun baton.
@@ -920,6 +932,8 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 - Five gaps closed: Augmen notices the Zuul moon on Kiro's face and Kiro lies about it; Alfor told him the jotuun's enemies killed Theara; Alfor knows Kiro saved him and lets the hunt go ahead, which is what turns him; Akiyana sends him to hide in Phylomina, where Alfor also takes refuge; the mission to kill Amabi, spoiled by Azhar, is in Eps 10 and 12.
 - Alfor's word is dominion. He dies over a cup of tea after he's deposed.
 - On the voyage from Icos to Phylomina, Azra works out how Alexium died by asking questions. Alfor has tried to divide the sisters since he met Azra at High Sonham, and perhaps tries to have her killed. The sisters hold, and Azra stays.
+- Cyreth questions Alfor's order to kill Azra, then relents. Adrien (perhaps) throws Azra overboard; Cyreth fights him and is stabbed in the back. Alfor urges Vaenera to have Adrien slain, and she detains him instead. Cyreth's last words only make sense once Azra is found.
+- Vaenera hands Alfor the cup.
 - Six gaps closed: Alfor blames Kiro for the attack on the gang; the Talvos die because they're outside his control, not from hatred; he killed Alexium for the bloodline he now needs; he lets the war in Stade run; his talk with Artemis comes just before Augmen arrives; he's the final threat through what he's already set in motion.
 
 ### Resolved (20 Dec 2026)
