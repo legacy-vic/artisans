@@ -216,9 +216,11 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 - **It's Kiro's episode, set at High Sonham** (author, 30 Dec). It introduces Alfor and all the Inquisitors: how they treat one another, tidbits of each one's past, and the rivalry between Kiro and Azhar.
   - **It ends when Kiro leaves to resume his hunt**, to prove his worth to the other members of the Hand but, more importantly, to Alfor (author, 30 Dec). He goes alone and doesn't tell the others. It's his first act outside his orders, and he does it out of loyalty.
 - **Afterward, Kiro's story and Artemis's run in tandem** through the following episodes (author, 30 Dec): Kiro first meets **Augmen**, while Artemis and Azra learn of **Neru'Augma**.
-  - *(Proposed)* Cut the two against each other. Artemis and Azra piece together that Neru'Augma means to raise a dead man, while Kiro is already sitting across from him and doesn't know who he is. The audience puts it together before either side does.
-  - *(Flag)* At the lodge, at the end of Ep 10, Azra already explains what she knows of Neru'Augma. *(Proposed: there she knows a name and that they take people; what they learn here is what it's all for: Augmen.)*
-  - *(Flag)* Augmen has burned Neru'Augma's camp before Kiro finds him at Demeia. *(Proposed: so what Artemis and Azra find is the ashes, and the question of who did it.)*
+  - **Artemis and Azra only find what remains of the camp** (author, 30 Dec). Augmen has already burned it.
+    1. **They piece it together first.** Azra knows the name and has some idea of their dealings. Artemis gives her the context she's missing, because Mirak told him about Augmen. Between them they work out that Neru'Augma mean to bring him back.
+    2. **Then they find the camp.** Only when they see it does the dread set in: **they succeeded.**
+  - *(Fits what's there: at the lodge, at the end of Ep 10, Azra explains what she knows of them, which is the name and some of their dealings, not the purpose. Mirak's cautionary tale is how Artemis knows who Augmen was.)*
+  - *(Proposed)* Cut it against Kiro at Demeia, sitting across from a cloaked man he can't name. The audience knows who he is as soon as Artemis and Azra do, and Kiro doesn't.
 - **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
 - *(Proposed)* contents:
   - **High Sonham:** the recluse High King, about sixty-six (wiki), infertile and heirless.
@@ -886,6 +888,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ### Resolved (30 Dec 2026)
 - Kiro's word is loyalty.
 - Ep 14 is Kiro's episode, at High Sonham. It ends when he leaves to resume his hunt and prove his worth to the Hand and, above all, to Alfor. After it, his story and Artemis's run in tandem: he meets Augmen while Artemis and Azra learn of Neru'Augma.
+- Artemis and Azra only find what remains of Neru'Augma's camp. They work out the plan to raise Augmen first, from Azra's knowledge of the name and dealings and Artemis's of Augmen through Mirak; the camp tells them it succeeded.
 - Five gaps closed: Augmen notices the Zuul moon on Kiro's face and Kiro lies about it; Alfor told him the jotuun's enemies killed Theara; Alfor knows Kiro saved him and lets the hunt go ahead, which is what turns him; Akiyana sends him to hide in Phylomina, where Alfor also takes refuge; the mission to kill Amabi, spoiled by Azhar, is in Eps 10 and 12.
 
 ### Resolved (20 Dec 2026)
