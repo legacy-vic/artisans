@@ -9,7 +9,7 @@
 - **Season 1 has 30 episodes and two storylines.**
 - **Eps 1 and 30 are both split in half.** Artemis has **1A** and **30A**. The B halves belong to the other storyline and are separate from Artemis's events.
 - **In between, Artemis's storyline takes the even-numbered episodes**, 2 through 28. Some of them are told from another character's point of view; Ep 6 is Azra's.
-- **Viewpoint characters** (author): only three get episodes of their own in Artemis's S1: **Artemis, Azra and Kiro**, largely because each plays a role in a specific storyline to come. *(Proposed, revised 4 Dec: Kiro's episode is his apprenticeship to Augmen in Act III, ending at the Temple of Isi; Ep 14 "Ab Ovo" stays Alfor's. See* Kiro *under Character arcs.)*
+- **Viewpoint characters** (author): only three get episodes of their own in Artemis's S1: **Artemis, Azra and Kiro**, largely because each plays a role in a specific storyline to come. **Kiro's episode is Ep 14** (author, 30 Dec): High Sonham through his eyes, ending as he leaves to resume his hunt. It replaces the 4 Dec proposal to move it to his apprenticeship. See *Kiro* under Character arcs.
 - **Shape of the narrative** (author): it begins narrow in focus and broadens as the season nears the end, then narrows back down for the finale, much like *A Song of Ice and Fire*.
   - *(Proposed mapping)* Narrow: Acts I–II (Artemis and the gang, one region at a time). Broad: Acts III–IV (Phylomina, the Stadian Succession Crisis, Augmen's campaign across Icos, High Sonham, Azlan in the war). Narrow again: Act V and 30A (Artemis and Augmen at the temple in Athura, then Alfor and the throne).
   - **30A is one of the 15 episode slots** (author), not a 16th.
@@ -152,7 +152,7 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - Artemis's recklessness nearly gets them thrown out of the hunters' lodge. **Azra** steps in with gear and offers a hunt.
   - **Azra hasn't formally joined them** (author). Originally she was merely accompanying them for a short while. In the revision she's **actively looking for Artemis to make amends because of her dream** (the Cerulean Dream). He's hesitant and very resistant at first but warms up to the idea over the day he spends with her. They're still not on particularly good terms because of what she's done in the past.
   - They track a flying predator. Artemis provokes it, and they end up trapped in an ancient underground complex full of dead sacred yris and old victims. Azlan is sure they are walking to their deaths.
-- **Kiro first crosses paths with the gang in Suran.** *(Proposed: Amabi fled the High King, so an Inquisitor sent to Suran after him could explain Kiro being there.)*
+- **Kiro first crosses paths with the gang in Suran.** He's there to assassinate **Amabi, "the Tinkerer"** (author). It's only a glimpse: he's searching for Amabi, no one speaks, and the gang don't know what they saw.
 - **Amari:** his third failure. He is done with Artemis's games and **decides on his own to kill him**, though he was never hired to.
 - **End:** the two halves are still apart but heading for the same place, and their separate aims merge into one effort.
 
@@ -204,6 +204,8 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
   - The Savvad court in **Orsena** (Hypatina Palace) delays its help for an "esteemed guest." Amersi confesses his feelings.
   - A swordsman in a blue kimono recognises Koto. Proposed: Kendo Burinkan.
 - **Kiro and Zuul's Hand attack the gang in Orsena.**
+  - **The target is Amabi** (author). Kiro sees the gang with him in Orsena, and strikes on the road from Orsena to Demeia. He opens with lightning and nearly kills Amabi. **Azhar** cuts in to make the kill himself, which gives Mirak and Artemis the opening to defend Amabi and drive both Inquisitors off.
+  - They retreat to High Sonham, now aware of two more jotuun whose names they don't know. Azhar spoiled it, and Kiro takes the blame on himself.
 - **The battle at Demeia** (author, 9 Dec): on the road to **Demeia**, Artemis and **Mirak** fight the Inquisitors at the town's temple. It's where Kiro first encounters jotuun. (Wiki: Demeia's jotuun temple is the **Temple of Yolotl**, raised in 135 ABU to shelter refugees and jotuun during the Crisis in Anklan; Demeia's people still worship there, to gods of their own.)
 - Proposed: the "esteemed guest" is Kiro, or the Hand's cover for being in Orsena.
 - **Pending the author's beats.**
@@ -211,12 +213,18 @@ White-haired orphans with nothing to their names start out in the slums of Kama 
 **Ep 14. "Ab Ovo"** *(title may change; WIP in Notion; **moved from Ep 12**)*
 - **Why the swap** (author): Ab Ovo and Strangers & Foes may swap places narratively. Kiro attacking the gang has to come before his episode at High Sonham, so we're introduced to both Kiro and Alfor when viewer intrigue for them both is high: the gang is actively talking about the High King in the Orsena episode and is attacked by his assassins not long after.
 - It was first meant as a flashback to Artemis's youth, which 1A now covers, so it is **refocused on Alfor and those around him** (author).
+- **It's Kiro's episode, set at High Sonham** (author, 30 Dec). It introduces Alfor and all the Inquisitors: how they treat one another, tidbits of each one's past, and the rivalry between Kiro and Azhar.
+  - **It ends when Kiro leaves to resume his hunt**, to prove his worth to the other members of the Hand but, more importantly, to Alfor (author, 30 Dec). He goes alone and doesn't tell the others. It's his first act outside his orders, and he does it out of loyalty.
+- **Afterward, Kiro's story and Artemis's run in tandem** through the following episodes (author, 30 Dec): Kiro first meets **Augmen**, while Artemis and Azra learn of **Neru'Augma**.
+  - *(Proposed)* Cut the two against each other. Artemis and Azra piece together that Neru'Augma means to raise a dead man, while Kiro is already sitting across from him and doesn't know who he is. The audience puts it together before either side does.
+  - *(Flag)* At the lodge, at the end of Ep 10, Azra already explains what she knows of Neru'Augma. *(Proposed: there she knows a name and that they take people; what they learn here is what it's all for: Augmen.)*
+  - *(Flag)* Augmen has burned Neru'Augma's camp before Kiro finds him at Demeia. *(Proposed: so what Artemis and Azra find is the ashes, and the question of who did it.)*
 - **Alfor, and by extension Kiro, get a recurring plotline** that starts in this episode (author).
 - *(Proposed)* contents:
-  - **High Sonham:** the recluse High King at 78, infertile and heirless.
+  - **High Sonham:** the recluse High King, about sixty-six (wiki), infertile and heirless.
   - **Zuul's Hand:** the seven, including Akiyana. Kiro reports back on the gang after the Orsena attack.
   - Alfor's secret projects: **the Vessel**; his interest in Vaenera, learned from Dendrilla's letter; Amabi, the inventor who knows too much.
-  - Alfor weighs what Kiro learned in Orsena and sends him back out.
+  - ~~Alfor weighs what Kiro learned in Orsena and sends him back out.~~ *(Superseded 30 Dec: Kiro leaves on his own.)*
   - **Theara dies before Kiro is introduced in the story at all** (author, 4 Dec), while he was still young and not yet being trained as an Inquisitor.
 
 ### Act III: The rising storm (16, 18, 20) *(proposed)*
@@ -330,6 +338,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **How Augmen tracks Artemis.** He knows a forbidden art from his visits to the jotuun temples that may let him sense nearby jotuun. He's also tan'we, like Artemis, so he's a skilled tracker. He knows where they go until they enter a city, and he doesn't need to follow them inside: it's enough to know they're there and that they don't know he's tracking them.
   - **Kiro is with him.** Kiro knows restraint, so while they track Artemis through Icos he doesn't just attack. Augmen commends this regularly: praise that was "something my own master refused to do."
   - **Kiro's slip.** Augmen has never faced the Inquisitors, so he doesn't know he's travelling with one. On the road Kiro says: "This road... He's heading to High Sonham?" Augmen slowly turns his head. *He knew all along, and said nothing?* Augmen has little patience for anyone who toys with him; he learned that lesson with Anteo.
+    - **The moon on his face** (30 Dec). Kiro wears the crescent from the Zuul sigil under his left eye, and Augmen served Anteo for ten years. Augmen notices it early, and **Kiro lies about it**. At the slip, Augmen looks at the moon again and understands.
   - *(Proposed)* Artemis goes to High Sonham because Augmen told him at the offer what he wants: Alfor, and every Zuul in power, gone. Artemis can't find Augmen, so he goes where Augmen is bound to come, and where Azra and Vaenera are. In guarding that door, he's the one who leads the monster to it: the homestead again, with Artemis this time as the one who gives the location away.
 - **The showdown** (author, 20 Dec) is chaos:
   - Artemis has only just stayed ahead of Augmen and Kiro.
@@ -349,6 +358,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
     - Artemis could still crawl after him, and chooses not to: Mirak is dying. He missed Azlan's last moments and arrived to a lit pyre; he won't miss Mirak's. For a man who only acts for his own people, staying is the one choice that's fully in character.
     - Then the hunter becomes the hunted: Augmen tracked Artemis across Icos, and now Artemis, tan'we too, tracks Augmen to Athura for the final battle.
     - Kiro survives as the one Augmen left for dead. He arrived with Augmen, so the Hand treat him as a traitor even though he just saved the king, and leave him for dead too, all but Akiyana. Both abandonments in one place.
+    - **Alfor knows Kiro saved him** (30 Dec). So do Azra and Vaenera, who led him away. He lets the hunt go ahead regardless.
 - **Azlan's death, before or after High Sonham** (author: unsure). Once Azlan is dead, Artemis stops wasting time on words; his motive is to kill Augmen.
   - **Settled (author, 16 Dec): before.** Azlan dies when Augmen levels Karlaine, while Artemis is away with Mirak; Artemis returns to a lit pyre at Stade. *(Proposed order now: Augmen's offer (Artemis listens) → Artemis goes to Mirak → Karlaine is leveled and Azlan dies → Artemis misses the pyre → Zorina arrives → High Sonham, Mirak dies → the final battle. Artemis's talking ends at Karlaine, so whatever he says to Augmen at High Sonham is no longer a negotiation.)*
 - **The final battle** (author): after leaving Icos, Artemis is forced to **track Augmen down**. Augmen has ventured into Athuran borders to **erect his own temple**, where he would train the first generation of jotuun under a new dogma. The battle is there.
@@ -369,6 +379,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 ## After High Sonham: Alfor and the Hand
 (Author, 20 Dec, unless marked proposed.)
 - **Kiro** is left alone to face the Hand, and he knows he can't. His only option is to **flee and go into hiding**.
+  - **He hides in Phylomina** (30 Dec). Akiyana, who once fought as a slave in Phylomina's pits, sends him there to disappear. Alfor takes refuge in the same city, so the king and the ward he abandoned are within reach of each other for Ep 28, and neither knows it.
 - **Alfor survives** and seeks refuge at a ruler's capital, knowing he's unsafe there too: Karlaine fell to Augmen within a single hour.
   - **The capital is Phylomina** (author, 20 Dec). Vaenera and Azra lead him there. It has Athura's most feared navy, the citadel on the cliff, and the sea between him and Augmen, and he still knows it isn't safe. The High King takes shelter with the line his grandfather cast out (Dendrilla, Alexium). It sets up Ep 28, where he reveals Vaenera's Zuul blood in her own court, and it puts Luscena at hand for Koto's ride to Trion, also in Athura.
   - He may be a target for Zorina, but he still has loyalists in the Hand. **Dismas** could be among them.
@@ -387,7 +398,7 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **Why High Sonham was exposed:** the Hand was out on Alfor's country-wide manhunt for Augmen ("he trusts his country-wide manhunt"). They come back to a broken High Sonham, a fled king, and a traitor in Kiro.
   - **Zorina** stays, composed and loyal on the surface, as she was after Medjet: the woman who stood by, standing by again, waiting for Alfor to fall. Alfor knows only a handful of people knew where High Sonham was. In Act V she's the one who finds Kiro in hiding and tells him the truth about Theara, turning him on Alfor: a blackmailer playing her last card, using the boy she almost killed.
   - **Adrien** leads the hunt for Kiro. Kiro trusts him most, and Adrien has told himself for years that he doesn't care. Now he has to prove it.
-  - **Akiyana** finds Kiro first, and lets him go. That's the "all but Akiyana": the closest thing to a choice she's made since the company. It's a debt for a later season, and a secret she now keeps from the Hand, as she kept her suspicions from Kiro.
+  - **Akiyana** finds Kiro first, lets him go, and tells him to disappear in Phylomina. That's the "all but Akiyana": the closest thing to a choice she's made since the company. It's a debt for a later season, and a secret she now keeps from the Hand, as she kept her suspicions from Kiro.
   - **Azhar** finally gets his chance. With Kiro gone and Dismas away, the Hand needs every blade, and the hunt for Kiro is the fight Kiro always refused him. Whether he finds him can wait for Season 2.
   - **Lucien** is set by Alfor to find who gave away High Sonham. His only real bond in the Hand is Zorina. He either works it out and says nothing, or works it out and gives her up, which is how Zorina's turn comes to light in Act V.
   - **Cyreth** keeps her oath and stays at Alfor's side. Her home principality, Karlem, was just leveled with Karlaine, by a man the crown couldn't stop, and the order Dismas carries out is exactly the kind of butchery she trained as a knight to stand against. She doesn't question it. Seed for Season 2.
@@ -621,8 +632,13 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 **Kiro**
 - The High King's ward and the youngest of his Inquisitors, with elektrokin and the Vessel's stun baton.
+- **His word: loyalty** (author, 30 Dec). He's branded a traitor for the most loyal thing he ever does.
+  - *(Proposed, how it runs through him:)* he goes off alone out of loyalty, learns from Augmen to be more use to Alfor, and stops the killing blow. By the end he has given it to two masters and been left for dead by both, and he's a rogue who belongs to no one.
+  - *(Proposed)* It sets him apart from Augmen, whose word is ambition: Augmen wants power for himself, Kiro wants it to be of use to someone.
+- **What he was told about Theara** (30 Dec): Alfor told him the jotuun's enemies killed her, and that he arrived too late to save her. Adrien knows better and is under orders not to say so (wiki).
+- **What turns him** (30 Dec): Alfor knows Kiro saved his life and lets the Hand hunt him anyway. Zorina's truth about Theara only confirms it, so it isn't strictly because of her execution.
 - He meets the gang in Suran (Ep 10) and attacks them in Orsena (Ep 12), returns to Alfor at High Sonham (Ep 14), falls in with Augmen in Act III, and is abandoned by both Augmen and Alfor. **By the end of S1 he is a rogue** (author, 9 Dec).
-- He turns on Alfor in Act V, **not strictly because of Theara's execution** (author, 4 Dec): Theara died before he's introduced, when he was still young and not yet in training as an Inquisitor. *Open:* what does turn him.
+- He turns on Alfor in Act V, **not strictly because of Theara's execution** (author, 4 Dec): Theara died before he's introduced, when he was still young and not yet in training as an Inquisitor. **Settled (30 Dec):** Alfor letting the hunt go ahead (see *What turns him* above).
 - Proposed: he is the "reflection of yourself" from Abasse's prophecy, an orphan who was molded the way Tibs tried to mold Artemis.
 - **Revised (author, 20 Dec):** after Orsena Kiro returns to Demeia to reclaim his lost honour with Alfor and the Hand, and in hunting Artemis he finds Augmen in the Temple of Yolotl. Augmen takes advantage of his eagerness to prove himself and names him his apprentice, until he no longer sees use in him. Kiro is still with Augmen when they track Artemis to High Sonham; his slip on the road and his saving Alfor there end it (see *The road to High Sonham* and *The showdown*). Where the older notes below put the break at the Temple of Isi, or Kiro alone in Act IV, this overrides them. *(Proposed: at Isi Augmen chooses Artemis, Artemis refuses, so Augmen keeps Kiro; Kiro has watched his teacher prefer his rival and stays anyway.)*
 - **His S1 arc** (author, 9 Dec):
@@ -646,13 +662,13 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
   - **What turns him** *(proposed; flag, 20 Dec: "Ask your king how" assumes Augmen knows Kiro serves Alfor, which he doesn't until the slip, so the line moves to after it or goes; the author's 9 Dec arc makes the abandonment the break, and this the reason)*: Augmen recognizes elektrokin as jotuun-taught: "Who taught you this? The Zuuls kill jotuun. Your teacher is dead, isn't she? Ask your king how." Kiro doesn't believe it. Late in the season **Zorina**, who led Theara's execution and nearly killed Kiro as a child, turns on Alfor and can confirm it. Augmen plants the doubt; Zorina proves it; it breaks him in Ep 28. He turns not strictly because of Theara's death, but because Alfor lied to him about it his whole life.
   - **Five face-offs with Artemis:**
     1. **Suran (Ep 10):** they cross paths without a real fight. The white-haired boy marked by death and the white-eyed boy with the crescent mark notice each other.
-    2. **Orsena (Ep 12):** Artemis's new kinmatter (Mirak) against Kiro's crude elektrokin (Theara). Both learned from a jotuun-line teacher; both are orphans shaped by a father figure (Tibs, Alfor). Kiro wins or draws, and still counts it a failure.
+    2. **Orsena (Ep 12):** Artemis's new kinmatter (Mirak) against Kiro's crude elektrokin (Theara). Both learned from a jotuun-line teacher; both are orphans shaped by a father figure (Tibs, Alfor). Kiro nearly kills Amabi before Azhar cuts in, and counts it as his own failure.
     3. **The Temple of Isi (Act III):** Artemis tracks Kiro because of Augmen's dirty work, ideally something that hurts people Artemis knows. Augmen is there, sees Artemis, and drops Kiro in front of his rival. **Merged with Augmen's offer scene** ("we're all pawns"), which already sits in Icos before High Sonham: Augmen's first meeting with Artemis, his offer, and Kiro watching his second teacher choose Artemis.
     4. **Act IV** *(revised 9 Dec; proposed)*: abandoned by both teachers, Kiro is no one's man. If he crosses the gang now it's on his own terms, sometimes in the way, sometimes useful. Only he knows Augmen offered Artemis what he once offered him.
     5. **Ep 28 and after** *(proposed)*: the truth about Theara (Zorina) gives his abandonment a reason. He ends the season a rogue, owing nothing to Alfor, Augmen or the gang. The last exchange with Artemis admits they were the same boy, and leaves the rivalry open for S2.
   - **Kiro and Azra:** Tibs held up an idealized Artemis over loyal Azra; Augmen picks Artemis over Kiro. Both were passed over for him, and could recognize it in each other in Act IV.
   - **Abasse's "reflection of yourself"** becomes literal: the same teacher, the same offer, a different answer.
-  - **His viewpoint episode** moves from Ep 14 to the apprenticeship in Act III: Kiro following Augmen from temple to temple, ending when Artemis walks into the Temple of Isi. Same shape as Azra's Ep 6. Ep 14 stays focused on Alfor at High Sonham.
+  - ~~**His viewpoint episode** moves from Ep 14 to the apprenticeship in Act III.~~ *(Superseded 30 Dec: Ep 14 at High Sonham is his episode; the apprenticeship runs in tandem with Artemis's story in the episodes after it.)*
   - **Cost:** room in Eps 16–28, already tight. If needed, the apprenticeship fits inside the Kiro episode and the Isi scene alone.
 
 **Koto**
@@ -866,6 +882,11 @@ The author's old strategy notes, summarized. Placement against the acts is *(pro
 
 ### Resolved (27 Dec 2026)
 - Augmen's word is ambition: chasing power led to his downfall, and losing his daughter compounded it.
+
+### Resolved (30 Dec 2026)
+- Kiro's word is loyalty.
+- Ep 14 is Kiro's episode, at High Sonham. It ends when he leaves to resume his hunt and prove his worth to the Hand and, above all, to Alfor. After it, his story and Artemis's run in tandem: he meets Augmen while Artemis and Azra learn of Neru'Augma.
+- Five gaps closed: Augmen notices the Zuul moon on Kiro's face and Kiro lies about it; Alfor told him the jotuun's enemies killed Theara; Alfor knows Kiro saved him and lets the hunt go ahead, which is what turns him; Akiyana sends him to hide in Phylomina, where Alfor also takes refuge; the mission to kill Amabi, spoiled by Azhar, is in Eps 10 and 12.
 
 ### Resolved (20 Dec 2026)
 - Mirak's word is legacy: he hoards what he can from the old temples, believing he's the last jotuun. Artemis reminds him of Ayala at once; he says nothing of her until later. He never condemns Artemis's edge, and teaches the way Artemis thinks. Augmen first appears as Mirak's cautionary tale. His family are all dead.
